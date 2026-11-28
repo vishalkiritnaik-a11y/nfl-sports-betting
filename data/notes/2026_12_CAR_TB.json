@@ -1,16 +1,16 @@
 {
   "game_id": "2026_12_CAR_TB",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Tampa Bay (Thu estimated): DNP - S Antoine Winfield Jr. (ankle), CB Benjamin Morrison (hamstring/back). LIMITED - CB Jacob Parrish, LB Josiah Trotter, DL Elijah Simmons. FULL - QB Baker Mayfield, TE Cade Otton, WR Jalen McMillan. Mayfield starts.",
-      "source": "Buccaneers.com",
-      "url": "https://www.buccaneers.com/news/buccaneers-panthers-injury-report-nov-26-week-12"
+      "text": "Carolina (Sat report): OUT - LB Bobby Okereke (foot), OLB Patrick Jones II (ankle). QUESTIONABLE - RB Jonathon Brooks (groin), LB Thomas Incoom (calf) (both in IR windows), TE Feleipe Franks (wrist). WR Tetairoa McMillan (foot) cleared, no designation. Bryce Young full, starts.",
+      "source": "Panthers.com",
+      "url": "https://www.panthers.com/news/week-12-saturday-injury-report-two-ruled-out-for-bucs-game-tetairoa-mcmillan-cleared"
     },
     {
-      "text": "Carolina (Thu projected): DNP - WR Tetairoa McMillan (foot), LB Bobby Okereke (foot), LB Patrick Jones II (ankle), TE Mitchell Evans. LIMITED - TE Darren Waller, LB Jaelan Phillips. FULL - QB Bryce Young, RB Jonathon Brooks (IR window). Young starts.",
-      "source": "Panthers.com",
-      "url": "https://www.panthers.com/news/week-12-thursday-injury-report-five-listed-as-not-participating-in-projected-practice"
+      "text": "Tampa Bay (Sat): OUT - S Antoine Winfield Jr. (ankle), CB Benjamin Morrison (hamstring); Bowles says everyone else 'in play'. CB Jacob Parrish good to go; WR Jalen McMillan (knee) IR activation TBD. Baker Mayfield full all week, starts.",
+      "source": "Bucs Report",
+      "url": "https://bucsreport.com/2026/11/28/buccaneers-rule-two-players-out-vs-carolina/"
     }
   ],
   "adjust": []

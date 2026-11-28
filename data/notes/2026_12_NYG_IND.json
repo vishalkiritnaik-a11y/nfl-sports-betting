@@ -1,19 +1,14 @@
 {
   "game_id": "2026_12_NYG_IND",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Indianapolis QB: Colts waived Daniel Jones Nov 20; Anthony Richardson Sr. starts vs NYG (schedule listing correct).",
-      "source": "NBC Sports (Rotoworld)",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-20/anthony-richardson-will-start-for-colts-vs-giants"
+      "text": "Indianapolis (final): OUT - CB Charvarius Ward (knee), OT Jalen Travis (knee), DT Jerry Tillery (calf), RB Seth McGowan (hamstring), TE Will Mallory (hamstring). QUESTIONABLE - TE Drew Ogletree (knee), CB Cam Taylor-Britt (groin). LT Bernhard Raimann cleared concussion; CB Sauce Gardner full. IR - WR Alec Pierce, LBs Jaylon Carlies, Akeem Davis-Gaither. Anthony Richardson starts (Daniel Jones released).",
+      "source": "Colts.com",
+      "url": "https://www.colts.com/video/indianapolis-colts-head-coach-shane-steichen-week-12-final-update-colts-vs-new-york-giants-quarterback-anthony-richardson"
     },
     {
-      "text": "Indianapolis (Wed practice): DNP - CB Charvarius Ward (knee), OT Jalen Travis (knee), DT Jerry Tillery (calf), TEs Will Mallory, Andrew Ogletree, RB Seth McGowan. FULL - LT Bernhard Raimann (concussion), CB Sauce Gardner (calf), CB Cam Taylor-Britt (IR window). IR - WR Alec Pierce, LBs Jaylon Carlies, Akeem Davis-Gaither.",
-      "source": "Giants.com",
-      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts"
-    },
-    {
-      "text": "NY Giants (Wed practice): DNP - OLB Abdul Carter (ankle; Harbaugh: 'should be fine'), DL Shelby Harris (illness), CB Dru Phillips (illness). LIMITED - TE Isaiah Likely, LB Arvell Reese. IR - CB Greg Newsome II. J.J. McCarthy starts.",
+      "text": "NY Giants (final): OUT - DL Shelby Harris (illness). No designation - OLB Abdul Carter (limited Fri, expected to play), CB Dru Phillips. IR - CB Greg Newsome II, QB Jaxson Dart. J.J. McCarthy starts.",
       "source": "Giants.com",
       "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-colts"
     }
@@ -23,7 +18,7 @@
       "market": "all",
       "side": "NYG",
       "points": 0.5,
-      "reason": "Indianapolis is still missing CB Ward, OT Travis and DT Tillery with WR Pierce and two LBs on IR, a heavier load than the Giants' loss of CB Newsome. The stats model doesn't price non-QB injuries"
+      "reason": "Indianapolis has ruled out CB Ward, OT Travis, DT Tillery and two skill players with WR Pierce and two LBs on IR, while the Giants lose only DL Harris with Carter expected to play. The stats model doesn't price non-QB injuries"
     }
   ]
 }

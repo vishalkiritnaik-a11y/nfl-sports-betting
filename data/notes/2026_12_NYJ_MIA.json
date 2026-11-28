@@ -1,16 +1,16 @@
 {
   "game_id": "2026_12_NYJ_MIA",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "NY Jets (Wed/Thu practice): DNP - WR Omar Cooper Jr. (ankle/groin, likely out), DT Harrison Phillips (ankle). LIMITED - WR Isaiah Williams, G Dylan Parham, EDGE Joseph Ossai. DTs David Onyemata, T'Vondre Sweat designated to return from IR. Geno Smith starts.",
+      "text": "NY Jets (final): OUT - WR Omar Cooper Jr. (ankle/groin). QUESTIONABLE - DT Harrison Phillips (ankle), DTs David Onyemata and T'Vondre Sweat (returning from IR, full all week). No designation - EDGE Joseph Ossai, G Dylan Parham, WR Isaiah Williams. Geno Smith starts.",
       "source": "NewYorkJets.com",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-12-vs-dolphins-wednesday-11-25-2026"
+      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-12-vs-dolphins-friday-11-27-2026"
     },
     {
-      "text": "Miami (Wed/Thu practice): DNP - CB JuJu Brents (shoulder/neck), P Bradley Pinion, WR Jared Wayne. LIMITED - RT Austin Jackson, LB Ronnie Harrison Jr., S Dante Trader Jr. IR - QB Malik Willis, RB De'Von Achane. Kyle McCord starts.",
+      "text": "Miami (final): OUT - CB JuJu Brents (neck/shoulder), P Bradley Pinion (groin), WR Jared Wayne (quad). QUESTIONABLE - LB Ronnie Harrison Jr. (hamstring). RT Austin Jackson no designation. IR - QB Malik Willis, RB De'Von Achane. Kyle McCord starts.",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/dolphins-second-week-12-injury-213004770.html"
+      "url": "https://sports.yahoo.com/nfl/articles/dolphins-final-injury-report-wont-211355787.html"
     }
   ],
   "adjust": []

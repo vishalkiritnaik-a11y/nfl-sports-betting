@@ -1,16 +1,16 @@
 {
   "game_id": "2026_12_ATL_MIN",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Minnesota (Wed est.): DNP - WR Jordan Addison (thumb), LT Christian Darrisaw (shoulder), DL Jalen Redmond, CB Isaiah Rodgers, S Harrison Smith (thigh). QB Kyler Murray (hamstring) limited; Kirk Cousins starts.",
-      "source": "Vikings.com",
-      "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season"
+      "text": "Minnesota (final): OUT - WR Jordan Addison (thumb), LT Christian Darrisaw (shoulder), CB Isaiah Rodgers (thigh). QUESTIONABLE - S Harrison Smith (thigh). QB Kyler Murray (hamstring) cleared but backs up; Kirk Cousins starts.",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/vikings-kyler-murray-will-back-up-cousins-against-atlanta/"
     },
     {
-      "text": "Atlanta (Thu practice): DNP - WRs Zachariah Branch, Jahan Dotson (hamstrings), S DeMarcco Hellams (foot), G Matthew Bergeron (hamstring), DB Billy Bowman Jr. LIMITED - DE Cameron Thomas, LB Kendal Daniels. Michael Penix Jr. starts (off bye).",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/falcons-week-12-injury-report-184525106.html"
+      "text": "Atlanta (final): OUT - WRs Zachariah Branch, Jahan Dotson (hamstrings), G Matthew Bergeron (back), S DeMarcco Hellams (foot), DB Billy Bowman Jr. (hamstring). No other designations. Michael Penix Jr. starts.",
+      "source": "Vikings.com",
+      "url": "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season"
     }
   ],
   "adjust": []

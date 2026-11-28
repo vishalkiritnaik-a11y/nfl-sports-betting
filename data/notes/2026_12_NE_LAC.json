@@ -1,36 +1,24 @@
 {
   "game_id": "2026_12_NE_LAC",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "New England QB: Drake Maye (fractured fibula) DNP, out for weeks; Tommy DeVito starts.",
+      "text": "LA Chargers QB: Justin Herbert (concussion) OUT; DJ Uiagalelei makes first NFL start (schedule listing correct). Jake Browning backup.",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-thursday-injury-211541698.html"
+      "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-qb-justin-herbert-concussion-to-miss-week-12-dj-uiagalelei-will-make-first-nfl-start-vs-patriots-223704177.html"
     },
     {
-      "text": "New England (Wed/Thu practice): DNP - WR A.J. Brown (hamstring), CB Carlton Davis III (knee), OL Walter Rouse (concussion). LIMITED - WR Romeo Doubs and G Alijah Vera-Tucker (both returning from IR). IR - RB TreVeyon Henderson.",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-thursday-injury-211541698.html"
+      "text": "LA Chargers (final): OUT - RB Keaton Mitchell (knee), LB Daiyan Henley (knee). DOUBTFUL - EDGE Akheem Mesidor (ankle), WR Brenen Thompson (hamstring). QUESTIONABLE - CB Tarheeb Still (ankle, DNP all week), EDGE Tuli Tuipulotu (ankle, DNP all week), TE David Njoku (shoulder), DT Dalvin Tomlinson (knee), S Kendall Williamson (calf).",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-injury-report-brock-purdy-justin-herbert-out/"
     },
     {
-      "text": "LA Chargers QB (uncertain): Justin Herbert (concussion protocol) DNP Wed and Thu, 'remains in doubt'; D.J. Uiagalelei likely starts if he sits, Jake Browning promoted. Friday report decides.",
-      "source": "Bleacher Report",
-      "url": "https://bleacherreport.com/articles/25317850-justin-herbert-injured-latest-updates-chargers-qb-concussion-protocol-ahead-patriots-game"
-    },
-    {
-      "text": "LA Chargers (Wed/Thu practice): DNP both days - RB Keaton Mitchell, WR Brenen Thompson, TE David Njoku, DT Dalvin Tomlinson, EDGE Tuli Tuipulotu, EDGE Akheem Mesidor, LB Daiyan Henley, CB Tarheeb Still.",
-      "source": "Chargers.com",
-      "url": "https://www.chargers.com/news/justin-herbert-akheem-mesidor-patriots-injury-report-2026"
+      "text": "New England (final): OUT - QB Drake Maye (fibula), WR A.J. Brown (hamstring), WR Romeo Doubs (shoulder, did not travel), CB Carlton Davis III (knee). QUESTIONABLE - DT Christian Barmore (knee, DNP), G Alijah Vera-Tucker (hamstring), FB Reggie Gilliam, OL Walter Rouse. Tommy DeVito starts.",
+      "source": "Patriots.com",
+      "url": "https://www.patriots.com/news/week-12-injury-report-patriots-at-chargers"
     }
   ],
-  "adjust": [
-    {
-      "market": "all",
-      "side": "NE",
-      "points": 0.5,
-      "reason": "The Chargers had eight non-QB starters and contributors miss both practices, including DT Tomlinson, EDGEs Tuipulotu and Mesidor, LB Henley, CB Still and TE Njoku, while New England gets Doubs and Vera-Tucker back against losing Brown and Davis. The stats model doesn't price non-QB injuries"
-    }
-  ],
+  "adjust": [],
   "qb_start": {
     "NE": "Tommy DeVito"
   }

@@ -1,21 +1,21 @@
 {
   "game_id": "2026_12_SEA_SF",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Seattle (Wed practice): DNP - LG Quenton Nelson (knee), RT Abraham Lucas (ankle) (both expected out), DT Jarran Reed (toe), OLB DeMarcus Lawrence (shoulder). LIMITED - LT Charles Cross, RG Anthony Bradford, WR Jaxon Smith-Njigba (ankle), DT Leonard Williams, LB Ernest Jones IV, QB Drew Lock (elbow). FULL - QB Sam Darnold; expected to start.",
-      "source": "Seahawks.com",
-      "url": "https://www.seahawks.com/news/week-12-injury-report-seahawks-at-49ers"
+      "text": "San Francisco QB: Brock Purdy (ankle) OUT; Mac Jones starts (schedule listing correct). Kurtis Rourke backup.",
+      "source": "49ers.com",
+      "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf"
     },
     {
-      "text": "San Francisco QB (uncertain): Brock Purdy (ankle sprain, not high-ankle) DNP Wed; Shanahan said there is a 'possibility' he won't play. Mac Jones starts if not. Rapoport calls it minor, day-to-day.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/brock-purdy-sits-out-practice-ankle-sprain-49ers-seahawks"
+      "text": "San Francisco (final): OUT - WR Jordan Watkins (groin). QUESTIONABLE - WR Mike Evans (Achilles, limited Thu/Fri), LB Dre Greenlaw (neck), CB Upton Stout, DB Siran Neal. No designation - CB Deommodore Lenoir, RB Christian McCaffrey, LT Trent Williams. OL Austen Pleasants activated from IR Sat; RT Colton McKivitz on IR.",
+      "source": "49ers.com",
+      "url": "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-seavssf"
     },
     {
-      "text": "San Francisco (Wed practice): DNP - WR Mike Evans (Achilles tendinitis, workload), WR Jordan Watkins, S Siran Neal; rest - RB Christian McCaffrey, LT Trent Williams. LIMITED - CB Deommodore Lenoir (foot), CB Upton Stout, LB Dre Greenlaw. RT Colton McKivitz out for season; IR - WRs Ricky Pearsall, Christian Kirk.",
-      "source": "49ers Webzone",
-      "url": "https://www.49erswebzone.com/articles/205537-49ers-seahawks-injury-report-practice/"
+      "text": "Seattle (final): OUT - LG Quenton Nelson (knee), RT Abraham Lucas (ankle), DT Jarran Reed (toe). No designation - QB Sam Darnold (starts), LT Charles Cross, DT Leonard Williams, WR Jaxon Smith-Njigba.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-game-designations-jarran-000204951.html"
     }
   ],
   "adjust": [
@@ -23,7 +23,7 @@
       "market": "all",
       "side": "SF",
       "points": 0.5,
-      "reason": "Seattle is likely without starting guards/tackles Nelson and Lucas with Cross and Bradford limited and DL Reed and Lawrence not practicing, a heavier non-QB load than San Francisco's. The stats model doesn't price non-QB injuries"
+      "reason": "Seattle is without two starting offensive linemen (Nelson, Lucas) and DT Reed, while San Francisco's non-QB absences are limited to WR Watkins with Evans and Greenlaw questionable. The stats model doesn't price non-QB injuries"
     }
   ]
 }

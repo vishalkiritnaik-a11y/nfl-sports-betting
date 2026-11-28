@@ -1,16 +1,16 @@
 {
   "game_id": "2026_12_NO_CIN",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "New Orleans (Thu practice): DNP - TE Juwan Johnson (hamstring/wrist). LIMITED - RT Taliese Fuaga (knee), OT Asim Richards (knee), LB Pete Werner (hamstring), G David Edwards (hamstring). FULL - C Erik McCoy, CB Martin Emerson Jr. IR - DTs Bryan Bresee, Christen Miller, G Dillon Radunz. Tyler Shough starts.",
+      "text": "New Orleans (final): OUT - TE Juwan Johnson (hamstring/wrist). QUESTIONABLE - TE Noah Fant (calf), RT Taliese Fuaga (knee, limited Fri, missed 2 games), OT Asim Richards (knee). No designation - C Erik McCoy, G David Edwards, CB Martin Emerson Jr., LB Pete Werner. IR - DTs Bryan Bresee, Christen Miller, G Dillon Radunz. Tyler Shough starts.",
       "source": "New Orleans Saints",
-      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-thursday"
+      "url": "https://www.neworleanssaints.com/news/injury-report-cincinnati-bengals-vs-new-orleans-saints-2026-nfl-week-12-friday"
     },
     {
-      "text": "Cincinnati (Thu practice): DNP - G Dalton Risner (knee, unlikely), DT Jonathan Allen (rest). FULL - WR Andrei Iosivas, CB Jalen Davis (IR returns), S Bryan Cook. S Kyle Dugger off report. IR - LB Oren Burks, TE Erick All Jr. Joe Burrow starts.",
-      "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/nfl/articles/bengals_thanksgiving_day_injury_report_spells_mixed_bag_of_news_regarding_key_injuries/s1_17313_44623965"
+      "text": "Cincinnati (final): OUT - G Dalton Risner (knee). DOUBTFUL - CB Jalen Davis (hamstring, IR window). QUESTIONABLE - WR Tee Higgins (hamstring, missed Fri practice sore; Taylor expects him to play), WR Andrei Iosivas (thumb, IR window). S Bryan Cook no designation. Joe Burrow starts.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/zac-taylor-offers-needed-context-212834935.html"
     }
   ],
   "adjust": []

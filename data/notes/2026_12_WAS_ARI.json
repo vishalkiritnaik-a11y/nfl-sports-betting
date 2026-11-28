@@ -1,21 +1,16 @@
 {
   "game_id": "2026_12_WAS_ARI",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Arizona QB: Carson Beck (back) DNP Wed and Thu; Josh Johnson expected to start again. Gardner Minshew on season-ending IR.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-stays-dnp-on-thursday/"
-    },
-    {
-      "text": "Arizona (Wed practice): OG Jon Gaines II (ankle) DNP after setback; LB Cody Simon limited. Out for season - WRs Michael Wilson, Kendrick Bourne, Jalen Brooks; IR - RB Jeremiyah Love, S Andrew Wingard.",
+      "text": "Arizona (final): OUT - QB Carson Beck (back), OG Jon Gaines II (ankle), DL Zach Carter (IR). QUESTIONABLE - TE Hunter Long (ankle), LB Karson Sharar (groin), LB Cody Simon (calf). Out for season - WRs Michael Wilson, Kendrick Bourne, Jalen Brooks; IR - RB Jeremiyah Love. Josh Johnson starts.",
       "source": "Arizona Cardinals",
       "url": "https://www.azcardinals.com/news/injury-report-week-12-vs-commanders"
     },
     {
-      "text": "Washington (Wed est./Thu): DNP - WR Stefon Diggs (personal), CB Amik Robertson (ankle). LIMITED - WR Treylon Burks, DE Charles Omenihu. FULL - QB Jayden Daniels (left hand/elbow). WR Terry McLaurin out for season. Daniels starts.",
+      "text": "Washington (final): OUT - CB Amik Robertson (ankle). No other designations; WR Stefon Diggs back (off report), QB Jayden Daniels full all week and starts. WR Terry McLaurin out for season.",
       "source": "Commanders.com",
-      "url": "https://www.commanders.com/news/commanders-vs-cardinals-week-12-injury-report"
+      "url": "https://www.commanders.com/news/game-status-commanders-cardinals-week-12"
     }
   ],
   "adjust": [],

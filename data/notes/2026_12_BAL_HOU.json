@@ -1,29 +1,17 @@
 {
   "game_id": "2026_12_BAL_HOU",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Baltimore (Thu practice): DNP - DT Nnamdi Madubuike (hamstring). LIMITED - S Jaylinn Hawkins (knee), CB Chidobe Awuzie (back), G Vega Ioane (hand). FULL - RB Derrick Henry (concussion protocol, expected to play), WRs Zay Flowers, Rashod Bateman. Lamar Jackson (thumb) on IR; Jacoby Brissett starts.",
+      "text": "Baltimore (final): OUT - G Vega Ioane (hand), DT Nnamdi Madubuike (hamstring), S Jaylinn Hawkins (knee). No designation - RB Derrick Henry (cleared, full Thu/Fri), CB Marlon Humphrey (cleared to play). Lamar Jackson and Tyler Huntley on IR; Jacoby Brissett starts.",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/ravens-encouraging-injury-news-derrick-213754874.html"
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-final-injury-report-week-230353944.html"
     },
     {
-      "text": "Baltimore: CB Marlon Humphrey back at practice after team-discipline deactivation; status TBD.",
-      "source": "Baltimore Ravens",
-      "url": "https://www.baltimoreravens.com/news/marlon-humphrey-returns-to-practice-nnamdi-madubuike-jaylinn-hawkins-calais-campbell"
-    },
-    {
-      "text": "Houston (Wed practice): DNP - DE Danielle Hunter (hamstring, out since Wk10), DT Sheldon Rankins (ankle), LG Keylan Rutledge (stinger), WR Kayshon Boutte (hip), TE Brevin Jordan. LIMITED - WR Marvin Harrison Jr. (hamstring, trending to play). FULL - RB Woody Marks (concussion). IR - LB Azeez Al-Shaair. C.J. Stroud starts.",
-      "source": "Houston Texans",
-      "url": "https://www.houstontexans.com/news/week-12-injury-report-texans-vs-ravens"
+      "text": "Houston (final): OUT - DE Danielle Hunter (hamstring), OL Keylan Rutledge (neck/shoulder), WR Kayshon Boutte (hip), TE Brevin Jordan. QUESTIONABLE - LB Jake Hummel (abdomen/groin). Cleared - WR Marvin Harrison Jr., DT Sheldon Rankins (full Fri), RB Woody Marks. IR - LB Azeez Al-Shaair. C.J. Stroud starts.",
+      "source": "Athlon Sports",
+      "url": "https://athlonsports.com/nfl/texans-final-injury-report-before-week-12-vs-ravens"
     }
   ],
-  "adjust": [
-    {
-      "market": "all",
-      "side": "BAL",
-      "points": 0.5,
-      "reason": "Houston is likely without DE Hunter, DT Rankins, LG Rutledge and WR Boutte, while Baltimore's main absence is DT Madubuike with Henry, Flowers and Bateman practicing fully. The stats model doesn't price non-QB injuries"
-    }
-  ]
+  "adjust": []
 }

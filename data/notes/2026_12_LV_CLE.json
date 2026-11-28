@@ -1,17 +1,24 @@
 {
   "game_id": "2026_12_LV_CLE",
-  "updated": "2026-11-26T22:30:00Z",
+  "updated": "2026-11-28T21:56:00Z",
   "items": [
     {
-      "text": "Las Vegas (Wed practice): DNP - DT Adam Butler (concussion), DT Tim Keenan III (knee). LIMITED - TE Brock Bowers (ankle), DT Tonka Hemingway. Fernando Mendoza starts.",
+      "text": "Las Vegas (final): OUT - DTs Adam Butler (concussion), Tim Keenan III (knee), Tonka Hemingway (stinger), G Jackson Powers-Johnson (Achilles). QUESTIONABLE - TE Brock Bowers (ankle, DNP Fri), DE Patrick Johnson, DT JJ Pegues (elbow), CB Darrell Luter (knee). Fernando Mendoza starts.",
       "source": "Raiders.com",
-      "url": "https://www.raiders.com/news/raiders-browns-week-12-injury-report"
+      "url": "https://raiders.com/news/raiders-browns-week-12-injury-report"
     },
     {
-      "text": "Cleveland (Wed practice, off bye): DNP - WR Denzel Boston (quad), RG Austin Barber (knee), DE Derek Barnett, DE Isaiah McGuire. LIMITED - TE Harold Fannin Jr., C Elgton Jenkins, RB Raheim Sanders. Deshaun Watson starts.",
+      "text": "Cleveland (final): OUT - DE Derek Barnett (hamstring). QUESTIONABLE - WR Denzel Boston (quad, DNP all week), RG Austin Barber (knee, likely plays), RB Raheim Sanders (IR). DE Isaiah McGuire cleared. Deshaun Watson starts.",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/browns-raiders-week-12-injuries-134828380.html"
+      "url": "https://sports.yahoo.com/nfl/articles/browns-final-injury-report-denzel-214656939.html"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CLE",
+      "points": 0.5,
+      "reason": "Las Vegas has ruled out three DTs (Butler, Keenan, Hemingway) and G Powers-Johnson with TE Bowers questionable after missing Friday, against Cleveland's lone out DE Barnett. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }
