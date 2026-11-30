@@ -1,16 +1,16 @@
 {
   "game_id": "2026_12_CAR_TB",
-  "updated": "2026-11-28T21:56:00Z",
+  "updated": "2026-11-30T22:05:00Z",
   "items": [
     {
-      "text": "Carolina (Sat report): OUT - LB Bobby Okereke (foot), OLB Patrick Jones II (ankle). QUESTIONABLE - RB Jonathon Brooks (groin), LB Thomas Incoom (calf) (both in IR windows), TE Feleipe Franks (wrist). WR Tetairoa McMillan (foot) cleared, no designation. Bryce Young full, starts.",
-      "source": "Panthers.com",
-      "url": "https://www.panthers.com/news/week-12-saturday-injury-report-two-ruled-out-for-bucs-game-tetairoa-mcmillan-cleared"
+      "text": "Carolina (final): OUT - LB Bobby Okereke (foot), OLB Patrick Jones II (ankle). QUESTIONABLE - TE Feleipe Franks (wrist), LB Jackson Kuwatch (illness); RB Jonathon Brooks (groin) and OLB Thomas Incoom (calf) still need IR activation, not confirmed as of Monday afternoon. WR Tetairoa McMillan cleared, no designation. Bryce Young starts (threw every CAR pass in Week 11).",
+      "source": "Yahoo Sports / ESPN",
+      "url": "https://sports.yahoo.com/nfl/articles/carolina-panthers-release-final-injury-180340677.html"
     },
     {
-      "text": "Tampa Bay (Sat): OUT - S Antoine Winfield Jr. (ankle), CB Benjamin Morrison (hamstring); Bowles says everyone else 'in play'. CB Jacob Parrish good to go; WR Jalen McMillan (knee) IR activation TBD. Baker Mayfield full all week, starts.",
-      "source": "Bucs Report",
-      "url": "https://bucsreport.com/2026/11/28/buccaneers-rule-two-players-out-vs-carolina/"
+      "text": "Tampa Bay (Mon): OUT - S Antoine Winfield Jr. (ankle). IR - CB Benjamin Morrison (hamstring), CB Josh Hayes (knee). WR Jalen McMillan (knee) not activated, inactive. LB Christian Rozeboom activated from IR; S J.J. Roberts elevated from practice squad. QUESTIONABLE - WR Tez Johnson (illness). Baker Mayfield starts.",
+      "source": "SI (Bucs OnSI)",
+      "url": "https://www.si.com/nfl/buccaneers/onsi/buccaneers-will-miss-crucial-weapon-for-monday-night-football-vs-panthers-jalen-mcmillan"
     }
   ],
   "adjust": []
