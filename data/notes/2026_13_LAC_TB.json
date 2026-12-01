@@ -1,0 +1,29 @@
+{
+  "game_id": "2026_13_LAC_TB",
+  "updated": "2026-12-01T22:01:00Z",
+  "items": [
+    {
+      "text": "LA Chargers QB: Justin Herbert remains in concussion protocol; DJ Uiagalelei starts if Herbert isn't cleared (schedule lists Uiagalelei). WEEK-LONG QB QUESTION - if Herbert clears, add qb_start.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+    },
+    {
+      "text": "LA Chargers: RB Kimani Vidal (MCL) out at least two weeks; RB Keaton Mitchell (knee), CB Tarheeb Still (ankle), LB Daiyan Henley (knee) inactive Week 12; G Logan Taylor in concussion protocol; CB Isas Waxter suspended (team rules).",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+    },
+    {
+      "text": "Tampa Bay: S Antoine Winfield Jr. (ankle) inactive Monday night; RB Kenny Gainwell (shoulder) hurt late Monday; WR Jalen McMillan (PCL) on IR. LB Christian Rozeboom activated from IR.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "TB",
+      "points": 0.5,
+      "reason": "The Chargers are missing their top two running backs (Vidal, Mitchell), CB Still, LB Henley and a guard in protocol, against Tampa Bay's S Winfield and RB Gainwell. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

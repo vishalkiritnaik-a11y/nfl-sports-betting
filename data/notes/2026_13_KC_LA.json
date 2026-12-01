@@ -1,0 +1,29 @@
+{
+  "game_id": "2026_13_KC_LA",
+  "updated": "2026-12-01T22:01:00Z",
+  "items": [
+    {
+      "text": "Kansas City (Mon practice): DNP - RG Trey Smith (ankle/concussion), WR Jalen Royals (ankle), DT Omarr Norman-Lott (knee/personal). LIMITED - RT Jaylon Moore (ankle), OL Joshua Ezeudu (foot). FULL - QB Patrick Mahomes (knee/elbow, starts), RB Kenneth Walker III (groin), TE Travis Kelce (back). WR Tyquan Thornton out 12-16 weeks (ankle surgery).",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+    },
+    {
+      "text": "LA Rams: WR Puka Nacua (knee/toe) and WR Davante Adams (hamstring) on IR - Adams not being activated this week. TE Terrance Ferguson (hamstring) out multiple games; TE Davis Allen (ankle) headed to IR. Mon practice: DNP - C Coleman Shelton (hamstring); LIMITED - RB Kyren Williams (toe), TE Tyler Higbee (chest), DE Myles Garrett (knee), S Kam Curl (toe), G Steve Avila (hamstring). QB Matthew Stafford full.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+    },
+    {
+      "text": "Rams will not activate Davante Adams off IR this week; Higbee practiced.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/chiefs-rams-week-13-monday-220000828.html"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "KC",
+      "points": 0.5,
+      "reason": "The Rams are without their top two receivers (Nacua, Adams on IR) plus two tight ends, with C Shelton not practicing, while Kansas City's main worries are RG Trey Smith and WR Royals. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

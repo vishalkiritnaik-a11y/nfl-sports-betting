@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_13_MIA_DEN",
+  "updated": "2026-12-01T22:01:00Z",
+  "items": [
+    {
+      "text": "Miami: WR Malik Washington (team leader, 41 catches) torn ACL - out for season, on IR. QB Malik Willis on IR (abdomen), Kyle McCord starts (schedule correct). OT Austin Jackson (knee) and LB Willie Gay Jr. (neck) hurt in Week 12; CB JuJu Brents (neck) inactive. RB De'Von Achane out since September (ACL).",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+    },
+    {
+      "text": "Denver: RB RJ Harvey expected back from IR; OLB Jonah Elliss eligible to return from IR; S Taylor Rapp (quad) uncertain; slot CB Ja'Quan McMillian being monitored.",
+      "source": "Predominantly Orange",
+      "url": "https://predominantlyorange.com/broncos-week-13-injury-updates-rj-harvey-jonah-elliss-and-more-01m8s13s60bk"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "DEN",
+      "points": 0.5,
+      "reason": "Miami just lost its leading receiver Malik Washington for the season and has OT Jackson, LB Gay and CB Brents in doubt, while Denver is getting RB Harvey back. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

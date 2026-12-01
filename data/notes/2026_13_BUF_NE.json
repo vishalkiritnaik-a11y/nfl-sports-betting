@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_13_BUF_NE",
+  "updated": "2026-12-01T22:01:00Z",
+  "items": [
+    {
+      "text": "New England: QB Drake Maye (fibula) out, Tommy DeVito starts (schedule correct). WR A.J. Brown (hamstring, IR) and RB TreVeyon Henderson (IR) out; WR Romeo Doubs (IR, practice window open); CB Carlton Davis III (knee) missed Week 12; OL Walter Rouse in concussion protocol; WR Mack Hollins (ankle) expects to play.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"
+    },
+    {
+      "text": "Buffalo: nearly full strength. CB Christian Benford (groin) has missed two games, more time to recover; WR Joshua Palmer on IR (eligible Dec 6); TE Dalton Kincaid and LB Dorian Williams returned.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-patriots-injury-buffalo-161751293.html"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "BUF",
+      "points": 0.5,
+      "reason": "New England is without WR A.J. Brown, RB Henderson and likely CB Davis and WR Doubs, while Buffalo is close to full strength. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}
