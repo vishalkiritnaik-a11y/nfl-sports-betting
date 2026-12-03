@@ -1,21 +1,21 @@
 {
   "game_id": "2026_13_CIN_CLE",
-  "updated": "2026-12-01T22:01:00Z",
+  "updated": "2026-12-03T17:30:00Z",
   "items": [
     {
-      "text": "Cleveland QB: Deshaun Watson out for the season (left knee, surgery Monday); Shedeur Sanders starts (schedule listing correct), Dillon Gabriel backup.",
-      "source": "ClevelandBrowns.com",
+      "text": "Cleveland QB: Deshaun Watson out for the season (knee); Shedeur Sanders starts (schedule listing correct), Dillon Gabriel backup.",
+      "source": "Browns.com",
       "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13"
     },
     {
-      "text": "Cincinnati: QB Joe Burrow (ankle) sore, reps to be managed but Zac Taylor not concerned about Sunday. WR Tee Higgins (hamstring) not expected to practice Wednesday - availability in doubt. G Dalton Risner (knees) inactive Week 12; TE Erick All on IR (ACL).",
+      "text": "Cincinnati (Wed): QB Joe Burrow (ankle) limited, expected to start. WR Tee Higgins (hamstring) DNP again - availability in doubt. DT Jonathan Allen DNP; DT B.J. Hill limited; G Dalton Risner (knee) full.",
       "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     },
     {
-      "text": "Cleveland: WR Denzel Boston (quad) inactive Week 12; TE Harold Fannin (groin); RB Raheim Sanders activated from IR.",
-      "source": "NBC Sports / Yahoo",
-      "url": "https://sports.yahoo.com/fantasy/articles/nfl-week-13-injury-report-212624662.html"
+      "text": "Cleveland (Wed): DNP - WR Denzel Boston (quad), WR Malachi Corley (quad), TE Harold Fannin Jr. (concussion), DE Derek Barnett (hamstring), DT Mason Graham (shoulder). Limited - WR Jerry Jeudy (hip), WR KC Concepcion (hamstring), C Elgton Jenkins (knee), G Austin Barber, T Tytus Howard, S Grant Delpit (quad).",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     }
   ],
   "adjust": []

@@ -1,21 +1,21 @@
 {
   "game_id": "2026_13_LAC_TB",
-  "updated": "2026-12-01T22:01:00Z",
+  "updated": "2026-12-03T17:30:00Z",
   "items": [
     {
-      "text": "LA Chargers QB: Justin Herbert remains in concussion protocol; DJ Uiagalelei starts if Herbert isn't cleared (schedule lists Uiagalelei). WEEK-LONG QB QUESTION - if Herbert clears, add qb_start.",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+      "text": "LA Chargers QB: Justin Herbert returned to practice limited Wednesday but has NOT cleared the concussion protocol. Harbaugh: DJ Uiagalelei starts if Herbert isn't cleared (schedule lists Uiagalelei). WEEK-LONG QB QUESTION - if Herbert clears, set qb_start LAC Justin Herbert.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
     },
     {
-      "text": "LA Chargers: RB Kimani Vidal (MCL) out at least two weeks; RB Keaton Mitchell (knee), CB Tarheeb Still (ankle), LB Daiyan Henley (knee) inactive Week 12; G Logan Taylor in concussion protocol; CB Isas Waxter suspended (team rules).",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+      "text": "LA Chargers (Wed): DNP - RB Kimani Vidal (MCL, out at least two weeks), RB Keaton Mitchell (knee), TE David Njoku (shoulder), WR Derius Davis (concussion), LB Daiyan Henley (knee), CB Tarheeb Still, G Logan Taylor, Edges Khalil Mack, Bud Dupree and Akheem Mesidor. Limited - WR Tre Harris, OLB Tuli Tuipulotu, DT Dalvin Tomlinson.",
+      "source": "NFL.com injury report",
+      "url": "https://www.nfl.com/injuries/"
     },
     {
-      "text": "Tampa Bay: S Antoine Winfield Jr. (ankle) inactive Monday night; RB Kenny Gainwell (shoulder) hurt late Monday; WR Jalen McMillan (PCL) on IR. LB Christian Rozeboom activated from IR.",
+      "text": "Tampa Bay (Wed): RB Kenny Gainwell (shoulder) placed on IR. S Antoine Winfield Jr. (ankle) DNP. DT Calijah Kancey, LB SirVocea Dennis limited. WR Jalen McMillan (IR) practicing full. Baker Mayfield starts.",
       "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     }
   ],
   "adjust": [
@@ -23,7 +23,7 @@
       "market": "all",
       "side": "TB",
       "points": 0.5,
-      "reason": "The Chargers are missing their top two running backs (Vidal, Mitchell), CB Still, LB Henley and a guard in protocol, against Tampa Bay's S Winfield and RB Gainwell. The stats model doesn't price non-QB injuries"
+      "reason": "The Chargers are missing their top two running backs, TE Njoku, CB Still, LB Henley and a guard, with three edge rushers not practicing, against Tampa Bay's S Winfield and RB Gainwell. The stats model doesn't price non-QB injuries"
     }
   ]
 }

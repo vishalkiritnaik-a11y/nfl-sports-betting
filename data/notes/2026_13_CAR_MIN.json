@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_CAR_MIN",
-  "updated": "2026-12-01T22:01:00Z",
+  "updated": "2026-12-03T17:30:00Z",
   "items": [
     {
-      "text": "Minnesota: WR Jordan Addison (thumb), LT Christian Darrisaw (shoulder), CB Isaiah Rodgers (thigh), LB Blake Cashman (back) inactive Week 12 - all reported making progress, Addison not ruled out for Sunday. Kirk Cousins starts (schedule correct).",
-      "source": "SI",
-      "url": "https://www.si.com/nfl/vikings/onsi/breaking-down-vikings-injuries-week-13-who-s-hurt-who-could-return-panthers-01m8pz0v8tmt"
+      "text": "Carolina (Wed): QB Bryce Young (foot) full, starts. DNP: RB Chuba Hubbard, TE Darren Waller (knee), OT Monroe Freeling (knee), OLB Patrick Jones II (ankle). WR Xavier Legette (knee) placed on IR, possibly season-ending. RB Jonathon Brooks activated, full; LB Bobby Okereke full.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     },
     {
-      "text": "Carolina: LB Bobby Okereke (foot) and OLB Patrick Jones II (ankle) inactive Monday night. RB Jonathon Brooks to be activated from IR and active; CB Jaycee Horn optimistic to return to practice.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-01/canales-jonathon-brooks-will-be-active-for-wk-13"
+      "text": "Minnesota (Wed): Kirk Cousins starts (schedule correct). Limited: WR Jordan Addison (thumb), WR Justin Jefferson, LT Christian Darrisaw (shoulder), RT Brian O'Neill, DT Jalen Redmond, LB Kyle Van Noy. DNP: LB Blake Cashman (back), CB Isaiah Rodgers (thigh).",
+      "source": "NFL.com injury report",
+      "url": "https://www.nfl.com/injuries/"
     }
   ],
   "adjust": []

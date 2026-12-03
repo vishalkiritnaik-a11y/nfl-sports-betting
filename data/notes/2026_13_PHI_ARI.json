@@ -1,21 +1,21 @@
 {
   "game_id": "2026_13_PHI_ARI",
-  "updated": "2026-12-01T22:01:00Z",
+  "updated": "2026-12-03T17:30:00Z",
   "items": [
     {
-      "text": "Arizona QB: Carson Beck (back) day-to-day after missing two games - starts if healthy (schedule lists Beck); otherwise Kedon Slovis makes first start. Josh Johnson was benched after 4 turnovers in Week 12. WEEK-LONG QB QUESTION.",
-      "source": "Cronkite News",
-      "url": "https://cronkitenews.azpbs.org/2026/12/01/kedon-slovis-cardinals-quarterback-start/"
+      "text": "Arizona QB: Carson Beck (back) did not practice Wednesday; Arizona is preparing as if Kedon Slovis makes his first start (schedule still lists Beck). No qb_start set: Slovis has no prior start for the model to resolve, so the override would be ignored. WEEK-LONG QB QUESTION.",
+      "source": "ESPN",
+      "url": "https://www.espn.co.uk/nfl/story/_/id/50666540/cardinals-proceeding-kedon-slovis-start-vs-eagles"
     },
     {
-      "text": "Philadelphia: QB Jalen Hurts (blood clots) on IR, Joe Milton III starts (schedule correct). Many TBD after Week 12: RB Saquon Barkley (stinger), WR DeVonta Smith (back/tailbone), TE Dallas Goedert (shoulder, arm in sling), CB Cooper DeJean (concussion), CB Jonathan Jones (ankle), S Marcus Epps (foot). WR Dontayvion Wicks on IR.",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+      "text": "Arizona (Wed): DNP - S Budda Baker (rest/elbow), LBs Zaven Collins, Cody Simon (shoulder), Josh Sweat (rest/shoulder), Eku Leota, C Hjalte Froholdt, G Isaac Seumalo, RB Bam Knight (back). RB Jeremiyah Love's practice window opened but he's not expected back until Week 15.",
+      "source": "NFL.com injury report",
+      "url": "https://www.nfl.com/injuries/"
     },
     {
-      "text": "Arizona: RB Jeremiyah Love (high ankle, IR) expected back at practice Thursday; RB Bam Knight (back) unlikely; LB Cody Simon (shoulder) out; WRs Michael Wilson and Jalen Brooks out for season; QB Gardner Minshew (elbow) headed to IR.",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+      "text": "Philadelphia (Wed): Joe Milton III starts (Hurts on IR, schedule correct). TE Dallas Goedert (shoulder) will miss the game. DNP - WR DeVonta Smith (glute/elbow), CB Jonathan Jones (ankle), S Marcus Epps (foot), OT Markel Bell (illness). Limited - RB Saquon Barkley (neck), CB Cooper DeJean (concussion), C Drew Kendall.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
     }
   ],
   "adjust": []
