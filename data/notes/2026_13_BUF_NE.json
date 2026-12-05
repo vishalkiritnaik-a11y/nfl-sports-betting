@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_BUF_NE",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "New England (Wed): QB Drake Maye (fibula) DNP - Tommy DeVito starts (schedule correct). DNP: LT Will Campbell (ankle), CB Carlton Davis III, DT Christian Barmore, LB Christian Elliss. Limited: WR Romeo Doubs (designated to return from IR), WR Mack Hollins (ankle), G Alijah Vera-Tucker (hamstring), T Morgan Moses. WR A.J. Brown on IR; RB TreVeyon Henderson (illness) could return later this season but not yet.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri/Sat). New England: Tommy DeVito starts (Drake Maye OUT, fibula; schedule correct). OUT - DT Christian Barmore (knee), CB Carlton Davis III (knee). On IR - WR A.J. Brown, RB TreVeyon Henderson. QUESTIONABLE - LT Will Campbell (ankle), G Alijah Vera-Tucker (hamstring), C Jared Wilson (elbow), LB Christian Elliss (foot), CB Charles Woods (ankle), WR Romeo Doubs (activated from IR Saturday).",
+      "source": "New England Patriots",
+      "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
     },
     {
-      "text": "Buffalo (Wed): close to full strength. CB Christian Benford (groin) and DE T.J. Sanders limited; TE Dalton Kincaid and G O'Cyrus Torrence full.",
-      "source": "NFL.com injury report",
-      "url": "https://www.nfl.com/injuries/"
+      "text": "FINAL (Fri). Buffalo: Josh Allen starts; no one out. QUESTIONABLE - CB Christian Benford (groin, missed two games), DL T.J. Sanders (shoulder). Bernard, Oliver, Chubb, Rousseau rest days only.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-list-two-questionable-210022082.html"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "BUF",
       "points": 0.5,
-      "reason": "New England is without WR A.J. Brown and RB Henderson, with LT Will Campbell, CB Davis and DT Barmore not practicing, while Buffalo is close to full strength. The stats model doesn't price non-QB injuries"
+      "reason": "New England is without DT Barmore, CB Davis, WR Brown and RB Henderson with three starting offensive linemen questionable, while Buffalo is near full strength. The stats model doesn't price non-QB injuries"
     }
   ]
 }

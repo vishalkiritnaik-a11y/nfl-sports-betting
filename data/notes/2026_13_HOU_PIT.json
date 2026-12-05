@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_HOU_PIT",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Pittsburgh (Wed): Mason Rudolph starts (schedule correct). S DeShon Elliott (knee) expected to have surgery and go on IR, likely out for season. DNP - CB Jalen Ramsey, CB Brandin Echols (quad), LB Jack Sawyer (knee), TE Darnell Washington. EDGE Alex Highsmith full. DL Derrick Harmon on IR.",
-      "source": "Steelers Depot",
-      "url": "https://steelersdepot.com/2026/12/steelers-week-13-wednesday-injury-report-highsmith-returns-in-full-five-others-dnp/"
+      "text": "FINAL (Fri). Houston: C.J. Stroud (ankle) full, starts. OUT - DE Danielle Hunter (hamstring), WR Kayshon Boutte (hip), WR Nikko Remigio (concussion), LB Jake Hansen (back), LB Jake Hummel (abdomen/groin). QUESTIONABLE - WR Tank Dell (shoulder), WR Marvin Harrison Jr. (hamstring, full Fri). Will Anderson Jr. cleared.",
+      "source": "Pittsburgh Steelers",
+      "url": "https://www.steelers.com/news/week-13-injury-report-texans"
     },
     {
-      "text": "Houston (Wed): QB C.J. Stroud (ankle) full. DE Will Anderson Jr. (eye) back at practice, limited. DNP - DE Danielle Hunter (hamstring), WR Kayshon Boutte (hip), WR Nikko Remigio (concussion), LBs Jake Hansen, Jake Hummel, Wade Woodaz. Limited - RB David Montgomery, WR Marvin Harrison Jr., G Ed Ingram, G Keylan Rutledge, TE Brevin Jordan. WRs Jayden Higgins and Jaylin Noel out for season.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri/Sat). Pittsburgh: Mason Rudolph starts (Rodgers released Nov 25; Will Howard backup; schedule correct). OUT - LB Jack Sawyer (knee), CB Brandin Echols (quad); S DeShon Elliott to IR. QUESTIONABLE - WR Michael Pittman Jr. (foot), TE Pat Freiermuth (illness), G Gennings Dunker (knee, activated from IR Saturday). Ramsey, Darnell Washington, Metcalf, Watt cleared.",
+      "source": "Pittsburgh Steelers",
+      "url": "https://www.steelers.com/news/steelers-make-roster-moves-ahead-of-texans-game"
     }
   ],
   "adjust": []

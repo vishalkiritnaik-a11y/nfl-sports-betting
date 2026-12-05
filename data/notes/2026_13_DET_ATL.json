@@ -1,16 +1,21 @@
 {
   "game_id": "2026_13_DET_ATL",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Detroit (Wed): DNP - G Tate Ratledge (knee), Edge Derrick Moore (ankle), LB Malcolm Rodriguez (ankle), CB Ennis Rakestraw Jr. (shoulder). Limited - S Brian Branch (shoulder), DE DJ Wonnum (back). RB Isiah Pacheco designated to return from IR, full; S Chuck Clark full.",
+      "text": "FINAL (Fri/Sat). Detroit: Jared Goff starts. OUT - CB Ennis Rakestraw Jr. (shoulder), LB Malcolm Rodriguez (ankle, placed on IR Saturday), RB Isiah Pacheco (back; not activated from IR, downgraded Saturday). QUESTIONABLE - G Tate Ratledge (knee), Edge Derrick Moore (ankle), Edge DJ Wonnum (back), S Brian Branch (shoulder).",
       "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
     },
     {
-      "text": "Atlanta (Wed): Michael Penix Jr. starts (schedule correct). DNP - WR Jahan Dotson (hamstring), CB Billy Bowman Jr. (hamstring), DE Za'Darius Smith. Limited - RB Bijan Robinson, G Matthew Bergeron (back), LB Divine Deablo, S DeMarcco Hellams (foot). WR Zachariah Branch (hamstring) full.",
-      "source": "NFL.com injury report",
-      "url": "https://www.nfl.com/injuries/"
+      "text": "FINAL (Fri). Atlanta QB Michael Penix Jr. (back) is QUESTIONABLE - full Thursday, felt it at walkthrough, DNP Friday, MRI results not reported. Andy Dalton took first-team reps Friday and starts if Penix can't (no qb_start set: still Penix per schedule). GAME-TIME DECISION.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions"
+    },
+    {
+      "text": "FINAL (Fri). Atlanta OUT - WR Jahan Dotson (hamstring), DB Billy Bowman Jr. (hamstring). DOUBTFUL - LB Divine Deablo (hamstring). QUESTIONABLE - G Matthew Bergeron (back), WR Zachariah Branch (hamstring), S DeMarcco Hellams (foot), DE Cameron Thomas. RB Bijan Robinson no designation.",
+      "source": "Atlanta Falcons",
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-michael-penix-lions-questionable-back"
     }
   ],
   "adjust": []

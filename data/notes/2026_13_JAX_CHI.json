@@ -1,17 +1,24 @@
 {
   "game_id": "2026_13_JAX_CHI",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Jacksonville (Wed): LT Walker Little and CB Jarrian Jones out for season. DNP - TE Brenton Strange and G Wyatt Milum (concussion protocol), RB Bhayshul Tuten (ankle/foot), WR Parker Washington (shoulder, coach says feeling better). Limited - WR Jakobi Meyers (ankle), TE Quintin Morris, LB Dennis Gardeck, S Kaevon Merriweather. Trevor Lawrence starts.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Jacksonville: Trevor Lawrence starts. OUT - LT Walker Little (knee, IR), OL Wyatt Milum (concussion), TE Brenton Strange (concussion), RB Bhayshul Tuten (ankle/foot), WR Parker Washington (shoulder), CB Jarrian Jones (knee, IR). QUESTIONABLE - G/T Patrick Mekari (back, activated from IR), S Kaevon Merriweather (foot), S Caleb Ransaw (hamstring, activated from IR). WR Jakobi Meyers no designation.",
+      "source": "Jacksonville Jaguars",
+      "url": "https://www.jaguars.com/news/friday-quick-hits-washington-strange-and-tuten-out"
     },
     {
-      "text": "Chicago (Wed): QB Caleb Williams (finger) full, starts. DNP - TE Colston Loveland (knee), CB Kyler Gordon (shoulder). TE Cole Kmet out for season. S Elijah Hicks cleared, full.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Chicago: Caleb Williams (finger) full, starts. OUT - TE Colston Loveland (knee). QUESTIONABLE - RT Darnell Wright (calf, hurt Thursday, DNP Friday; game-time call), CB Kyler Gordon (shoulder, missed two games), TE Hayden Large (IR, needs activation).",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CHI",
+      "points": 0.5,
+      "reason": "Jacksonville is without LT Little, OL Milum, TE Strange, WR Washington and RB Tuten, while Chicago is missing only TE Loveland with RT Wright and CB Gordon questionable. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

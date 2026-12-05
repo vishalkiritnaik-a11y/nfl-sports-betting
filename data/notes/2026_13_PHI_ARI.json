@@ -1,21 +1,16 @@
 {
   "game_id": "2026_13_PHI_ARI",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Arizona QB: Carson Beck (back) did not practice Wednesday; Arizona is preparing as if Kedon Slovis makes his first start (schedule still lists Beck). No qb_start set: Slovis has no prior start for the model to resolve, so the override would be ignored. WEEK-LONG QB QUESTION.",
-      "source": "ESPN",
-      "url": "https://www.espn.co.uk/nfl/story/_/id/50666540/cardinals-proceeding-kedon-slovis-start-vs-eagles"
+      "text": "FINAL (Fri). Arizona QB: Carson Beck (back) OUT; Kedon Slovis makes his first start (schedule now lists Slovis, correct); Josh Johnson backup.",
+      "source": "Arizona Sports",
+      "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-rule-carson-beck-jeremiyah-love-out-vs-eagles"
     },
     {
-      "text": "Arizona (Wed): DNP - S Budda Baker (rest/elbow), LBs Zaven Collins, Cody Simon (shoulder), Josh Sweat (rest/shoulder), Eku Leota, C Hjalte Froholdt, G Isaac Seumalo, RB Bam Knight (back). RB Jeremiyah Love's practice window opened but he's not expected back until Week 15.",
-      "source": "NFL.com injury report",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
-      "text": "Philadelphia (Wed): Joe Milton III starts (Hurts on IR, schedule correct). TE Dallas Goedert (shoulder) will miss the game. DNP - WR DeVonta Smith (glute/elbow), CB Jonathan Jones (ankle), S Marcus Epps (foot), OT Markel Bell (illness). Limited - RB Saquon Barkley (neck), CB Cooper DeJean (concussion), C Drew Kendall.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Arizona OUT - RB Jeremiyah Love (ankle, IR), RB Bam Knight (back), ILB Cody Simon (shoulder). QUESTIONABLE - OLB Zaven Collins (hip), OLB Eku Leota (ribs, DNP all week), OL Jon Gaines (ankle), CB Max Melton (foot). Budda Baker and Josh Sweat cleared. Philadelphia: Joe Milton III starts (Hurts IR). OUT - TE Dallas Goedert (shoulder), CB Jonathan Jones (ankle), S Marcus Epps (foot). DOUBTFUL - RB Tank Bigsby (IR). QUESTIONABLE - WR DeVonta Smith (glute/elbow; game-time call). Barkley, DeJean, Bell cleared; EDGE Jonathan Greenard DNP Friday with no status.",
+      "source": "PhillyVoice",
+      "url": "https://www.phillyvoice.com/eagles-cardinals-week-13-injury-report-analysis-2026/"
     }
   ],
   "adjust": []

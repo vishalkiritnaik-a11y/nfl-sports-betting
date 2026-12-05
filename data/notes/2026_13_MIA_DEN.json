@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_MIA_DEN",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Miami: WR Malik Washington (torn ACL) out for season. QB Malik Willis on IR, Kyle McCord starts (schedule correct). Wed DNP - OT Austin Jackson (elbow/knee), WR Jared Wayne. Limited - LB Willie Gay Jr. (neck), CB Julius Brents (neck), C Aaron Brewer, RB Ollie Gordon II, TE Greg Dulcich, several DBs. RB De'Von Achane out since September.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Miami: Kyle McCord starts (Willis IR). OUT - OT Austin Jackson (elbow/knee), P Bradley Pinion (groin), WR Jared Wayne (quad); WR Malik Washington out for season. QUESTIONABLE - C Aaron Brewer (shoulder), CB Julius Brents (neck/shoulder), LB Willie Gay Jr. (neck), all limited all week; S Zayne Anderson (neck).",
+      "source": "Miami Dolphins",
+      "url": "https://www.miamidolphins.com/team/injury-report"
     },
     {
-      "text": "Denver (Wed): RB RJ Harvey designated to return from IR, full; TE Caleb Lohner full; S Taylor Rapp full. WR Courtland Sutton, DE Zach Allen limited. RB J.K. Dobbins waived. Bo Nix starts.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri/Sat). Denver: Bo Nix starts; all active-roster players full Friday. RB RJ Harvey activated from IR Saturday. OUT - TE Caleb Lohner (foot, IR return window).",
+      "source": "Denver Gazette",
+      "url": "https://www.denvergazette.com/2026/12/05/broncos-activate-rb-rj-harvey-off-injured-reserve-to-face-miami/"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "DEN",
       "points": 0.5,
-      "reason": "Miami just lost its leading receiver Malik Washington for the season and has OT Jackson not practicing and much of its secondary limited, while Denver is getting RB Harvey back. The stats model doesn't price non-QB injuries"
+      "reason": "Miami is without leading receiver Washington, RT Jackson and its punter, with its center, a starting corner and an inside linebacker questionable, while Denver is fully healthy. The stats model doesn't price non-QB injuries"
     }
   ]
 }

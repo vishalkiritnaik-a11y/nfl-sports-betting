@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_CAR_MIN",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Carolina (Wed): QB Bryce Young (foot) full, starts. DNP: RB Chuba Hubbard, TE Darren Waller (knee), OT Monroe Freeling (knee), OLB Patrick Jones II (ankle). WR Xavier Legette (knee) placed on IR, possibly season-ending. RB Jonathon Brooks activated, full; LB Bobby Okereke full.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Carolina: Bryce Young (foot) full, starts. No one out. QUESTIONABLE - RT Monroe Freeling (knee), OT Rasheed Walker (groin), LB Bobby Okereke (foot), TE Feleipe Franks (wrist). Hubbard, Waller, Patrick Jones II cleared. RB Jonathon Brooks and OLB Thomas Incoom activated from IR; WR Xavier Legette on IR.",
+      "source": "Minnesota Vikings",
+      "url": "https://www.vikings.com/news/panthers-injury-report-week-13-2026-nfl-season"
     },
     {
-      "text": "Minnesota (Wed): Kirk Cousins starts (schedule correct). Limited: WR Jordan Addison (thumb), WR Justin Jefferson, LT Christian Darrisaw (shoulder), RT Brian O'Neill, DT Jalen Redmond, LB Kyle Van Noy. DNP: LB Blake Cashman (back), CB Isaiah Rodgers (thigh).",
-      "source": "NFL.com injury report",
-      "url": "https://www.nfl.com/injuries/"
+      "text": "FINAL (Fri). Minnesota: Kirk Cousins starts. OUT - LB Blake Cashman (back), CB Isaiah Rodgers (thigh). QUESTIONABLE - LT Christian Darrisaw (shoulder, DNP Friday), WR Jordan Addison (thumb), WR Myles Price (groin). Jefferson and O'Neill no designation.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/injuries/league/2026/REG13"
     }
   ],
   "adjust": []

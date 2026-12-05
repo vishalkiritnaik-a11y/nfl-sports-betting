@@ -1,21 +1,16 @@
 {
   "game_id": "2026_13_SF_NYG",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "San Francisco QB: Brock Purdy (ankle) limited Wednesday; GM John Lynch says he is in line to start if he passes all the markers (schedule lists Purdy). Backup Mac Jones also limited (ankle). Possible game-time call.",
+      "text": "FINAL (Fri). San Francisco: Shanahan says Brock Purdy is cleared and will start (schedule correct; Mac Jones started Week 12). Mac Jones (ankle) questionable, backup. OUT - WR Deebo Samuel (shoulder). QUESTIONABLE - WR Mike Evans (Achilles, limited Fri, trending toward playing), DT DeForest Buckner (stinger), G Dominick Puni (knee, DNP all week, likely out).",
       "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-line-start-163516792.html"
+      "url": "https://sports.yahoo.com/nfl/articles/49ers-giants-injury-report-final-211930986.html"
     },
     {
-      "text": "San Francisco (Wed): DNP - WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), G Dominick Puni (knee), DT DeForest Buckner (stinger), S Siran Neal. Limited - CB Renardo Green (knee), CB Upton Stout, WR Jordan Watkins, LB Dre Greenlaw. WRs Ricky Pearsall and Christian Kirk on IR.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
-    },
-    {
-      "text": "NY Giants (Wed): J.J. McCarthy starts (Jaxson Dart out; schedule correct); backup Jameis Winston (hamstring) limited. DNP - WR Malik Nabers (heel), OLB Abdul Carter (neck), RB Cam Skattebo (calf). RB Tyrone Tracy Jr. (IR) limited. Claimed DE Von Miller.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). NY Giants: J.J. McCarthy expected to start (Dart not on report; Winston full). OUT - RB Cam Skattebo (calf), S Tavierre Thomas (hamstring). DOUBTFUL - RB Tyrone Tracy Jr. (IR, not expected to be activated). QUESTIONABLE - WR Malik Nabers (heel) and OLB Abdul Carter (neck), both DNP all week and leaning out; CB Deonte Banks (hamstring), OT Francis Mauigoa (neck). If Nabers and Carter sit, the Giants' absences outweigh SF's.",
+      "source": "New York Giants",
+      "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl"
     }
   ],
   "adjust": []

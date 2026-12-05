@@ -1,21 +1,21 @@
 {
   "game_id": "2026_13_LAC_TB",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "LA Chargers QB: Justin Herbert returned to practice limited Wednesday but has NOT cleared the concussion protocol. Harbaugh: DJ Uiagalelei starts if Herbert isn't cleared (schedule lists Uiagalelei). WEEK-LONG QB QUESTION - if Herbert clears, set qb_start LAC Justin Herbert.",
-      "source": "ESPN",
-      "url": "https://www.espn.com/nfl/story/_/id/50670317/chargers-qb-justin-herbert-returns-practice-limited-basis"
-    },
-    {
-      "text": "LA Chargers (Wed): DNP - RB Kimani Vidal (MCL, out at least two weeks), RB Keaton Mitchell (knee), TE David Njoku (shoulder), WR Derius Davis (concussion), LB Daiyan Henley (knee), CB Tarheeb Still, G Logan Taylor, Edges Khalil Mack, Bud Dupree and Akheem Mesidor. Limited - WR Tre Harris, OLB Tuli Tuipulotu, DT Dalvin Tomlinson.",
-      "source": "NFL.com injury report",
-      "url": "https://www.nfl.com/injuries/"
-    },
-    {
-      "text": "Tampa Bay (Wed): RB Kenny Gainwell (shoulder) placed on IR. S Antoine Winfield Jr. (ankle) DNP. DT Calijah Kancey, LB SirVocea Dennis limited. WR Jalen McMillan (IR) practicing full. Baker Mayfield starts.",
+      "text": "FINAL (Fri). LA Chargers QB: Justin Herbert has cleared the concussion protocol and will start (schedule lists Herbert, correct); DJ Uiagalelei back to backup.",
       "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "url": "https://www.nfl.com/news/justin-herbert-clears-concussion-protocol-will-start-for-chargers-vs-buccaneers"
+    },
+    {
+      "text": "FINAL (Fri). LA Chargers OUT - RB Kimani Vidal (knee), LB Daiyan Henley (knee), G Logan Taylor (concussion), WR Derius Davis (concussion), WR Brenen Thompson (hamstring). QUESTIONABLE - TE David Njoku (shoulder), CB Tarheeb Still (ankle), OLB Bud Dupree (illness), WR Tre' Harris (back), T Travis Burke (shoulder). Cleared: RB Keaton Mitchell, Khalil Mack, Akheem Mesidor.",
+      "source": "Los Angeles Chargers",
+      "url": "https://www.chargers.com/news/justin-herbert-fantasy-buccaneers-injury-report-2026"
+    },
+    {
+      "text": "FINAL (Fri). Tampa Bay: Baker Mayfield starts. OUT - S Antoine Winfield Jr. (ankle), CB Josh Hayes (knee). QUESTIONABLE - WR Jalen McMillan (knee/calf). RB Kenny Gainwell (shoulder) reported to IR earlier in the week.",
+      "source": "Tampa Bay Buccaneers",
+      "url": "https://www.buccaneers.com/news/2026-game-preview-chargers-buccaneers-week-13"
     }
   ],
   "adjust": [
@@ -23,7 +23,7 @@
       "market": "all",
       "side": "TB",
       "points": 0.5,
-      "reason": "The Chargers are missing their top two running backs, TE Njoku, CB Still, LB Henley and a guard, with three edge rushers not practicing, against Tampa Bay's S Winfield and RB Gainwell. The stats model doesn't price non-QB injuries"
+      "reason": "The Chargers have five players out including RB Vidal, LB Henley and G Taylor, with TE Njoku, CB Still and OLB Dupree questionable, while Tampa Bay is missing S Winfield and CB Hayes. The stats model doesn't price non-QB injuries"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "game_id": "2026_13_DAL_SEA",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Dallas: TE Jake Ferguson (knee/ankle) has missed three games; DT Quinnen Williams (back) left Week 12 early; G Tyler Booker (high ankle) inactive; G T.J. Bass (knee) may need surgery; S P.J. Locke in concussion protocol. First practice report for the Monday game due Thursday.",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/01/nfl-injury-report-week-13/"
+      "text": "PRELIMINARY (Fri practice; final designations Saturday). Dallas: Dak Prescott starts. Ruled OUT - WR KaVontae Turpin (toe), WR Jonathan Mingo (ankle), RG T.J. Bass (knee). DNP Fri - TE Jake Ferguson (knee/ankle), LT Overton (shoulder), WR Camden Brown (illness). Limited - DT Quinnen Williams (expected to play), G Tyler Booker (high ankle). S P.J. Locke full.",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/nfl/cowboys/onsi/three-cowboys-ruled-out-updates-dallas-friday-injury-report"
     },
     {
-      "text": "Seattle: Sam Darnold remains the starter (schedule correct). Backup QB Drew Lock placed on IR (elbow); signed QB Nick Mullens. G Quenton Nelson (knee) could play; RT Abraham Lucas (ankle) expected out days to weeks.",
-      "source": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html"
+      "text": "PRELIMINARY (Fri practice). Seattle: Sam Darnold starts (schedule correct); Drew Lock on IR. RB Jadarian Price tore his ACL, out for season. DNP Fri - RT Abraham Lucas (ankle), WR Cooper Kupp (hip), G Anthony Bradford (knee), DT Jarran Reed (toe). G Quenton Nelson full, expected back.",
+      "source": "Seattle Seahawks",
+      "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys"
     }
   ],
   "adjust": []

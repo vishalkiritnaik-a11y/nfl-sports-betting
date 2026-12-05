@@ -1,21 +1,16 @@
 {
   "game_id": "2026_13_GB_NO",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "New Orleans QB: Tyler Shough (throwing-shoulder AC joint) DNP, will miss multiple weeks but not going on IR; Spencer Rattler starts (schedule listing correct).",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). Green Bay: Jordan Love starts. No one out; 10 QUESTIONABLE - RB Josh Jacobs (finger, missed two games), WR Christian Watson (concussion/rib, still in protocol), WR Matthew Golden (ankle), G Kevin Zeitler (back/ankle), CB Keisean Nixon (foot), TE Jonnu Smith (glute), S Javon Bullard (neck), Edge Lukas Van Ness (toe), LB Zaire Franklin (shin), DT Jonathan Ford (IR, needs activation). Micah Parsons no designation.",
+      "source": "Green Bay Packers",
+      "url": "https://www.packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report"
     },
     {
-      "text": "New Orleans (Wed): limited - TE Juwan Johnson (hamstring/wrist), TE Noah Fant (calf), RT Taliese Fuaga (knee), OT Asim Richards (knee), G David Edwards (hamstring). DNP - CB Quincy Riley (back).",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
-    },
-    {
-      "text": "Green Bay (Wed): RB Josh Jacobs (finger), WR Christian Watson (concussion protocol), WR Matthew Golden (ankle), Edge Micah Parsons (knee), Edge Lukas Van Ness, LB Zaire Franklin all limited; G Kevin Zeitler (back/ankle) only DNP. WR Jayden Reed out for season. Jordan Love starts.",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "text": "FINAL (Fri). New Orleans: QB Tyler Shough (shoulder) OUT, Spencer Rattler starts (schedule correct). QUESTIONABLE - CB Martin Emerson Jr. (shin, DNP Thu/Fri, leans out), CB Quincy Riley (back). Fuaga, Juwan Johnson, Fant, Edwards, Richards cleared.",
+      "source": "New Orleans Saints",
+      "url": "https://www.neworleanssaints.com/news/injury-report-green-bay-packers-vs-new-orleans-saints-2026-nfl-week-13-friday"
     }
   ],
   "adjust": []

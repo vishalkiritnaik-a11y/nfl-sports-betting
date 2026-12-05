@@ -1,21 +1,16 @@
 {
   "game_id": "2026_13_CIN_CLE",
-  "updated": "2026-12-03T17:30:00Z",
+  "updated": "2026-12-05T21:00:00Z",
   "items": [
     {
-      "text": "Cleveland QB: Deshaun Watson out for the season (knee); Shedeur Sanders starts (schedule listing correct), Dillon Gabriel backup.",
-      "source": "Browns.com",
-      "url": "https://www.clevelandbrowns.com/news/shedeur-sanders-becomes-starting-quarterback-for-the-browns-ahead-of-week-13"
+      "text": "FINAL (Fri). Cincinnati QB Joe Burrow (ankle) QUESTIONABLE - limited Wed, full Thu, limited Fri; expected to start but listed as a surprise. GAME-TIME DECISION. WR Tee Higgins (hamstring) questionable but full Friday, likely plays. LB Demetrius Knight Jr. (knee) downgraded to OUT Saturday, did not travel.",
+      "source": "Cincinnati Bengals",
+      "url": "https://www.bengals.com/news/week-13-2026-injury-report-browns-bengals"
     },
     {
-      "text": "Cincinnati (Wed): QB Joe Burrow (ankle) limited, expected to start. WR Tee Higgins (hamstring) DNP again - availability in doubt. DT Jonathan Allen DNP; DT B.J. Hill limited; G Dalton Risner (knee) full.",
+      "text": "FINAL (Fri). Cleveland: Shedeur Sanders starts (Watson on IR, schedule correct). OUT - DE Derek Barnett (hamstring), WR Malachi Corley (quad). QUESTIONABLE - WR Denzel Boston (quad, DNP all week). TE Harold Fannin Jr. (concussion) cleared; WR Jerry Jeudy, WR KC Concepcion no designation.",
       "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
-    },
-    {
-      "text": "Cleveland (Wed): DNP - WR Denzel Boston (quad), WR Malachi Corley (quad), TE Harold Fannin Jr. (concussion), DE Derek Barnett (hamstring), DT Mason Graham (shoulder). Limited - WR Jerry Jeudy (hip), WR KC Concepcion (hamstring), C Elgton Jenkins (knee), G Austin Barber, T Tytus Howard, S Grant Delpit (quad).",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2"
+      "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
     }
   ],
   "adjust": []
