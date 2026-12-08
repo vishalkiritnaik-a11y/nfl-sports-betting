@@ -1,0 +1,29 @@
+{
+  "game_id": "2026_14_HOU_WAS",
+  "updated": "2026-12-08T17:00:00Z",
+  "items": [
+    {
+      "text": "EARLY (Tue). Washington QB Jayden Daniels (ankle sprain, left Wk 13 early; Marcus Mariota finished) had a clean MRI and is expected to practice this week with a chance to play. Schedule still lists Daniels; switch to Mariota if he is ruled out.",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/quinn-daniels-ankle-will-practice-this-week"
+    },
+    {
+      "text": "EARLY (Tue). Washington other injuries - WR Antonio Williams (knee, out weeks), TBD WR Luke McCaffrey (neck), CB Amik Robertson (ankle). IR/season - WR Terry McLaurin, WR Jaylin Lane, LT Laremy Tunsil (triceps), DT Daron Payne (foot), DT Javon Kinlaw, LB Leo Chenal.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    },
+    {
+      "text": "EARLY (Tue). Houston: C.J. Stroud starts. TBD - DE Danielle Hunter (hamstring), WR Kayshon Boutte (hip), OT Aireontae Ersery (groin). IR - LB Azeez Al-Shaair (groin), WR Jaylin Noel (toe), DT Mario Edwards Jr. (ACL), WR Jayden Higgins (ACL).",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "HOU",
+      "points": 0.5,
+      "reason": "Washington is without WRs McLaurin, Lane and A. Williams, LT Tunsil and DTs Payne and Kinlaw plus LB Chenal, a heavier load than Houston missing LB Al-Shaair and two WRs with Hunter TBD. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

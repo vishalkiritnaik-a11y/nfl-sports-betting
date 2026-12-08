@@ -1,0 +1,25 @@
+{
+  "game_id": "2026_14_ATL_CLE",
+  "updated": "2026-12-08T17:00:00Z",
+  "items": [
+    {
+      "text": "Atlanta QB Michael Penix Jr. (left shoulder) RULED OUT for Week 14; Andy Dalton (40 attempts in relief vs DET) in line to start. qb_start ATL = Andy Dalton.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
+    },
+    {
+      "text": "EARLY (Tue). Atlanta TBD - WR Jahan Dotson (hamstring; missed Wk 13), WR Beaux Collins (concussion), TE Austin Hooper (head), S Sydney Brown (calf). IR - LB Divine Deablo (forearm), RB Brian Robinson Jr. (hamstring), S DeLarrin Turner-Yell, DT Da'Shawn Hand.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    },
+    {
+      "text": "EARLY (Tue). Cleveland: Shedeur Sanders starts (Deshaun Watson knee, season). No active injuries listed. IR - LB Carson Schwesinger (tibia/fibula, season), G Teven Jenkins (back), LB Jeremiah Owusu-Koramoah (neck). RB Raheim Sanders activated.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    }
+  ],
+  "adjust": [],
+  "qb_start": {
+    "ATL": "Andy Dalton"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_14_PIT_JAX",
+  "updated": "2026-12-08T17:00:00Z",
+  "items": [
+    {
+      "text": "EARLY (Tue). Pittsburgh: Mason Rudolph starts (third straight). TBD - RB Rico Dowdle (concussion; chance to clear), LB Jack Sawyer (knee), CB Brandin Echols (quad). IR - S DeShon Elliott (season), DT Derrick Harmon (foot).",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    },
+    {
+      "text": "EARLY (Tue). Jacksonville: Trevor Lawrence starts. TBD - RB Bhayshul Tuten (ankle/foot), WR Parker Washington (shoulder), TE Brenton Strange (concussion), OT Cole Van Lanen (knee), G Wyatt Milum (concussion) - all missed Wk 13. IR - LT Walker Little, RT Anton Harrison (ACL), CB Jarrian Jones, S Eric Murray, DT DaVon Hamilton.",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "PIT",
+      "points": 0.5,
+      "reason": "Jacksonville has both starting tackles (Little, Harrison) on IR and five more starters or skill players (Van Lanen, Milum, Strange, Washington, Tuten) TBD after missing Week 13, against Pittsburgh's S Elliott and DT Harmon. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

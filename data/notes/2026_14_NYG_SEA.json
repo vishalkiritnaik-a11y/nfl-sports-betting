@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_14_NYG_SEA",
+  "updated": "2026-12-08T17:00:00Z",
+  "items": [
+    {
+      "text": "EARLY (Tue). NY Giants: J.J. McCarthy starts (Jaxson Dart IR). TBD - RB Cam Skattebo (calf; HC 'pretty optimistic'), LB Abdul Carter (neck stinger), OT Francis Mauigoa (neck). RB Tyrone Tracy Jr. (IR, window open) may return. IR - CB Greg Newsome II (4-6 weeks), LB Brian Burns (ACL, season), LB Tremaine Edmunds (season).",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    },
+    {
+      "text": "EARLY (Tue). Seattle: Sam Darnold starts (Drew Lock IR; Jalen Milroe backup). TBD - RT Abraham Lucas (ankle), DT Jarran Reed (toe). IR - RB Jadarian Price (ACL), G Anthony Bradford (knee), TE Elijah Arroyo, RB George Holani (MCL).",
+      "source": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "SEA",
+      "points": 0.5,
+      "reason": "The Giants are without edge Burns, LB Edmunds and CB Newsome with Carter, Skattebo and OT Mauigoa uncertain, more than Seattle's out RB Price and G Bradford with Lucas and Reed TBD. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}
