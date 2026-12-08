@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-08T22:02:03Z",
+ "last_run": "2026-12-08T22:07:47Z",
  "season": 2026,
  "week": 14,
  "trigger_slot": null,
@@ -16,7 +16,7 @@
    "wind_kickoff_mph": 3.5,
    "gust_mph": 10.1,
    "precip_prob_pct": 8,
-   "lead_hours": 51.2,
+   "lead_hours": 51.1,
    "total_delta": -0.02
   },
   "2026_14_TB_BAL": {
@@ -27,7 +27,7 @@
    "wind_kickoff_mph": 8.8,
    "gust_mph": 18.3,
    "precip_prob_pct": 1,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": -0.0
   },
   "2026_14_NO_CAR": {
@@ -38,7 +38,7 @@
    "wind_kickoff_mph": 6.4,
    "gust_mph": 13.6,
    "precip_prob_pct": 30,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": 0.0
   },
   "2026_14_ATL_CLE": {
@@ -49,7 +49,7 @@
    "wind_kickoff_mph": 13.0,
    "gust_mph": 28.2,
    "precip_prob_pct": 71,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": -1.53
   },
   "2026_14_TEN_DET": {
@@ -63,7 +63,7 @@
    "wind_kickoff_mph": 16.7,
    "gust_mph": 22.4,
    "precip_prob_pct": 34,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": -3.41
   },
   "2026_14_DEN_NYJ": {
@@ -74,7 +74,7 @@
    "wind_kickoff_mph": 8.9,
    "gust_mph": 15.0,
    "precip_prob_pct": 0,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": 0.0
   },
   "2026_14_IND_PHI": {
@@ -85,7 +85,7 @@
    "wind_kickoff_mph": 9.1,
    "gust_mph": 15.0,
    "precip_prob_pct": 1,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": 0.0
   },
   "2026_14_HOU_WAS": {
@@ -96,7 +96,7 @@
    "wind_kickoff_mph": 9.3,
    "gust_mph": 17.7,
    "precip_prob_pct": 1,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": 0.0
   },
   "2026_14_KC_CIN": {
@@ -107,7 +107,7 @@
    "wind_kickoff_mph": 8.8,
    "gust_mph": 24.4,
    "precip_prob_pct": 78,
-   "lead_hours": 116.0,
+   "lead_hours": 115.9,
    "total_delta": 0.0
   },
   "2026_14_LAC_LV": {
@@ -121,7 +121,7 @@
    "wind_kickoff_mph": 2.9,
    "gust_mph": 6.3,
    "precip_prob_pct": 32,
-   "lead_hours": 119.4,
+   "lead_hours": 119.3,
    "total_delta": 0.0
   },
   "2026_14_LA_SF": {
@@ -132,7 +132,7 @@
    "wind_kickoff_mph": 4.0,
    "gust_mph": 9.2,
    "precip_prob_pct": 1,
-   "lead_hours": 119.4,
+   "lead_hours": 119.3,
    "total_delta": 0.0
   },
   "2026_14_BUF_GB": {
@@ -143,7 +143,7 @@
    "wind_kickoff_mph": 4.0,
    "gust_mph": 7.2,
    "precip_prob_pct": 3,
-   "lead_hours": 123.3,
+   "lead_hours": 123.2,
    "total_delta": -0.96
   },
   "2026_14_PIT_JAX": {
@@ -154,7 +154,7 @@
    "wind_kickoff_mph": 11.9,
    "gust_mph": 30.6,
    "precip_prob_pct": 39,
-   "lead_hours": 147.2,
+   "lead_hours": 147.1,
    "total_delta": -0.97
   }
  }
