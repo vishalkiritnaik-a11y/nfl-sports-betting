@@ -1,16 +1,16 @@
 {
   "game_id": "2026_14_MIN_NE",
-  "updated": "2026-12-08T17:00:00Z",
+  "updated": "2026-12-10T20:00:00Z",
   "items": [
     {
-      "text": "EARLY (Mon estimate, TNF; statuses set Wed). Minnesota: Kirk Cousins starts. DNP - WR Myles Price (groin), CB Isaiah Rodgers (thigh), OLB Andrew Van Ginkel (shoulder). LIMITED - WR Jordan Addison (thumb), LB Blake Cashman (back), LT Christian Darrisaw (shoulder), CB Charles Demmings (shoulder), G Joe Huber (knee). IR - G Donovan Jackson (knee), TE Josh Oliver (biceps).",
-      "source": "Minnesota Vikings",
-      "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
+      "text": "FINAL (TNF). Minnesota: Kirk Cousins starts. OUT - OLB Andrew Van Ginkel (shoulder; reported season-ending), CB Isaiah Rodgers (thigh), WR Myles Price (groin). QUESTIONABLE - LB Blake Cashman (back; full Wed). Addison, Darrisaw, Demmings, Huber all full Wed, no status. IR - G Donovan Jackson, TE Josh Oliver.",
+      "source": "Sports Betting Dime / NFL.com final report",
+      "url": "https://www.sportsbettingdime.com/news/nfl/final-injury-reports-for-patriots-vs-vikings-key-updates-on-maye-van-ginkel-cashman-more/"
     },
     {
-      "text": "EARLY (Mon estimate). New England: Tommy DeVito starts (Drake Maye, fibula, DNP; reportedly out at least six weeks). LIMITED - DT Christian Barmore (knee), CB Carlton Davis III (knee), WR DeMario Douglas (ankle), LB Christian Elliss (foot), FB Reggie Gilliam, CB Marcus Jones (ankle), RT Morgan Moses (foot), CB Charles Woods (ankle). IR - WR A.J. Brown (hamstring, earliest Wk 16), RB TreVeyon Henderson (illness), G Mike Onwenu (season).",
-      "source": "Minnesota Vikings",
-      "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season"
+      "text": "FINAL (TNF). New England: Tommy DeVito starts (2-0 as starter). OUT - QB Drake Maye (fibula). No other game statuses (Barmore, Davis, Moses, Elliss, Woods full). IR - WR A.J. Brown (hamstring, earliest Wk 16).",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
     }
   ],
   "adjust": []

@@ -1,16 +1,21 @@
 {
   "game_id": "2026_14_CHI_MIA",
-  "updated": "2026-12-08T17:00:00Z",
+  "updated": "2026-12-10T20:00:00Z",
   "items": [
     {
-      "text": "EARLY (Tue). Chicago: Caleb Williams starts (finger, not expected to miss time). OUT - TE Colston Loveland (knee, week-to-week). TBD - CB Kyler Gordon (shoulder). IR - TE Cole Kmet (season), LT Braxton Jones (season), S Coby Bryant (knee), DE Dayo Odeyingbo (quad, eligible to return).",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      "text": "WED. Chicago: Caleb Williams starts. DNP - TE Colston Loveland (knee), Blackwell (ankle). LIMITED - RB Swift (knee). FULL - CB Kyler Gordon (shoulder). IR - TE Cole Kmet, LT Braxton Jones, S Coby Bryant.",
+      "source": "Sharp Football Analysis (Wed practice reports)",
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
     },
     {
-      "text": "EARLY (Tue). Miami: Kyle McCord starts unless QB Malik Willis (groin, IR, practice window open) is activated - coach says Willis 'might be able to return' Wk 14. TBD - RB Ollie Gordon II (ankle, 'sore'), OT Austin Jackson (elbow/knee), CB JuJu Brents (neck), LB Willie Gay Jr. (neck). Season-ending - RB De'Von Achane (ACL), WR Malik Washington (ACL), DT Zach Sieler (biceps).",
-      "source": "Forbes",
-      "url": "https://www.forbes.com/sites/bryantoporek/2026/12/07/fantasy-football-week-14-injury-report-jahmyr-gibbs-jayden-daniels-tee-higgins-and-more/"
+      "text": "QB UNDECIDED. Miami: Malik Willis (groin) returned to practice Wed (limited, 21-day IR window opened); HC Jeff Hafley on Wed: 'No, I do not' know who starts - Willis and Kyle McCord sharing reps. Schedule lists McCord; switch qb_start to Willis if he is activated and named.",
+      "source": "Yardbarker",
+      "url": "https://www.yardbarker.com/nfl/articles/jeff_hafley_addresses_dolphins_qb_uncertainty_and_makes_major_leadership_announcement/s1_17098_44692400"
+    },
+    {
+      "text": "WED. Miami other: DNP - OT Austin Jackson (elbow/knee), RB Ollie Gordon II (ankle), Wayne (quad). LIMITED - CB JuJu Brents (neck/shoulder), Trader Jr., Woodard, Moore, Anderson. Season-ending - RB De'Von Achane, WR Malik Washington, DT Zach Sieler.",
+      "source": "Sharp Football Analysis (Wed practice reports)",
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
     }
   ],
   "adjust": []

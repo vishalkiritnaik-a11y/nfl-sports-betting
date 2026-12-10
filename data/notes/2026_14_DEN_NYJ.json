@@ -1,16 +1,16 @@
 {
   "game_id": "2026_14_DEN_NYJ",
-  "updated": "2026-12-08T17:00:00Z",
+  "updated": "2026-12-10T20:00:00Z",
   "items": [
     {
-      "text": "EARLY (Tue). Denver: Bo Nix starts; no active injuries listed. IR - TE Caleb Lohner (foot, must be activated by Dec 9), OLB Jonah Elliss (ankle).",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      "text": "WED. Denver: Bo Nix starts; no players on the NFL.com Week 14 injury list. IR - OLB Jonah Elliss (ankle).",
+      "source": "NFL.com injury report",
+      "url": "https://www.nfl.com/injuries/"
     },
     {
-      "text": "EARLY (Tue). New York Jets: Geno Smith starts. TBD - WR Omar Cooper Jr. (ankle/hip; expected to practice Tue), LB David Bailey (knee). IR - G Anez Cooper (could play Sun), WR Arian Smith (ACL, season), DT David Onyemata (core surgery).",
-      "source": "DraftKings Network",
-      "url": "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/"
+      "text": "WED. NY Jets: Geno Smith starts. DNP - Freeland (back). LIMITED - Phillips (ankle), Sherwood (toe), M. Moore (knee). FULL - WR Omar Cooper Jr. (ankle/groin), G Anez Cooper (shoulder). IR - WR Arian Smith, DT David Onyemata.",
+      "source": "Sharp Football Analysis (Wed practice reports)",
+      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
     }
   ],
   "adjust": []
