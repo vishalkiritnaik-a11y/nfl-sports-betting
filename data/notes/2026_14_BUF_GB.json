@@ -1,17 +1,24 @@
 {
   "game_id": "2026_14_BUF_GB",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Buffalo: Josh Allen starts. DNP - DE Greg Rousseau (knee), Dawkins (personal). FULL - Sanders (shoulder). IR - WR Joshua Palmer.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Buffalo: Josh Allen starts. OUT - DE Greg Rousseau (knee). IR - WR Joshua Palmer.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Green Bay: Jordan Love starts. DNP - G Aaron Banks (elbow/shoulder), Van Ness (toe/biceps), S. Moore (rib). LIMITED - Parsons (knee), RB Jacobs (finger/ankle), WR Golden (ankle), CB Watson, Oliver, Monk, DT Jonathan Ford (calf). FULL - G Kevin Zeitler. Season-ending - WR Jayden Reed, DT Javon Hargrave, LB Edgerrin Cooper.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Green Bay: Jordan Love starts. OUT - WR Skyy Moore (rib), LB Collin Oliver (calf). QUESTIONABLE - RB Josh Jacobs (finger/ankle), G Aaron Banks (elbow/shoulder), G Sean Rhyan (ankle), DT Jacob Monk (quad), DT Jonathan Ford (calf). Season-ending - WR Jayden Reed, DT Javon Hargrave, LB Edgerrin Cooper.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "BUF",
+      "points": 0.5,
+      "reason": "Green Bay has WR Reed, DT Hargrave and LB Cooper out for the season with RB Jacobs and two guards questionable, against Buffalo missing DE Rousseau and WR Palmer. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

@@ -1,22 +1,29 @@
 {
   "game_id": "2026_14_CHI_MIA",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Chicago: Caleb Williams starts. DNP - TE Colston Loveland (knee), Blackwell (ankle). LIMITED - RB Swift (knee). FULL - CB Kyler Gordon (shoulder). IR - TE Cole Kmet, LT Braxton Jones, S Coby Bryant.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Chicago: Caleb Williams starts. OUT - TE Colston Loveland (knee), Josh Blackwell (ankle). QUESTIONABLE - RB D'Andre Swift (knee; Kyle Monangai leads if he sits). IR - TE Cole Kmet, LT Braxton Jones, S Coby Bryant.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "QB UNDECIDED. Miami: Malik Willis (groin) returned to practice Wed (limited, 21-day IR window opened); HC Jeff Hafley on Wed: 'No, I do not' know who starts - Willis and Kyle McCord sharing reps. Schedule lists McCord; switch qb_start to Willis if he is activated and named.",
-      "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/nfl/articles/jeff_hafley_addresses_dolphins_qb_uncertainty_and_makes_major_leadership_announcement/s1_17098_44692400"
+      "text": "SAT. Miami: Kyle McCord starts - team did not activate Malik Willis (groin) from IR; Willis ruled out. Matches the schedule, so no qb_start.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
     },
     {
-      "text": "WED. Miami other: DNP - OT Austin Jackson (elbow/knee), RB Ollie Gordon II (ankle), Wayne (quad). LIMITED - CB JuJu Brents (neck/shoulder), Trader Jr., Woodard, Moore, Anderson. Season-ending - RB De'Von Achane, WR Malik Washington, DT Zach Sieler.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Miami other: OUT - LB Trey Moore (ankle), Jared Wayne (quad). DOUBTFUL - RB Ollie Gordon II (ankle), RT Austin Jackson (elbow/knee). QUESTIONABLE - S Dante Trader Jr. Season-ending - RB De'Von Achane, WR Malik Washington, DTs Zach Sieler, Jordan Phillips and Zeek Biggers; IR - Chris Johnson.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CHI",
+      "points": 0.75,
+      "reason": "Miami has lost three defensive tackles (Sieler, Phillips, Biggers) and RB Achane for the season with RT Jackson and RB Gordon doubtful, far more than Chicago's out TEs Loveland and Kmet, LT B. Jones and S Bryant. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

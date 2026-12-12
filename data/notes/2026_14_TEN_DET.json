@@ -1,16 +1,16 @@
 {
   "game_id": "2026_14_TEN_DET",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Tennessee: Cam Ward starts. DNP - LT Dan Moore Jr. (biceps), DE John Franklin-Myers (back/foot), T. Jones (hamstring). LIMITED - G Chandler Zavala, Slater, Burgess. FULL - CB Alontae Taylor, WR Carnell Tate. Out/IR - WR Wan'Dale Robinson, WR Chimere Dike, RB Tyjae Spears, G Peter Skoronski.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Tennessee: Cam Ward starts. OUT - LT Dan Moore Jr. (biceps), Truman Jones (hamstring). QUESTIONABLE - DE John Franklin-Myers (back/foot), G Chandler Zavala (hamstring), Jackson Slater (foot), Micah Robinson (illness). Out/IR - WR Wan'Dale Robinson, WR Chimere Dike, RB Tyjae Spears, G Peter Skoronski.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Detroit: Jared Goff starts. DNP - RB Jahmyr Gibbs (ankle; Campbell says 'feeling better'), RT Penei Sewell (knee, expected out rest of season), DL Tyler Lacy. LIMITED - DE Derrick Moore, Rakestraw. FULL - RB Isiah Pacheco. IR - DE Aidan Hutchinson, LB Jack Campbell, C Cade Mays.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
+      "text": "FINAL. Detroit: Jared Goff starts. OUT - RT Penei Sewell (knee), DL Tyler Lacy, LB Joe Bachie. QUESTIONABLE (GAME-TIME) - RB Jahmyr Gibbs (ankle; limited Fri, says he feels good), DE Derrick Moore, CB Ennis Rakestraw Jr. RB Isiah Pacheco (back) went to IR. IR - DE Aidan Hutchinson, LB Jack Campbell, C Cade Mays.",
+      "source": "RotoWire (Friday injury updates)",
+      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163"
     }
   ],
   "adjust": []

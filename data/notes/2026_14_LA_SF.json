@@ -1,17 +1,24 @@
 {
   "game_id": "2026_14_LA_SF",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. LA Rams: Matthew Stafford full. DNP - DE Myles Garrett, LB Omar Speights (MCL), RB Kyren Williams (turf toe), WR Atwell. LIMITED - C Coleman Shelton, S Curl. IR - WR Puka Nacua, WR Davante Adams, TE Terrance Ferguson, TE Davis Allen, DT Poona Ford.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. LA Rams: Matthew Stafford cleared - starts. OUT - LB Omar Speights (knee). DOUBTFUL - Josh Wallace (hamstring). QUESTIONABLE - DE Myles Garrett (no injury listed). Kyren Williams not designated. IR - WR Puka Nacua, WR Davante Adams, TE Terrance Ferguson, TE Davis Allen, DT Poona Ford.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. San Francisco: Brock Purdy starts. OUT - S Malik Mustapha, DT C.J. West. DNP - WR Deebo Samuel Sr. (shoulder), G Dominick Puni (knee), Evans (Achilles); McCaffrey/Warner/Greenlaw rest. IR - OT Colton McKivitz, WR Christian Kirk, WR Ricky Pearsall.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. San Francisco: Brock Purdy starts. QUESTIONABLE (GAME-TIME) - WR Mike Evans (Achilles), WR Deebo Samuel Sr. (shoulder), G Dominick Puni (knee), Upton Stout (shoulder). IR - S Malik Mustapha (forearm), OT Colton McKivitz, WR Christian Kirk, WR Ricky Pearsall.",
+      "source": "RotoWire (Friday injury updates)",
+      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "SF",
+      "points": 0.5,
+      "reason": "The Rams are without WRs Nacua and Adams, both top TEs and DT Ford, more than San Francisco's out S Mustapha, OT McKivitz and WRs Kirk and Pearsall with Evans and Samuel game-time calls. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

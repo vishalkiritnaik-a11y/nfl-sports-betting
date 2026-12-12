@@ -1,17 +1,24 @@
 {
   "game_id": "2026_14_LAC_LV",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. LA Chargers: Justin Herbert starts. DNP - LB Daiyan Henley (knee), Njoku (shoulder), RB Kimani Vidal (knee), Davis (concussion), Harris (back), Mack/Jefferson (rest). LIMITED - G Logan Taylor (concussion). IR - S Derwin James Jr., LT Rashawn Slater, C Tyler Biadasz.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. LA Chargers: Justin Herbert starts. OUT - LB Daiyan Henley (knee), RB Kimani Vidal (knee). QUESTIONABLE (GAME-TIME) - WR Tre Harris (back), WR Theo Wease Jr. (groin), Travis Burke (shoulder). IR - S Derwin James Jr., LT Rashawn Slater, C Tyler Biadasz.",
+      "source": "RotoWire (Friday injury updates)",
+      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163"
     },
     {
-      "text": "WED. Las Vegas: Fernando Mendoza starts. LIMITED - TE Brock Bowers (ankle), CB Jermod McCoy (knee). DNP - Luter Jr. (hamstring), Crosby (back). FULL - DT Adam Butler. IR - G Jackson Powers-Johnson.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Las Vegas: Fernando Mendoza starts. OUT - DT JJ Pegues (elbow), CB Darrell Luter Jr. (hamstring). QUESTIONABLE - TE Brock Bowers (ankle; expected to play). IR - G Jackson Powers-Johnson.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "LV",
+      "points": 0.5,
+      "reason": "The Chargers are without S Derwin James, LT Slater, C Biadasz, LB Henley and RB Vidal with two WRs game-time decisions, more than Las Vegas missing G Powers-Johnson, DT Pegues and CB Luter. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

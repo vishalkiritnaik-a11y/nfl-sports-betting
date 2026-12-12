@@ -1,24 +1,17 @@
 {
   "game_id": "2026_14_NYG_SEA",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. NY Giants: J.J. McCarthy starts. DNP - RB Cam Skattebo (calf), CB Colton Hood (concussion). LIMITED - OLB Abdul Carter (neck), WR Malik Nabers (heel), RT Jermaine Eluemunor (ankle), RG Francis Mauigoa (neck), RB Tyrone Tracy Jr. (hamstring), S Tavierre Thomas. IR - CB Greg Newsome II, LB Brian Burns, LB Tremaine Edmunds.",
-      "source": "Seahawks.com",
-      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks"
+      "text": "FINAL. NY Giants: J.J. McCarthy starts. QUESTIONABLE - RB Tyrone Tracy Jr. (hamstring), CB Colton Hood (concussion), CB Korie Black (groin). Abdul Carter, Cam Skattebo, Malik Nabers and Francis Mauigoa carry no designation. IR - CB Greg Newsome II, LB Brian Burns, LB Tremaine Edmunds.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED (walkthrough estimate). Seattle: Sam Darnold starts (Drew Lock IR). DNP - RT Abraham Lucas (ankle), RB Emanuel Wilson (shoulder), JSN (rest). LIMITED - G Quenton Nelson (knee), LB Ernest Jones IV (knee), CB Nehemiah Pritchett (hamstring). FULL - DT Jarran Reed. IR - RB Jadarian Price, G Anthony Bradford, TE Elijah Arroyo, RB George Holani.",
-      "source": "Seahawks.com",
-      "url": "https://www.seahawks.com/news/week-14-injury-report-giants-at-seahawks"
+      "text": "FINAL. Seattle: Sam Darnold starts (minor ankle, not on report). OUT - RT Abraham Lucas (ankle), CB Nehemiah Pritchett (hamstring). DOUBTFUL - DT Jarran Reed (toe). QUESTIONABLE - G Quenton Nelson (knee), P Michael Dickson (personal). IR - RB Jadarian Price, G Anthony Bradford, TE Elijah Arroyo.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
-  "adjust": [
-    {
-      "market": "all",
-      "side": "SEA",
-      "points": 0.5,
-      "reason": "The Giants are without edge Burns, LB Edmunds and CB Newsome with Carter, Skattebo and OT Mauigoa uncertain, more than Seattle's out RB Price and G Bradford with Lucas and Reed TBD. The stats model doesn't price non-QB injuries"
-    }
-  ]
+  "adjust": []
 }

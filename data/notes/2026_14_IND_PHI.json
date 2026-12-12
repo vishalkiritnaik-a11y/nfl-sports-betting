@@ -1,17 +1,24 @@
 {
   "game_id": "2026_14_IND_PHI",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Indianapolis: Anthony Richardson starts. DNP - DE Arden Key (ankle), TE Will Mallory (hamstring). LIMITED - RB Seth McGowan (hamstring). FULL - CB Charvarius Ward, OT Jalen Travis. IR - WR Alec Pierce, TE Mo Alie-Cox.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Indianapolis: Anthony Richardson starts. OUT - DE Arden Key (ankle), TE Will Mallory (hamstring). QUESTIONABLE - RB Seth McGowan (hamstring), TE Andrew Ogletree (knee), DE Micheal Clemons (toe). IR - WR Alec Pierce, TE Mo Alie-Cox.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Philadelphia: Joe Milton III starts (full; Hurts IR). DNP - TE Dallas Goedert (shoulder), LB Jeremiah Trotter Jr. (concussion/elbow), CB Jonathan Jones (ankle), CB Riq Woolen (quad), CB Ringo (hamstring), E. Moore (illness). LIMITED - Mailata (ankle), S Marcus Epps, D. Smith, B. Young, Campbell, Mitchell. Secondary depth is thin - recheck Friday statuses.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Philadelphia: Joe Milton III starts (Hurts IR). OUT - TE Dallas Goedert (shoulder), LB Jeremiah Trotter Jr. (concussion/elbow), CBs Jonathan Jones (ankle), Kelee Ringo (hamstring) and Riq Woolen (quad). QUESTIONABLE - RB Tank Bigsby (abdomen), CB Kenny Moore (foot).",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "IND",
+      "points": 0.5,
+      "reason": "Philadelphia is down three cornerbacks (Woolen, J. Jones, Ringo) plus LB Trotter and TE Goedert, against Indianapolis missing DE Key, TE Mallory and WR Pierce. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

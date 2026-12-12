@@ -1,16 +1,16 @@
 {
   "game_id": "2026_14_TB_BAL",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Tampa Bay: Baker Mayfield starts. DNP - S Antoine Winfield Jr. (ankle), Godwin (shoulder), Mauch (knee/hamstring). LIMITED - Kancey (ankle). IR - RB Kenneth Gainwell, CB Benjamin Morrison.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Tampa Bay: Baker Mayfield starts. OUT - S Antoine Winfield Jr. (ankle), OT Justin Skule (calf). QUESTIONABLE - WR Chris Godwin (shoulder), G Cody Mauch (knee/hamstring). IR - RB Kenneth Gainwell, CB Benjamin Morrison.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Baltimore: Jacoby Brissett starts (Lamar Jackson IR, thumb). DNP - WR Rashod Bateman (illness), EDGE Trey Hendrickson (elbow), Campbell (rest). LIMITED - DT Nnamdi Madubuike (hamstring), S Jaylinn Hawkins (knee), G Vega Ioane (hand), Kone, Loop. IR - C Ethan Pocic, OLB Tavius Robinson, TE Durham Smythe.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/"
+      "text": "FINAL. Baltimore: Jacoby Brissett starts (Lamar Jackson out, thumb surgery). OUT - EDGE Trey Hendrickson (elbow). DOUBTFUL - WR Rashod Bateman (illness). QUESTIONABLE - G Vega Ioane (hand), CB Bilhal Kone (quad), K Tyler Loop (groin). IR - C Ethan Pocic, OLB Tavius Robinson, TE Durham Smythe.",
+      "source": "Buccaneers.com (game preview)",
+      "url": "https://www.buccaneers.com/news/2026-game-preview-buccaneers-ravens-week-14"
     }
   ],
   "adjust": []

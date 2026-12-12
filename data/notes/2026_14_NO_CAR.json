@@ -1,16 +1,16 @@
 {
   "game_id": "2026_14_NO_CAR",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. New Orleans: Spencer Rattler starts (Tyler Shough DNP, shoulder). DNP - Kamara, CB Martin Emerson Jr., Brown, Donaldson (no injuries listed). LIMITED - Smyth, D. Edwards, Riley.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. New Orleans: Spencer Rattler starts - QB Tyler Shough (right shoulder) OUT. OUT - RB CJ Donaldson (knee, IR), WR Barion Brown (knee), CB Martin Emerson Jr. (shin). QUESTIONABLE - DE Carl Granderson (hip), K Charlie Smyth (hip).",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Carolina: Bryce Young full (foot). DNP - Waller (knee), P. Jones II (ankle), Hubbard (rest). LIMITED - LT Ikem Ekwonu (knee; returning from PUP), Lewis, Hunt. IR - CB Jaycee Horn, WR Xavier Legette, RT Taylor Moton.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Carolina: Bryce Young starts. OUT - DE Patrick Jones II (ankle). QUESTIONABLE - TE Darren Waller (knee), LT Ikem Ekwonu (knee), Feleipe Franks (wrist). IR - CB Jaycee Horn, WR Xavier Legette, RT Taylor Moton.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
   "adjust": []

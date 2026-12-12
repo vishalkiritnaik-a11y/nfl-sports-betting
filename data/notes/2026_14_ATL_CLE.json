@@ -1,21 +1,21 @@
 {
   "game_id": "2026_14_ATL_CLE",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "Atlanta QB Michael Penix Jr. (left shoulder) RULED OUT for Week 14; Andy Dalton (40 attempts in relief vs DET) in line to start. qb_start ATL = Andy Dalton.",
+      "text": "Atlanta QB Michael Penix Jr. (left shoulder) RULED OUT for Week 14; Andy Dalton (40 attempts in relief vs DET) starts. qb_start ATL = Andy Dalton.",
       "source": "NFL.com",
       "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
     },
     {
-      "text": "WED. Atlanta: Andy Dalton starts. DNP - WR London (hip), WR Beaux Collins (concussion), Bowman Jr. (hamstring). LIMITED - TE Pitts (foot), WR Jahan Dotson (hamstring), S Sydney Brown (calf), Dexter (knee), Ebukam, Branch, Hellams. IR - LB Divine Deablo, RB Brian Robinson Jr., S Turner-Yell, DT Hand.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Atlanta other: OUT - WR Beaux Collins (concussion), DL LaCale London (hip), S Billy Bowman Jr. (hamstring). QUESTIONABLE - TE Kyle Pitts (foot), DT Gervon Dexter (knee), S Sydney Brown (calf), Samson Ebukam (hamstring), Cameron Williams (illness). IR - LB Divine Deablo, RB Brian Robinson Jr.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     },
     {
-      "text": "WED. Cleveland: Shedeur Sanders starts. DNP - RB Judkins (concussion), G Teven Jenkins (knee/groin), TE Fannin Jr. (groin), Graham, Pride (concussion), Howard. LIMITED - WR Jeudy (hip), Boston, Barnett, Concepcion, Corley, Hall Jr., Q. Williams. IR - LB Carson Schwesinger, LB Jeremiah Owusu-Koramoah.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Cleveland: Shedeur Sanders starts. OUT - RB Quinshon Judkins (concussion). QUESTIONABLE - Michael Hall Jr. (ankle/knee). IR - LB Carson Schwesinger, LB Jeremiah Owusu-Koramoah.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
   "adjust": [],

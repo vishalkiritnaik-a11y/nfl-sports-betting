@@ -1,21 +1,16 @@
 {
   "game_id": "2026_14_HOU_WAS",
-  "updated": "2026-12-10T20:00:00Z",
+  "updated": "2026-12-12T17:00:00Z",
   "items": [
     {
-      "text": "WED. Washington QB Jayden Daniels (ankle; also left hand/elbow on report) LIMITED Wed after clean MRI; trending toward playing. Marcus Mariota (26 att in relief Wk 13) would start if he can't. Schedule lists Daniels.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Washington: Jayden Daniels (ankle) practiced in full and has no designation - starts. OUT - WR Luke McCaffrey (neck), WR Antonio Williams (knee), DE Charles Omenihu (calf). QUESTIONABLE - LB Jordan Magee (ankle). IR/season - WR Terry McLaurin, WR Jaylin Lane, LT Laremy Tunsil, DT Daron Payne, DT Javon Kinlaw, LB Leo Chenal.",
+      "source": "theScore",
+      "url": "https://www.thescore.com/nfl/news/3680686/commanders-daniels-practices-in-full-wont-be-limited-vs-texans"
     },
     {
-      "text": "WED. Washington other: DNP - WR Antonio Williams (knee), WR Luke McCaffrey (neck), CB Amik Robertson (ankle), Luvu (illness), Cosmi (knee), Pole, Diggs (rest). IR/season - WR Terry McLaurin, WR Jaylin Lane, LT Laremy Tunsil, DT Daron Payne, DT Javon Kinlaw, LB Leo Chenal.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
-    },
-    {
-      "text": "WED. Houston: C.J. Stroud starts. DNP - DE Danielle Hunter (hamstring), OT Aireontae Ersery (groin), WR Kayshon Boutte (hip), Dell (shoulder), Hansen (back), T. Brown (finger). IR - LB Azeez Al-Shaair, WR Jaylin Noel, DT Mario Edwards Jr., WR Jayden Higgins.",
-      "source": "Sharp Football Analysis (Wed practice reports)",
-      "url": "https://www.sharpfootballanalysis.com/betting/nfl-injury-report-this-week-all-32-teams/"
+      "text": "FINAL. Houston: C.J. Stroud starts; DE Danielle Hunter not on final report (plays). OUT - OT Aireontae Ersery (groin), OT Trent Brown (finger), WR Kayshon Boutte (hip), LB Jake Hansen (back). QUESTIONABLE - WR Tank Dell (shoulder). IR - RB David Montgomery (knee), LB Azeez Al-Shaair, WR Jaylin Noel, WR Jayden Higgins, DT Mario Edwards Jr.",
+      "source": "NFL.com (Week 14 final injury report)",
+      "url": "https://www.nfl.com/news/nfl-week-14-injury-report-2026-season"
     }
   ],
   "adjust": [
@@ -23,7 +18,7 @@
       "market": "all",
       "side": "HOU",
       "points": 0.5,
-      "reason": "Washington is without WRs McLaurin, Lane and A. Williams, LT Tunsil and DTs Payne and Kinlaw plus LB Chenal, a heavier load than Houston missing LB Al-Shaair and two WRs with Hunter TBD. The stats model doesn't price non-QB injuries"
+      "reason": "Washington is without WRs McLaurin, Lane, A. Williams and McCaffrey, LT Tunsil, DTs Payne and Kinlaw and LB Chenal, a heavier load than Houston's two out tackles, RB Montgomery, LB Al-Shaair and WRs. The stats model doesn't price non-QB injuries"
     }
   ]
 }
