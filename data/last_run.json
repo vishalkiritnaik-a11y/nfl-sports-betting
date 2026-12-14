@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T02:13:39Z",
+ "last_run": "2026-12-14T21:54:22Z",
  "season": 2026,
  "week": 14,
  "trigger_slot": null,
@@ -48,25 +48,17 @@
    "status": "observed"
   },
   "2026_14_BUF_GB": {
-   "status": "forecast",
-   "roof_type": "outdoor",
-   "temp_f": 31.4,
-   "wind_mph": 10.5,
-   "wind_kickoff_mph": 6.5,
-   "gust_mph": 26.6,
-   "precip_prob_pct": 0,
-   "lead_hours": -0.9,
-   "total_delta": -1.06
+   "status": "observed"
   },
   "2026_14_PIT_JAX": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 66.9,
+   "temp_f": 66.5,
    "wind_mph": 6.6,
-   "wind_kickoff_mph": 6.3,
-   "gust_mph": 11.4,
-   "precip_prob_pct": 85,
-   "lead_hours": 23.0,
+   "wind_kickoff_mph": 4.3,
+   "gust_mph": 14.1,
+   "precip_prob_pct": 76,
+   "lead_hours": 3.3,
    "total_delta": 0.0
   }
  }
