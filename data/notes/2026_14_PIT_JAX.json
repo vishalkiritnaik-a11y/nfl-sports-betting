@@ -1,16 +1,26 @@
 {
   "game_id": "2026_14_PIT_JAX",
-  "updated": "2026-12-12T17:00:00Z",
+  "updated": "2026-12-14T21:55:00Z",
   "items": [
     {
-      "text": "PRELIM (MNF). Pittsburgh: Mason Rudolph starts. OUT - LB Jack Sawyer, CB Brandin Echols, CB Donte Kent (PUP). QUESTIONABLE - RB Rico Dowdle (DNP Sat after full Fri; was cleared from concussion). T.J. Watt and Cam Heyward full Sat. IR - S DeShon Elliott, DT Derrick Harmon, G Mason McCormick, WR Michael Pittman Jr.",
-      "source": "Steelers.com",
-      "url": "https://www.steelers.com/news/week-14-injury-report-jaguars"
+      "text": "FINAL (MNF). Pittsburgh: Mason Rudolph starts (threw for PIT in Weeks 12-13). OUT - LB Jack Sawyer (knee), CB Brandin Echols (quad), CB Donte Kent (knee). QUESTIONABLE - RB Rico Dowdle (cleared concussion protocol, full Fri, missed Sat practice with illness; game-time decision). IR - S DeShon Elliott, DT Derrick Harmon, G Mason McCormick, WR Michael Pittman Jr.",
+      "source": "Sports Betting Dime (final injury reports, Dec 14)",
+      "url": "https://www.sportsbettingdime.com/news/nfl/final-steelers-vs-jaguars-injury-reports-updates-on-dowdle-tuten-washington/"
     },
     {
-      "text": "PRELIM (MNF). Jacksonville: Trevor Lawrence starts. LIMITED Thu-Fri - WR Jakobi Meyers, WR Parker Washington (went inside after Fri warmups), RB Bhayshul Tuten (no helmet Fri), OT Cole Van Lanen, S A. Johnson. FULL - G Wyatt Milum, TE Brenton Strange (Thu). Game statuses due Saturday. IR - LT Walker Little, RT Anton Harrison, CB Jarrian Jones, S Eric Murray, DT DaVon Hamilton, WR Travis Hunter.",
-      "source": "RotoWire (Friday injury updates)",
-      "url": "https://www.rotowire.com/football/article/nfl-injury-report-friday-updates-week-14-151163"
+      "text": "Rico Dowdle missed Saturday's practice with an illness after clearing the concussion protocol; listed questionable.",
+      "source": "Yardbarker (Steelers Night Shift)",
+      "url": "https://www.yardbarker.com/nfl/articles/steelers_night_shift_dowdles_surprising_illness_wilson_hounds_graham_jaguars_lose_top_receiver/s1_17101_44703771"
+    },
+    {
+      "text": "FINAL (MNF). Jacksonville: Trevor Lawrence starts. OUT - WR Parker Washington (shoulder; team leader with 748 rec yds, 6 TD). QUESTIONABLE - RB Bhayshul Tuten (ankle/foot; limited all week, NFL Network's Garafolo says he is expected to play). FULL Sat - WR Jakobi Meyers, OT Cole Van Lanen, TE Quintin Morris, S Caleb Ransaw. IR - LT Walker Little, RT Anton Harrison, CB Jarrian Jones, S Eric Murray, DT DaVon Hamilton, WR Travis Hunter.",
+      "source": "Steelers Depot (Jaguars Saturday injury report)",
+      "url": "https://steelersdepot.com/2026/12/jaguars-week-14-saturday-injury-report-star-receiver-ruled-out-bhayshul-tuten-questionable/"
+    },
+    {
+      "text": "Bhayshul Tuten trending toward playing Monday after missing the last two games.",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/jaguars-bhayshul-tuten-trending-toward-playing-monday/"
     }
   ],
   "adjust": []
