@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_15_SEA_PHI",
+  "updated": "2026-12-15T21:00:00Z",
+  "items": [
+    {
+      "text": "TUE (prelim). Seattle: Sam Darnold starts (Drew Lock on IR). OUT - S T. Okada (knee). QUESTIONABLE - RT Abraham Lucas (ankle), CB Nehemiah Pritchett (hamstring), DT Jarran Reed (toe), WR I. Charles (concussion). IR - RB Jadarian Price, G Anthony Bradford, RB George Holani.",
+      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
+      "url": "https://www.cbssports.com/nfl/injuries/"
+    },
+    {
+      "text": "TUE (prelim). Philadelphia: Joe Milton III expected to start - Sirianni said Milton was pulled late in the 27-0 loss to Indianapolis because of the score, not benched (Tanner McKee threw 9 passes in mop-up). Jalen Hurts on IR. DOUBTFUL - TE Dallas Goedert (shoulder). QUESTIONABLE - CBs Riq Woolen (quad), Kelee Ringo (hamstring), Jonathan Jones (ankle), Mekhi Carter (ribs); LB Jeremiah Trotter Jr. (concussion). All five CB/LB/TE missed Week 14.",
+      "source": "NBC Sports (Sirianni: Milton not benched) / CBS Sports",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/sirianni-milton-was-not-benched-in-week-14"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "SEA",
+      "points": 0.5,
+      "reason": "Philadelphia's secondary (Woolen, Ringo, J. Jones) plus LB Trotter and TE Goedert all missed Week 14 and are questionable or doubtful again, more than Seattle's questionable RT Lucas, CB Pritchett and DT Reed. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

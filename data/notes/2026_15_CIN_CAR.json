@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_15_CIN_CAR",
+  "updated": "2026-12-15T21:00:00Z",
+  "items": [
+    {
+      "text": "TUE (prelim). Cincinnati: Joe Burrow starts. No starters carry a Week 15 designation; IR - TE Erick All (ACL), TE Tanner Hudson.",
+      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
+      "url": "https://www.cbssports.com/nfl/injuries/"
+    },
+    {
+      "text": "TUE (prelim). Carolina: Bryce Young starts. OUT - LB Devin Lloyd (groin). QUESTIONABLE - TE Darren Waller (knee; missed Week 14), OLB Patrick Jones II (ankle). PUP/IR returns possible - LT Ikem Ekwonu, CB Jaycee Horn. IR - OTs Taylor Moton and Brady Christensen, WR Xavier Legette, OLB Nic Scourton.",
+      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
+      "url": "https://www.cbssports.com/nfl/injuries/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CIN",
+      "points": 0.5,
+      "reason": "Carolina is without LB Lloyd, OTs Moton and Christensen and WR Legette with TE Waller questionable, while Cincinnati has no starters on the report. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

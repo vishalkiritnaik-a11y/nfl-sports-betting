@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_15_SF_LAC",
+  "updated": "2026-12-15T21:00:00Z",
+  "items": [
+    {
+      "text": "TUE (prelim, estimated report - first practice Tue). San Francisco: Brock Purdy starts. CB Deommodore Lenoir (knee, possible MCL; imaging Monday) QUESTIONABLE and at risk to miss. QUESTIONABLE - WR Mike Evans (Achilles soreness), WR Deebo Samuel (shoulder), CB Upton Stout (shoulder), OL Dominick Puni (knee), LBs Dre Greenlaw and Luke Gifford (neck), backup QB Mac Jones (ankle). IR - WRs Christian Kirk, De'Zhaun Stribling, Ricky Pearsall; DT C. West; S M. Mustapha.",
+      "source": "Yahoo Sports (49ers initial Week 15 report) / CBS Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html"
+    },
+    {
+      "text": "TUE (prelim, estimated). LA Chargers: Justin Herbert starts. DNP - RB Kimani Vidal (knee, doubtful), LB Daiyan Henley (knee). LIMITED - S Derwin James Jr. (hamstring, IR designated to return), TE David Njoku (shoulder), WR Tre' Harris (back), T Travis Burke (shoulder). IR - OTs Rashawn Slater, B. Taylor, T. Penning; LB D. Perryman; FB A. Ingold; QB Trey Lance (groin).",
+      "source": "Chargers.com (Week 15 estimated injury report)",
+      "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "SF",
+      "points": 0.5,
+      "reason": "The Chargers are without three tackles on IR (Slater, Taylor, Penning), LB Henley and RB Vidal with S James, TE Njoku and WR Harris limited, heavier than San Francisco's injured receivers and CB Lenoir. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

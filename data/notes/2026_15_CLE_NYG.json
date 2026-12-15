@@ -1,0 +1,17 @@
+{
+  "game_id": "2026_15_CLE_NYG",
+  "updated": "2026-12-15T21:00:00Z",
+  "items": [
+    {
+      "text": "TUE (prelim). Cleveland: Shedeur Sanders starts (Watson on IR). QUESTIONABLE - RB Quinshon Judkins (concussion, still in protocol; out Week 14), WR Denzel Boston (concussion). IR - LB Carson Schwesinger (lower leg).",
+      "source": "NBC Sports / Rotoworld Week 15 injury report",
+      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"
+    },
+    {
+      "text": "TUE (prelim). NY Giants: J.J. McCarthy starts (Dart on IR). QUESTIONABLE - WR Darnell Mooney (knee), S Jevon Holland (AC joint), C B. Hudson (foot). IR - DE C. Golston (neck, new), CB Greg Newsome II, LBs Brian Burns and Tremaine Edmunds.",
+      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
+      "url": "https://www.cbssports.com/nfl/injuries/"
+    }
+  ],
+  "adjust": []
+}
