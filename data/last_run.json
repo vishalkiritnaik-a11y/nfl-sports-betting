@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-16T04:53:31Z",
+ "last_run": "2026-12-16T05:22:09Z",
  "season": 2026,
  "week": 15,
  "trigger_slot": null,
@@ -19,7 +19,7 @@
    "wind_kickoff_mph": 4.8,
    "gust_mph": 7.4,
    "precip_prob_pct": 0,
-   "lead_hours": 89.1,
+   "lead_hours": 88.6,
    "total_delta": 0.0
   },
   "2026_15_CHI_BUF": {
@@ -30,7 +30,7 @@
    "wind_kickoff_mph": 9.2,
    "gust_mph": 23.9,
    "precip_prob_pct": 10,
-   "lead_hours": 92.4,
+   "lead_hours": 92.0,
    "total_delta": -1.18
   },
   "2026_15_CIN_CAR": {
@@ -41,7 +41,7 @@
    "wind_kickoff_mph": 4.8,
    "gust_mph": 8.1,
    "precip_prob_pct": 1,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": 0.0
   },
   "2026_15_MIA_GB": {
@@ -52,7 +52,7 @@
    "wind_kickoff_mph": 9.3,
    "gust_mph": 22.4,
    "precip_prob_pct": 17,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": -0.22
   },
   "2026_15_JAX_HOU": {
@@ -63,7 +63,7 @@
    "wind_kickoff_mph": 5.7,
    "gust_mph": 7.8,
    "precip_prob_pct": 33,
-   "lead_hours": 109.1
+   "lead_hours": 108.6
   },
   "2026_15_CLE_NYG": {
    "status": "forecast",
@@ -73,7 +73,7 @@
    "wind_kickoff_mph": 7.5,
    "gust_mph": 15.0,
    "precip_prob_pct": 1,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": 0.0
   },
   "2026_15_BAL_PIT": {
@@ -84,7 +84,7 @@
    "wind_kickoff_mph": 11.0,
    "gust_mph": 31.8,
    "precip_prob_pct": 9,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": -0.51
   },
   "2026_15_NO_TB": {
@@ -95,7 +95,7 @@
    "wind_kickoff_mph": 7.1,
    "gust_mph": 8.1,
    "precip_prob_pct": 2,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": 0.0
   },
   "2026_15_IND_TEN": {
@@ -106,7 +106,7 @@
    "wind_kickoff_mph": 7.5,
    "gust_mph": 15.7,
    "precip_prob_pct": 0,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": 0.0
   },
   "2026_15_ATL_WAS": {
@@ -117,7 +117,7 @@
    "wind_kickoff_mph": 6.0,
    "gust_mph": 10.7,
    "precip_prob_pct": 1,
-   "lead_hours": 109.1,
+   "lead_hours": 108.6,
    "total_delta": 0.0
   },
   "2026_15_NYJ_ARI": {
@@ -128,7 +128,7 @@
    "wind_kickoff_mph": 3.8,
    "gust_mph": 4.5,
    "precip_prob_pct": 0,
-   "lead_hours": 112.2
+   "lead_hours": 111.7
   },
   "2026_15_DAL_LA": {
    "status": "indoor"
@@ -147,7 +147,7 @@
    "wind_kickoff_mph": 19.6,
    "gust_mph": 47.6,
    "precip_prob_pct": 0,
-   "lead_hours": 140.4,
+   "lead_hours": 139.9,
    "total_delta": -4.93
   }
  }
