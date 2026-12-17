@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NO_TB",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). New Orleans: Spencer Rattler starts - Tyler Shough (AC joint) OUT. OUT - WR Barion Brown (knee). QUESTIONABLE - CB Martin Emerson Jr. (shin), LB P. Werner (hamstring). IR - RB CJ Donaldson, DT C. Miller.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "THU. New Orleans: Spencer Rattler starts. OUT - QB Tyler Shough (shoulder), WR Barion Brown (knee). DNP Thursday - LBs Pete Werner and Kaden Elliss (hamstrings), CB Martin Emerson Jr. (shin; downgraded). RB Alvin Kamara rest. OT Kelvin Banks (toe) limited.",
+      "source": "Buccaneers.com Bucs-Saints injury report Dec 17",
+      "url": "https://buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
     },
     {
-      "text": "TUE (prelim). Tampa Bay: Baker Mayfield starts. QUESTIONABLE - WR Chris Godwin Jr. (shoulder), S Antoine Winfield Jr. (ankle; out Week 14), OT Justin Skule (calf), LB Anthony Anzalone. IR - RB Kenneth Gainwell, CB B. Morrison.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "THU. Tampa Bay: Baker Mayfield starts. DNP Wed+Thu - S Antoine Winfield Jr. (ankle), OT Justin Skule (calf), LB Alex Anzalone (ankle), RB Bucky Irving (ankle/personal). WR Chris Godwin Jr. DNP Thursday (shoulder/rest).",
+      "source": "Buccaneers.com Bucs-Saints injury report Dec 17",
+      "url": "https://buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
     }
   ],
   "adjust": []

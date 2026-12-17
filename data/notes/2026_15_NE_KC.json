@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NE_KC",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). New England: QB Tommy DeVito (ribs) did not practice Tuesday, questionable at best for Monday night; Vrabel 'would imagine' he plays. If not, Behren Morton (no regular-season attempts) starts. Drake Maye OUT (lower leg, expected Week 17). DOUBTFUL - OT C. Lomu (knee). IR - WR A.J. Brown, RB TreVeyon Henderson, G Mike Onwenu, LBs K. Jacobs and Q. Hutchins, S D. Pettus.",
-      "source": "NBC Sports (no practice for DeVito Tuesday)",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/no-practice-for-devito-ribs-tuesday"
+      "text": "THU (first official report for Monday). New England: QB Tommy DeVito (chest/ribs) returned Wednesday, LIMITED Thursday, didn't throw in the media window; expects to play. Behren Morton starts if not. Drake Maye OUT (fibula). DNP - OT Caleb Lomu (knee). LIMITED - RB Rhamondre Stevenson (knee), OTs Will Campbell (ankle) and Morgan Moses (knee), WR DeMario Douglas. IR - WR A.J. Brown, G Mike Onwenu.",
+      "source": "RotoWire (DeVito limited Thursday) / SI Patriots Week 15 injury report",
+      "url": "https://rotowire.com/football/headlines/tommy-devito-injury-limited-in-thursdays-practice-653770"
     },
     {
-      "text": "TUE (prelim). Kansas City: Patrick Mahomes (hamstring, hurt late vs CIN) listed QUESTIONABLE but says he expects to play; may be less mobile. Justin Fields next up. QUESTIONABLE - DT Omarr Norman-Lott (knee). IR - CB L'Jarius Sneed (return eligible), WR Tyquan Thornton.",
-      "source": "NBC Sports (Mahomes expects to play vs NE)",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-14/mahomes-hamstring-expects-to-play-vs-patriots"
+      "text": "THU. Kansas City: Patrick Mahomes (left hamstring) FULL participant Thursday, expects no mobility limits. Every Chiefs player practiced - DT Omarr Norman-Lott and LB Jeff Bassa limited; CB L'Jarius Sneed practicing off IR.",
+      "source": "ESPN (Mahomes expects to play Monday vs Patriots)",
+      "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "KC",
       "points": 0.5,
-      "reason": "New England has WR Brown, RB Henderson, G Onwenu and two linebackers on IR with OT Lomu doubtful, against Kansas City missing CB Sneed and DT Norman-Lott. The stats model doesn't price non-QB injuries"
+      "reason": "New England has WR Brown and G Onwenu on IR, OT Lomu out and both starting tackles limited, while every Kansas City player practiced. The stats model doesn't price non-QB injuries"
     }
   ]
 }

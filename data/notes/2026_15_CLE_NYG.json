@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_CLE_NYG",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). Cleveland: Shedeur Sanders starts (Watson on IR). QUESTIONABLE - RB Quinshon Judkins (concussion, still in protocol; out Week 14), WR Denzel Boston (concussion). IR - LB Carson Schwesinger (lower leg).",
-      "source": "NBC Sports / Rotoworld Week 15 injury report",
-      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-15-injury-report-tucker-kraft-tears-mcl-judkins-still-in-protocol-trevor-lawrence-concussed"
+      "text": "THU. Cleveland: Shedeur Sanders starts. RB Quinshon Judkins (concussion) and WR Denzel Boston (concussion/quad) DNP Wed+Thu, likely out. DNP Wednesday - C Elgton Jenkins (knee/groin), OT Tytus Howard (knee), DE Jared Verse (illness), DT Maliek Collins (elbow). IR - LB Carson Schwesinger.",
+      "source": "Yahoo (Judkins update via Cleveland.com) / Giants.com injury report",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-does-not-bode-well-181148042.html"
     },
     {
-      "text": "TUE (prelim). NY Giants: J.J. McCarthy starts (Dart on IR). QUESTIONABLE - WR Darnell Mooney (knee), S Jevon Holland (AC joint), C B. Hudson (foot). IR - DE C. Golston (neck, new), CB Greg Newsome II, LBs Brian Burns and Tremaine Edmunds.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "WED report. NY Giants: J.J. McCarthy starts (Dart IR). DNP - C Bryan Hudson (ankle, likely out), WR Darnell Mooney (knee), G Francis Mauigoa (shoulder). LIMITED - S Jevon Holland (shoulder/groin). IR - Brian Burns, Tremaine Edmunds, Greg Newsome II.",
+      "source": "Giants.com injury report vs Browns",
+      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-browns-week-15-metlife-stadium"
     }
   ],
   "adjust": []

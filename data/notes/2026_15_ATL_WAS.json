@@ -1,17 +1,24 @@
 {
   "game_id": "2026_15_ATL_WAS",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). Atlanta: Andy Dalton starts again - Michael Penix Jr. (AC joint) on IR, expected back Week 18. QUESTIONABLE - WR Beaux Collins (concussion), CB Billy Bowman Jr. (hamstring), OT Cameron Williams (illness), DE LaCale London (hip). IR - RB Brian Robinson Jr. (return eligible), LBs Jalon Walker, Divine Deablo, DE Da'Shawn Hand.",
-      "source": "Yahoo Sports (Week 15 injury report, Dec 14)",
-      "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-15-latest-news-updates-for-jahmyr-gibbs-patrick-mahomes-dandre-swift-and-more-for-fantasy-football-playoffs-181213942.html"
+      "text": "THU. Atlanta: Andy Dalton starts (Penix IR, eligible Week 18). DNP - DB Billy Bowman Jr. (hamstring). Limited - TE Kyle Pitts (foot), RB Brian Robinson Jr. (hamstring), DT LaCale London, CB C.J. Henderson. WR Beaux Collins cleared to full.",
+      "source": "AtlantaFalcons.com Thursday injury report",
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-13-players-limited-defensive-line-week-15-commanders"
     },
     {
-      "text": "TUE (prelim). Washington: Jayden Daniels starts (played through ankle in Week 14 OT win). OUT - WR Dyami Brown (knee). QUESTIONABLE - WR Antonio Williams (meniscus), DE Charles Omenihu (calf), OT Sam Cosmi (ankle). IR - WRs Terry McLaurin, Jaylin Lane, Luke McCaffrey; LT Laremy Tunsil.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "THU. Washington: Jayden Daniels starts (full both days, elbow; ankle off report). OUT - WR Dyami Brown (knee). DNP Wed+Thu - G/OT Sam Cosmi (ankle/knee), DE Charles Omenihu (calf; Quinn: 'long shot'). WR Antonio Williams (knee) downgraded to DNP Thursday. IR - WRs Terry McLaurin, Luke McCaffrey; LT Laremy Tunsil.",
+      "source": "Commanders.com Week 15 injury report",
+      "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "ATL",
+      "points": 0.5,
+      "reason": "Washington is down WRs Brown and A. Williams, OL Cosmi and DE Omenihu on top of McLaurin and Tunsil on IR, while Atlanta's only DNP is DB Bowman. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

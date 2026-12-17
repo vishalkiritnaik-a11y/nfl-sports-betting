@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NYJ_ARI",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). NY Jets: Geno Smith starts. OUT - OT Blake Freeland (back). IR returns possible - G Anez Cooper, OT M. Mitchell.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "WED report (walkthrough, estimated). NY Jets: Geno Smith starts. OT Blake Freeland (back) projected out. Limited - WR Adonai Mitchell (hip), DL Harrison Phillips (ankle), OT Max Mitchell and EDGE Tyler Baron (return designations).",
+      "source": "NewYorkJets.com Wednesday injury report",
+      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-wednesday-12-16-2026"
     },
     {
-      "text": "TUE (prelim). Arizona QB UNSETTLED: schedule lists Kedon Slovis (won his first start vs PHI before the Week 14 bye), but the team's Week 15 depth chart lists Carson Beck (back, questionable) as QB1 - 'by no means final'; LaFleur has not named a starter. No qb_start set until a starter is confirmed. RB Jeremiyah Love (ankle) designated to return from IR, expected back. IR - QB Gardner Minshew, LT Paris Johnson Jr., WR Michael Wilson, RB Trey Benson, CB Will Johnson.",
-      "source": "Arizona Sports (Week 15 depth chart, Dec 15)",
-      "url": "https://arizonasports.com/nfl/arizona-cardinals/carson-beck-listed-as-qb1-ahead-of-kedon-slovis-on-cardinals-depth-chart"
+      "text": "THU. Arizona: LaFleur named Kedon Slovis the starter Wednesday; Carson Beck (back) is the backup - matches the schedule, no qb_start needed. RB Jeremiyah Love (ankle) practiced Wed+Thu, set to be activated from IR. Limited Wednesday - OG Jon Gaines II, OLB Eku Leota, CB Max Melton, LB Cody Simon.",
+      "source": "Arizona Sports (Cardinals injury report / Slovis named starter)",
+      "url": "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-injury-report-jets-love"
     }
   ],
   "adjust": []

@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_CHI_BUF",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). Chicago: Caleb Williams starts (playing through finger injury). OUT - TE Colston Loveland (MCL), TE Stephen Carlson (ACL), LB Devin Bush (ACL). DOUBTFUL - CB Cam Lewis (ankle). QUESTIONABLE - RB D'Andre Swift (knee; missed Week 14), DE Austin Booker (oblique). IR - TE Cole Kmet, LT Braxton Jones, CB Josh Blackwell.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "THU FINAL. Chicago: Caleb Williams starts (not on the final report). OUT - TE Colston Loveland (knee), DB Cam Lewis (ankle), CB Clark Phillips III (knee), OL Ozzy Trapilo (foot). QUESTIONABLE - DE Austin Booker (oblique; game-time decision), S Coby Bryant (knee), TE Hayden Large. RB D'Andre Swift full all week, no designation. IR - TE Cole Kmet, LT Braxton Jones.",
+      "source": "Bleacher Nation Bears Week 15 injury report",
+      "url": "https://www.bleachernation.com/bears/2026/12/17/bears-injury-report-wk-15/"
     },
     {
-      "text": "TUE (prelim). Buffalo: Josh Allen starts. QUESTIONABLE - DE Greg Rousseau (knee; out Week 14). IR - CB Dee Alford (forearm, new), WR Joshua Palmer (hamstring).",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "THU FINAL. Buffalo: Josh Allen starts (no QB on report). OUT - TE Keleki Latu (thumb). QUESTIONABLE - DE Greg Rousseau (knee; limited all week, missed Week 14). IR - CB Dee Alford, WR Joshua Palmer.",
+      "source": "BuffaloBills.com injury report vs Bears",
+      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "BUF",
       "points": 0.5,
-      "reason": "Chicago is without LB Bush (torn ACL), both top tight ends and CB Lewis with RB Swift uncertain, more than Buffalo missing DE Rousseau, CB Alford and WR Palmer. The stats model doesn't price non-QB injuries"
+      "reason": "Chicago rules out TE Loveland, two corners (Lewis, Phillips) and OL Trapilo with DE Booker a game-time call, against only TE Latu out for Buffalo. The stats model doesn't price non-QB injuries"
     }
   ]
 }

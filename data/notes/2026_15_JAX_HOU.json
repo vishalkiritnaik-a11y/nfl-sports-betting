@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_JAX_HOU",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim). Jacksonville: QB Trevor Lawrence in concussion protocol after Monday's win at Pittsburgh (his third confirmed concussion), QUESTIONABLE; working toward Sunday. Quinn Ewers would start if he can't clear. No qb_start set - schedule still lists Lawrence. QUESTIONABLE - WR Parker Washington (shoulder; missed 3 games), LB J. McLeod (concussion). IR - LT Walker Little, CB Jarrian Jones.",
-      "source": "NBC Sports (Lawrence in concussion protocol)",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-15/lawrence-placed-in-concussion-protocol"
+      "text": "THU. Jacksonville: QB Trevor Lawrence (concussion) still in protocol, DNP Wednesday and Thursday, not seen at practice - 'on the wrong side of questionable'. Coen confirmed Quinn Ewers starts if Lawrence is out. Schedule still lists Lawrence; qb_start to be set Saturday if he is ruled out. WR Parker Washington (shoulder) expected full go. LB Jalen McLeod (concussion) DNP.",
+      "source": "NBC Sports / Rotoworld (Lawrence not spotted at practice)",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/lawrence-concussion-not-spotted-at-jags-practice"
     },
     {
-      "text": "TUE (prelim). Houston: C.J. Stroud starts. QUESTIONABLE - OTs Aireontae Ersery (groin), Trent Brown (finger), Blake Fisher (hamstring), G Ed Ingram (ankle), WR Kayshon Boutte (hip), TE Marlin Klein (concussion). IR - RB David Montgomery, WRs Jaylin Noel and Jayden Higgins, LB Azeez Al-Shaair.",
-      "source": "CBS Sports injury tracker (Week 15 designations, updated Dec 14-15)",
-      "url": "https://www.cbssports.com/nfl/injuries/"
+      "text": "WED report (Thursday not yet posted). Houston: C.J. Stroud presumed starter (not on report). DNP - RT Trent Brown (finger), RG Ed Ingram (ankle), TE Marlin Klein (concussion), DT Logan Hall (knee). LIMITED - LT Aireontae Ersery (groin), WR Tank Dell, S Reed Blankenship. IR - RB David Montgomery, LB Azeez Al-Shaair.",
+      "source": "HoustonTexans.com Week 15 injury report",
+      "url": "https://www.houstontexans.com/news/week-15-injury-report-texans-vs-jaguars"
     }
   ],
   "adjust": []

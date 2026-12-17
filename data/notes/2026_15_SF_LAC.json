@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_SF_LAC",
-  "updated": "2026-12-15T21:00:00Z",
+  "updated": "2026-12-17T22:00:00Z",
   "items": [
     {
-      "text": "TUE (prelim, estimated report - first practice Tue). San Francisco: Brock Purdy starts. CB Deommodore Lenoir (knee, possible MCL; imaging Monday) QUESTIONABLE and at risk to miss. QUESTIONABLE - WR Mike Evans (Achilles soreness), WR Deebo Samuel (shoulder), CB Upton Stout (shoulder), OL Dominick Puni (knee), LBs Dre Greenlaw and Luke Gifford (neck), backup QB Mac Jones (ankle). IR - WRs Christian Kirk, De'Zhaun Stribling, Ricky Pearsall; DT C. West; S M. Mustapha.",
-      "source": "Yahoo Sports (49ers initial Week 15 report) / CBS Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-evans-deommodore-lenoir-listed-231028971.html"
+      "text": "THU FINAL (kickoff tonight). San Francisco: Brock Purdy starts. OUT - CB Deommodore Lenoir (knee; DNP all week). QUESTIONABLE - WR Mike Evans (Achilles), WR Deebo Samuel Sr. (shoulder), G Dominick Puni (knee), LB Dre Greenlaw (neck); Rapoport expects Evans and Samuel to play. No designation - CB Upton Stout, LB Luke Gifford, backup QB Mac Jones.",
+      "source": "Chargers.com Week 15 injury report (both teams) / 49ersWebzone (Rapoport on Evans, Samuel)",
+      "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
     },
     {
-      "text": "TUE (prelim, estimated). LA Chargers: Justin Herbert starts. DNP - RB Kimani Vidal (knee, doubtful), LB Daiyan Henley (knee). LIMITED - S Derwin James Jr. (hamstring, IR designated to return), TE David Njoku (shoulder), WR Tre' Harris (back), T Travis Burke (shoulder). IR - OTs Rashawn Slater, B. Taylor, T. Penning; LB D. Perryman; FB A. Ingold; QB Trey Lance (groin).",
-      "source": "Chargers.com (Week 15 estimated injury report)",
-      "url": "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15"
+      "text": "THU FINAL. LA Chargers: Justin Herbert starts. OUT - RB Kimani Vidal (knee), LB Daiyan Henley (knee). S Derwin James Jr. activated from IR Thursday, QUESTIONABLE (hamstring) but expected to play, snaps may be managed. QUESTIONABLE - WR Tre' Harris (back; DNP Thursday), T Travis Burke (shoulder). TE David Njoku no designation. IR - OTs Rashawn Slater, B. Taylor, T. Penning. Inactives not yet out at time of writing.",
+      "source": "RotoWire (James activated from IR) / Chargers.com",
+      "url": "https://www.rotowire.com/football/headlines/derwin-james-injury-activated-from-ir-653750"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "SF",
       "points": 0.5,
-      "reason": "The Chargers are without three tackles on IR (Slater, Taylor, Penning), LB Henley and RB Vidal with S James, TE Njoku and WR Harris limited, heavier than San Francisco's injured receivers and CB Lenoir. The stats model doesn't price non-QB injuries"
+      "reason": "The Chargers are without RB Vidal and LB Henley on top of three tackles on IR, while San Francisco is missing only CB Lenoir with Evans and Samuel expected to play. The stats model doesn't price non-QB injuries"
     }
   ]
 }
