@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_CIN_CAR",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Cincinnati: Joe Burrow expected to start but was ADDED to Thursday's report, LIMITED (ribs), and reportedly left practice early; Taylor speaks Friday - monitor. RB Samaje Perine (hip) limited. DTs Jonathan Allen and B.J. Hill rest days.",
-      "source": "PFT (Bengals add Burrow to injury report) / Bengals.com",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-joe-burrow-to-injury-report-as-limited-in-thursdays-practice"
+      "text": "SAT (final Friday report). Cincinnati: Joe Burrow (ribs) has no game designation; Zac Taylor said he is good to go. QUESTIONABLE - RB Samaje Perine (hip). No other Bengals with a status.",
+      "source": "DraftKings Network Week 15 injury tracker (Fri 7:15pm ET)",
+      "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
     },
     {
-      "text": "THU. Carolina: Bryce Young starts (full both days). OUT - LB Devin Lloyd (groin, ~2 weeks). DNP Wed+Thu - TE Darren Waller (knee), OLB Patrick Jones II (ankle), LG Damien Lewis (ankle). LIMITED - LT Ikem Ekwonu (return designation), CB Jaycee Horn (practice window opened), DT Derrick Brown (calf). IR - OTs Taylor Moton and Brady Christensen, WR Xavier Legette.",
-      "source": "Bengals.com Week 15 injury report (both teams)",
-      "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals"
+      "text": "SAT FINAL. Carolina: Bryce Young starts (full, no designation). OUT - LB Devin Lloyd (groin), OLB Patrick Jones II (ankle), TE Feleipe Franks (wrist). DOUBTFUL - TE Darren Waller (knee; team calls him a game-time decision). QUESTIONABLE - LG Damien Lewis (ankle), LT Ikem Ekwonu (knee, off PUP), CB Jaycee Horn (quad, activated from IR). DT Derrick Brown no designation. IR - OTs Taylor Moton and Brady Christensen, WR Xavier Legette.",
+      "source": "DraftKings Network / ESPN Panthers injuries",
+      "url": "https://www.espn.com/nfl/team/injuries/_/name/car/panthers"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "CIN",
       "points": 0.5,
-      "reason": "Carolina is without LB Lloyd and likely TE Waller, OLB P. Jones and LG Lewis, with two tackles on IR, while Cincinnati's only non-QB issues are rest days. The stats model doesn't price non-QB injuries"
+      "reason": "Carolina rules out LB Lloyd, OLB P. Jones and TE Franks with TE Waller doubtful, LG Lewis, LT Ekwonu and CB Horn questionable and two tackles on IR, while Cincinnati lists only RB Perine as questionable. The stats model doesn't price non-QB injuries"
     }
   ]
 }

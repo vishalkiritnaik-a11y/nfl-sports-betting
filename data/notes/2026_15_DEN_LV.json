@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_DEN_LV",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "WED/THU. Denver: Bo Nix starts. OLB Jonathon Cooper (ankle) DNP Wednesday, status in doubt. Limited - S Devon Key (toe). S Taylor Rapp not on this week's report.",
-      "source": "Raiders.com Raiders-Broncos Week 15 injury report",
+      "text": "SAT FINAL. Denver: Bo Nix starts. OUT - OLB Jonathon Cooper (ankle). No other designations (S Devon Key cleared).",
+      "source": "Raiders.com Week 15 injury report (both teams)",
       "url": "https://www.raiders.com/news/raiders-broncos-week-15-injury-report"
     },
     {
-      "text": "THU. Las Vegas: Fernando Mendoza presumed starter (not on report). WR Jack Bech and G Spencer Burford (concussions) practiced in non-contact jerseys Thursday, expected available. TE Brock Bowers (ankle) and CB Darrell Luter Jr. (hamstring) limited Wednesday. RG Trey Zuhn missed Thursday practice (unexplained). IR - C Jackson Powers-Johnson.",
-      "source": "Yahoo (Raiders injury news, Dec 17)",
-      "url": "https://sports.yahoo.com/nfl/articles/raiders-injury-news-2-key-193913734.html"
+      "text": "SAT FINAL. Las Vegas: Fernando Mendoza starts. QUESTIONABLE - WR Jack Bech (concussion/neck), CB Darrell Luter Jr. (hamstring), RG Trey Zuhn (illness), DT JJ Pegues (elbow). TE Brock Bowers and G Spencer Burford no designation. IR - C Jackson Powers-Johnson.",
+      "source": "Raiders.com Week 15 injury report",
+      "url": "https://www.raiders.com/news/raiders-broncos-week-15-injury-report"
     }
   ],
   "adjust": []

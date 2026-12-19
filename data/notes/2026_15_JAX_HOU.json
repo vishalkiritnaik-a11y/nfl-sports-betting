@@ -1,17 +1,20 @@
 {
   "game_id": "2026_15_JAX_HOU",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Jacksonville: QB Trevor Lawrence (concussion) still in protocol, DNP Wednesday and Thursday, not seen at practice - 'on the wrong side of questionable'. Coen confirmed Quinn Ewers starts if Lawrence is out. Schedule still lists Lawrence; qb_start to be set Saturday if he is ruled out. WR Parker Washington (shoulder) expected full go. LB Jalen McLeod (concussion) DNP.",
-      "source": "NBC Sports / Rotoworld (Lawrence not spotted at practice)",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/lawrence-concussion-not-spotted-at-jags-practice"
+      "text": "SAT FINAL. Jacksonville: QB Trevor Lawrence (concussion) OUT - Coen said Friday he will be ruled out; Quinn Ewers starts (per ESPN's DiRocco), qb_start set. WR Parker Washington and RB Bhayshul Tuten no designation. IR - OTs Walker Little and Anton Harrison, CB Jarrian Jones, S Eric Murray, DT DaVon Hamilton.",
+      "source": "DraftKings Network Week 15 injury tracker",
+      "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
     },
     {
-      "text": "WED report (Thursday not yet posted). Houston: C.J. Stroud presumed starter (not on report). DNP - RT Trent Brown (finger), RG Ed Ingram (ankle), TE Marlin Klein (concussion), DT Logan Hall (knee). LIMITED - LT Aireontae Ersery (groin), WR Tank Dell, S Reed Blankenship. IR - RB David Montgomery, LB Azeez Al-Shaair.",
-      "source": "HoustonTexans.com Week 15 injury report",
-      "url": "https://www.houstontexans.com/news/week-15-injury-report-texans-vs-jaguars"
+      "text": "SAT FINAL. Houston: C.J. Stroud starts (not on report). OUT - RG Ed Ingram (ankle), TE Marlin Klein (concussion). QUESTIONABLE - RT Trent Brown (finger), LT Aireontae Ersery (groin), LB Henry To'oTo'o (hand). IR - OT Blake Fisher, RB David Montgomery, LB Azeez Al-Shaair.",
+      "source": "DraftKings Network Week 15 injury tracker",
+      "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
     }
   ],
-  "adjust": []
+  "adjust": [],
+  "qb_start": {
+    "JAX": "Quinn Ewers"
+  }
 }

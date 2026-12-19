@@ -1,14 +1,14 @@
 {
   "game_id": "2026_15_DET_MIN",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Detroit: Jared Goff starts. DNP Wed+Thu - T Blake Miller (knee, ~6 weeks), OL Devin Cochran (meniscus, season), RB Sione Vaki (concussion), DL Tyler Lacy. RB Jahmyr Gibbs (ankle) LIMITED both days; RB Isiah Pacheco (ankle) new, limited. IR - RT Penei Sewell, DE Aidan Hutchinson, LB Jack Campbell, C Cade Mays.",
-      "source": "DetroitLions.com practice report Dec 17",
-      "url": "https://www.detroitlions.com/news/lions-at-vikings-practice-report-dec-17-gibbs-miller-pacheco"
+      "text": "SAT FINAL. Detroit: Jared Goff starts. OUT - T Blake Miller (knee), RB Isiah Pacheco (ankle), RB Sione Vaki (concussion), DL Tyler Lacy (shoulder), OL Devin Cochran, S Thomas Harper (ankle), OL Gio Manu. QUESTIONABLE - CB Ennis Rakestraw Jr. (shoulder), WR DeAndre Carter. RB Jahmyr Gibbs (ankle) limited all week, no designation. IR - RT Penei Sewell, DE Aidan Hutchinson, LB Jack Campbell, C Cade Mays.",
+      "source": "Vikings.com Week 15 injury report (both teams)",
+      "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
     },
     {
-      "text": "WED (walkthrough). Minnesota: Kirk Cousins starts. DNP - TE T.J. Hockenson (chest/illness). Limited - WR Justin Jefferson (rest), WR Myles Price (groin). CB Isaiah Rodgers full. OLB Andrew Van Ginkel and TE Gavin Bartholomew projected out.",
+      "text": "SAT FINAL. Minnesota: Kirk Cousins starts. No outs. QUESTIONABLE - TE T.J. Hockenson (chest/illness). WR Myles Price full Friday. IR - OLB Andrew Van Ginkel (season), TE Gavin Bartholomew.",
       "source": "Vikings.com Week 15 injury report",
       "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
     }
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "MIN",
       "points": 0.75,
-      "reason": "Detroit is missing RT Sewell, both backup tackles, C Mays, DE Hutchinson and LB Campbell with RB Gibbs limited, far more than Minnesota's OLB Van Ginkel and TE Hockenson. The stats model doesn't price non-QB injuries"
+      "reason": "Detroit is missing RT Sewell, T Miller, C Mays, DE Hutchinson, LB Campbell, DL Lacy and two RBs, far more than Minnesota's OLB Van Ginkel with TE Hockenson questionable. The stats model doesn't price non-QB injuries"
     }
   ]
 }

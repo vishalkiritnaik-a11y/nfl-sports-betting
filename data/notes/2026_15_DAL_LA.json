@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_DAL_LA",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Dallas: Dak Prescott starts. WR CeeDee Lamb and RB Javonte Williams off the report. DNP Wed+Thu - WR KaVontae Turpin (toe). Limited - TE Jake Ferguson (knee/ankle), WR Jonathan Mingo. IR - CB DaRon Bland, G T.J. Bass.",
-      "source": "Dallas Sports Journal (Cowboys Thursday injury report)",
-      "url": "https://dallassportsjournal.com/cowboys-thursday-injury-report-kavontae-turpin-jake-ferguson-rams/"
+      "text": "SAT FINAL. Dallas: Dak Prescott starts (not on report). No outs. QUESTIONABLE - WR KaVontae Turpin (toe; limited Friday), TE Jake Ferguson (knee/ankle). WR Jonathan Mingo full. IR - CB DaRon Bland, G T.J. Bass.",
+      "source": "Rams.com Week 15 injury report (both teams)",
+      "url": "https://www.therams.com/team/injury-report/week/REG-15"
     },
     {
-      "text": "WED (walkthrough, estimated). LA Rams: Matthew Stafford starts, full participant (elbow). DNP - DE Myles Garrett (knee; maintenance, expected to play per Rapoport), LB Omar Speights (knee), CBs Josh Wallace (hamstring) and Trent McDuffie (ankle), WR Davante Adams (IR). OT W. McClendon projected out. IR - WR Puka Nacua, TEs Terrance Ferguson and Davis Allen.",
-      "source": "ClutchPoints (Rams injury report) / NFC West (Garrett expected to play)",
-      "url": "https://clutchpoints.com/nfl/los-angeles-rams/rams-news-myles-garrett-back-injury-report-knee-issue-cowboys-game"
+      "text": "SAT FINAL. LA Rams: Matthew Stafford starts (full all week). OUT - LB Omar Speights (knee), CB Josh Wallace (hamstring). QUESTIONABLE - DE Myles Garrett (knee; limited Friday). CB Trent McDuffie (ankle) no designation. IR - WRs Puka Nacua and Davante Adams, OT Warren McClendon Jr., TEs Terrance Ferguson and Davis Allen.",
+      "source": "Rams.com Week 15 injury report",
+      "url": "https://www.therams.com/team/injury-report/week/REG-15"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "DAL",
       "points": 0.5,
-      "reason": "The Rams are without WRs Nacua and Adams and two TEs, with LB Speights and CBs Wallace and McDuffie not practicing, while Dallas gets Lamb and J. Williams back and misses mainly WR Turpin. The stats model doesn't price non-QB injuries"
+      "reason": "The Rams are without WRs Nacua and Adams, OT McClendon, LB Speights and CB Wallace with DE Garrett questionable, while Dallas has no outs and only WR Turpin and TE Ferguson questionable. The stats model doesn't price non-QB injuries"
     }
   ]
 }

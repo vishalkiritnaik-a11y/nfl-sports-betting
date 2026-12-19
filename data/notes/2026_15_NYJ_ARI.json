@@ -1,15 +1,15 @@
 {
   "game_id": "2026_15_NYJ_ARI",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "WED report (walkthrough, estimated). NY Jets: Geno Smith starts. OT Blake Freeland (back) projected out. Limited - WR Adonai Mitchell (hip), DL Harrison Phillips (ankle), OT Max Mitchell and EDGE Tyler Baron (return designations).",
-      "source": "NewYorkJets.com Wednesday injury report",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-15-vs-cardinals-wednesday-12-16-2026"
+      "text": "SAT FINAL. NY Jets: Geno Smith starts. OUT - EDGE Tyler Baron (PUP), OL Anez Cooper (IR). OT Blake Freeland placed on IR 12/15. WR Adonai Mitchell and DL Harrison Phillips full Friday, no designation. OL Max Mitchell and LB Marcelino McCrary-Ball: no designation on Jets report (Arizona Sports lists questionable).",
+      "source": "Jets.com Week 15 injury report",
+      "url": "https://www.newyorkjets.com/team/injury-report/week/REG-15"
     },
     {
-      "text": "THU. Arizona: LaFleur named Kedon Slovis the starter Wednesday; Carson Beck (back) is the backup - matches the schedule, no qb_start needed. RB Jeremiyah Love (ankle) practiced Wed+Thu, set to be activated from IR. Limited Wednesday - OG Jon Gaines II, OLB Eku Leota, CB Max Melton, LB Cody Simon.",
-      "source": "Arizona Sports (Cardinals injury report / Slovis named starter)",
+      "text": "SAT FINAL. Arizona: Kedon Slovis starts; backup QB Carson Beck (back) QUESTIONABLE. QUESTIONABLE - RB Jeremiyah Love (ankle; on IR, must be activated Saturday - not yet confirmed), S Wydett Williams Jr. (knee), TE Teagan Quitoriano (hamstring). OG Jon Gaines II and CB Max Melton full, no designation.",
+      "source": "Arizona Sports Cardinals injury report",
       "url": "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-injury-report-jets-love"
     }
   ],

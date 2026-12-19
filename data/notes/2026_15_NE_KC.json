@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NE_KC",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU (first official report for Monday). New England: QB Tommy DeVito (chest/ribs) returned Wednesday, LIMITED Thursday, didn't throw in the media window; expects to play. Behren Morton starts if not. Drake Maye OUT (fibula). DNP - OT Caleb Lomu (knee). LIMITED - RB Rhamondre Stevenson (knee), OTs Will Campbell (ankle) and Morgan Moses (knee), WR DeMario Douglas. IR - WR A.J. Brown, G Mike Onwenu.",
-      "source": "RotoWire (DeVito limited Thursday) / SI Patriots Week 15 injury report",
-      "url": "https://rotowire.com/football/headlines/tommy-devito-injury-limited-in-thursdays-practice-653770"
+      "text": "SAT (preliminary for Monday). New England: QB Tommy DeVito (chest/ribs) QUESTIONABLE after three limited days; no starter announced - rookie Behren Morton starts if he can't go. Drake Maye OUT (fibula). OUT - OT Caleb Lomu (knee). QUESTIONABLE - WR DeMario Douglas (ankle/hip), RB TreVeyon Henderson (illness). OTs Will Campbell and Morgan Moses and RB Rhamondre Stevenson full Saturday. IR - WR A.J. Brown, G Mike Onwenu.",
+      "source": "Chiefs.com Week 15 injury report (Sat 12/19)",
+      "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
     },
     {
-      "text": "THU. Kansas City: Patrick Mahomes (left hamstring) FULL participant Thursday, expects no mobility limits. Every Chiefs player practiced - DT Omarr Norman-Lott and LB Jeff Bassa limited; CB L'Jarius Sneed practicing off IR.",
-      "source": "ESPN (Mahomes expects to play Monday vs Patriots)",
-      "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
+      "text": "SAT. Kansas City: Patrick Mahomes full all week, no designation. No outs. QUESTIONABLE - LB Jeff Bassa (ankle/shoulder), OL Jaylon Moore (ankle), DT Omarr Norman-Lott (knee), CB L'Jarius Sneed (knee), DT Bryson Eason (illness).",
+      "source": "Chiefs.com Week 15 injury report (Sat 12/19)",
+      "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "KC",
       "points": 0.5,
-      "reason": "New England has WR Brown and G Onwenu on IR, OT Lomu out and both starting tackles limited, while every Kansas City player practiced. The stats model doesn't price non-QB injuries"
+      "reason": "New England has WR Brown and G Onwenu on IR and OT Lomu out with WR Douglas questionable, while Kansas City has no outs. The stats model doesn't price non-QB injuries"
     }
   ]
 }

@@ -1,17 +1,20 @@
 {
   "game_id": "2026_15_MIA_GB",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Miami QB UNDECIDED: Malik Willis (groin) back practicing LIMITED and splitting first-team reps with Kyle McCord; Hafley's decision may wait until Sunday. Schedule lists McCord - no qb_start set until a starter is named. RB Ollie Gordon II (ankle) limited Thu, day-to-day. RT Austin Jackson full, set to return. S Dante Trader Jr. DNP. Season-ending - RB De'Von Achane, WR Malik Washington.",
-      "source": "Yahoo (Willis returns to practice, Hafley holds) / NBC Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/willis-returns-practice-hafley-holds-192100418.html"
+      "text": "SAT. Miami: Malik Willis (groin) ACTIVATED from IR Saturday and will start over Kyle McCord (schedule lists McCord, so qb_start set). QUESTIONABLE - RB Ollie Gordon II (ankle). S Dante Trader Jr. DNP Wed+Thu. Season-ending - RB De'Von Achane, WR Malik Washington.",
+      "source": "NBC Sports/Rotoworld, Dec 19",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/malik-willis-activated-to-start-against-packers"
     },
     {
-      "text": "THU. Green Bay: Jordan Love starts. IR - TE Tucker Kraft (MCL, season), TEs Luke Musgrave and Josh Whyle. DNP Wed+Thu - CB Brandon Cisse (high ankle), DT Karl Brooks (knee), EDGE Lukas Van Ness (toe/biceps). RB Josh Jacobs (finger/quad/illness) DNP Thursday - watch. LIMITED - EDGE Micah Parsons (knee), G Aaron Banks.",
-      "source": "Packers.com Packers-Dolphins injury report Dec 17",
-      "url": "https://www.packers.com/news/packers-dolphins-injury-report-dec-17-2026"
+      "text": "SAT FINAL. Green Bay: Jordan Love starts. OUT - CB Brandon Cisse (ankle), DT Karl Brooks (knee). QUESTIONABLE - G Aaron Banks (elbow). RB Josh Jacobs returned to practice Friday, no designation. EDGE Micah Parsons and EDGE Lukas Van Ness not on the final list per DraftKings (Friday status unconfirmed). IR - TEs Tucker Kraft, Luke Musgrave, Josh Whyle.",
+      "source": "DraftKings Network Week 15 injury tracker",
+      "url": "https://dknetwork.draftkings.com/2026/12/15/nfl-injury-report-week-15/"
     }
   ],
-  "adjust": []
+  "adjust": [],
+  "qb_start": {
+    "MIA": "Malik Willis"
+  }
 }

@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_BAL_PIT",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Baltimore: Jacoby Brissett starts; Lamar Jackson (IR) not practicing, no early activation. DNP Wed+Thu - OLB Trey Hendrickson (elbow; unlikely, IR candidate), CBs Nate Wiggins and Keyon Martin (concussions), WR Devontez Walker. New DNP Thursday - DL Nnamdi Madubuike (hamstring), EDGE Mike Green (foot). WR Zay Flowers (foot) limited, expected to play.",
-      "source": "Steelers Depot (Ravens Thursday injury report)",
-      "url": "https://steelersdepot.com/2026/12/ravens-week-15-thursday-injury-report-starting-edge-rusher-doesnt-practice-with-new-injury/"
+      "text": "SAT FINAL. Baltimore: Jacoby Brissett starts (Lamar Jackson IR). OLB Trey Hendrickson (elbow) placed on IR Friday. OUT - CBs Nate Wiggins and Keyon Martin (concussions), WR Devontez Walker (knee). QUESTIONABLE - OLB Mike Green (foot), CB Bilhal Kone (quad), K Tyler Loop (groin; expected to be activated from IR). DL Nnamdi Madubuike and WR Zay Flowers no designation.",
+      "source": "Ravens.com injury report / PFT",
+      "url": "https://www.baltimoreravens.com/team/injury-report/"
     },
     {
-      "text": "THU. Pittsburgh: Mason Rudolph starts (McCarthy sticking with him). DNP - CB Sean Murphy-Bunting (quad), the only Steeler out Thursday. CB Brandin Echols back to full. LIMITED - C Zach Frazier (knee), K Chris Boswell (back). LB Jack Sawyer limited Wednesday.",
-      "source": "Yahoo / SB Nation (Steelers Thursday injury report)",
-      "url": "https://sports.yahoo.com/nfl/articles/zach-frazier-chris-boswell-still-210605959.html"
+      "text": "SAT FINAL. Pittsburgh: Mason Rudolph starts. OUT - CB Sean Murphy-Bunting (quad), LB Jack Sawyer (knee), CB Donte Kent (PUP). QUESTIONABLE - K Chris Boswell (back). C Zach Frazier full, no designation.",
+      "source": "Steelers.com Week 15 injury report",
+      "url": "https://www.steelers.com/news/week-15-injury-report-ravens"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "PIT",
       "points": 0.5,
-      "reason": "Baltimore's front and secondary are thin, with OLB Hendrickson, CBs Wiggins and Martin out all week and DL Madubuike and EDGE Green new DNPs, against only CB Murphy-Bunting for Pittsburgh. The stats model doesn't price non-QB injuries"
+      "reason": "Baltimore loses OLB Hendrickson to IR and both CBs Wiggins and Martin with EDGE Green questionable, more than Pittsburgh's CB Murphy-Bunting and LB Sawyer. The stats model doesn't price non-QB injuries"
     }
   ]
 }

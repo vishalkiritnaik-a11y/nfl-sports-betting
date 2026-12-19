@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NO_TB",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. New Orleans: Spencer Rattler starts. OUT - QB Tyler Shough (shoulder), WR Barion Brown (knee). DNP Thursday - LBs Pete Werner and Kaden Elliss (hamstrings), CB Martin Emerson Jr. (shin; downgraded). RB Alvin Kamara rest. OT Kelvin Banks (toe) limited.",
-      "source": "Buccaneers.com Bucs-Saints injury report Dec 17",
-      "url": "https://buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
+      "text": "SAT FINAL. New Orleans: Spencer Rattler starts. OUT - QB Tyler Shough (shoulder), LB Pete Werner (hamstring), CB Martin Emerson Jr. (shin), WR Barion Brown (knee). QUESTIONABLE - LB Kaden Elliss (hamstring), LB Isaiah Stalbird (illness). RB Alvin Kamara missed Wed+Thu (rest/illness) but has no designation - check inactives.",
+      "source": "Field Level Media / Fox Sports game page",
+      "url": "https://fieldlevelmedia.com/news/bucky-irving-status-unclear-as-bucs-aim-for-third-straight-win-vs-saints/"
     },
     {
-      "text": "THU. Tampa Bay: Baker Mayfield starts. DNP Wed+Thu - S Antoine Winfield Jr. (ankle), OT Justin Skule (calf), LB Alex Anzalone (ankle), RB Bucky Irving (ankle/personal). WR Chris Godwin Jr. DNP Thursday (shoulder/rest).",
-      "source": "Buccaneers.com Bucs-Saints injury report Dec 17",
-      "url": "https://buccaneers.com/news/buccaneers-saints-injury-report-dec-17-anzalone-winfield-jr-and-godwin-jr-among-non-participants"
+      "text": "SAT FINAL. Tampa Bay: Baker Mayfield starts. OUT - S Antoine Winfield Jr. (ankle), RB Bucky Irving (ankle/personal), OT Justin Skule (calf). QUESTIONABLE - LB Alex Anzalone (ankle; game-time decision). WR Chris Godwin Jr. DNP Thursday, no Friday designation seen.",
+      "source": "Field Level Media / Fox Sports game page",
+      "url": "https://www.foxsports.com/nfl/week-15-new-orleans-saints-vs-tampa-bay-buccaneers-dec-20-2026-game-boxscore-11102"
     }
   ],
   "adjust": []

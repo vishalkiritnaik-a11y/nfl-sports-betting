@@ -1,14 +1,14 @@
 {
   "game_id": "2026_15_ATL_WAS",
-  "updated": "2026-12-17T22:00:00Z",
+  "updated": "2026-12-19T19:00:00Z",
   "items": [
     {
-      "text": "THU. Atlanta: Andy Dalton starts (Penix IR, eligible Week 18). DNP - DB Billy Bowman Jr. (hamstring). Limited - TE Kyle Pitts (foot), RB Brian Robinson Jr. (hamstring), DT LaCale London, CB C.J. Henderson. WR Beaux Collins cleared to full.",
-      "source": "AtlantaFalcons.com Thursday injury report",
-      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-13-players-limited-defensive-line-week-15-commanders"
+      "text": "SAT FINAL. Atlanta: Andy Dalton starts (Penix IR). OUT - CB Billy Bowman Jr. (hamstring). QUESTIONABLE - RB Brian Robinson Jr. (hamstring), DL LaCale London (hip), S DeMarcco Hellams (foot), LB Josh Woods (back). TE Kyle Pitts limited all week, no designation.",
+      "source": "Falcons.com injury report",
+      "url": "https://www.atlantafalcons.com/team/injury-report"
     },
     {
-      "text": "THU. Washington: Jayden Daniels starts (full both days, elbow; ankle off report). OUT - WR Dyami Brown (knee). DNP Wed+Thu - G/OT Sam Cosmi (ankle/knee), DE Charles Omenihu (calf; Quinn: 'long shot'). WR Antonio Williams (knee) downgraded to DNP Thursday. IR - WRs Terry McLaurin, Luke McCaffrey; LT Laremy Tunsil.",
+      "text": "SAT FINAL. Washington: Jayden Daniels starts (full all week). OUT - WR Dyami Brown (knee), DE Charles Omenihu (calf). QUESTIONABLE - G Sam Cosmi (ankle), WR Antonio Williams (knee). IR - WRs Terry McLaurin, Luke McCaffrey; LT Laremy Tunsil.",
       "source": "Commanders.com Week 15 injury report",
       "url": "https://www.commanders.com/news/commanders-vs-falcons-week-15-injury-report-2026"
     }
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "ATL",
       "points": 0.5,
-      "reason": "Washington is down WRs Brown and A. Williams, OL Cosmi and DE Omenihu on top of McLaurin and Tunsil on IR, while Atlanta's only DNP is DB Bowman. The stats model doesn't price non-QB injuries"
+      "reason": "Washington is without WR D. Brown and DE Omenihu with OL Cosmi and WR A. Williams questionable, on top of McLaurin and Tunsil on IR, while Atlanta rules out only DB Bowman. The stats model doesn't price non-QB injuries"
     }
   ]
 }
