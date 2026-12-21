@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-21T19:58:58Z",
+ "last_run": "2026-12-21T21:54:55Z",
  "season": 2026,
  "week": 15,
  "trigger_slot": null,
@@ -55,13 +55,13 @@
   "2026_15_NE_KC": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 55.4,
-   "wind_mph": 21.0,
-   "wind_kickoff_mph": 21.0,
-   "gust_mph": 41.4,
+   "temp_f": 54.3,
+   "wind_mph": 21.7,
+   "wind_kickoff_mph": 21.7,
+   "gust_mph": 43.2,
    "precip_prob_pct": 0,
-   "lead_hours": 5.3,
-   "total_delta": -5.66
+   "lead_hours": 3.3,
+   "total_delta": -6.02
   }
  }
 }
