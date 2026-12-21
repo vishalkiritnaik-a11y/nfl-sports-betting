@@ -1,16 +1,16 @@
 {
   "game_id": "2026_15_NE_KC",
-  "updated": "2026-12-19T19:00:00Z",
+  "updated": "2026-12-21T22:00:00Z",
   "items": [
     {
-      "text": "SAT (preliminary for Monday). New England: QB Tommy DeVito (chest/ribs) QUESTIONABLE after three limited days; no starter announced - rookie Behren Morton starts if he can't go. Drake Maye OUT (fibula). OUT - OT Caleb Lomu (knee). QUESTIONABLE - WR DeMario Douglas (ankle/hip), RB TreVeyon Henderson (illness). OTs Will Campbell and Morgan Moses and RB Rhamondre Stevenson full Saturday. IR - WR A.J. Brown, G Mike Onwenu.",
-      "source": "Chiefs.com Week 15 injury report (Sat 12/19)",
-      "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+      "text": "MON FINAL (kickoff tonight). New England: QB Tommy DeVito (chest/ribs) QUESTIONABLE but expected to start per Ian Rapoport, likely not at full strength; rookie Behren Morton (then Brandon Allen) would step in after any in-game setback. Drake Maye OUT (fibula). OUT - RB TreVeyon Henderson (illness; downgraded from questionable), OT Caleb Lomu (knee). QUESTIONABLE - WR DeMario Douglas (ankle; limited). IR - WR A.J. Brown, G Mike Onwenu. Inactives not yet out at time of writing.",
+      "source": "CBS Sports / RotoWire (Rapoport: DeVito expected to play, 12/21) / SportsBettingDime final injury reports (12/21)",
+      "url": "https://www.cbssports.com/fantasy/football/news/patriots-tommy-devito-expected-to-play-monday-night/"
     },
     {
-      "text": "SAT. Kansas City: Patrick Mahomes full all week, no designation. No outs. QUESTIONABLE - LB Jeff Bassa (ankle/shoulder), OL Jaylon Moore (ankle), DT Omarr Norman-Lott (knee), CB L'Jarius Sneed (knee), DT Bryson Eason (illness).",
-      "source": "Chiefs.com Week 15 injury report (Sat 12/19)",
-      "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026"
+      "text": "MON FINAL. Kansas City: Patrick Mahomes starts, no designation. No outs. QUESTIONABLE - CB L'Jarius Sneed (knee; full practice), LB Jeffrey Bassa (ankle; limited), OL Jaylon Moore (ankle; limited), DT Omarr Norman-Lott (knee; limited), DT Bryson Eason (illness; DNP). WRs Rashee Rice and Josh Downs no designation.",
+      "source": "SportsBettingDime final Patriots vs Chiefs injury reports (12/21)",
+      "url": "https://www.sportsbettingdime.com/news/nfl/final-patriots-vs-chiefs-injury-reports-for-mnf-updates-on-devito-sneed-henderson-more/"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "KC",
       "points": 0.5,
-      "reason": "New England has WR Brown and G Onwenu on IR and OT Lomu out with WR Douglas questionable, while Kansas City has no outs. The stats model doesn't price non-QB injuries"
+      "reason": "New England is without RB Henderson and OT Lomu, with WR Brown and G Onwenu on IR and WR Douglas questionable, while Kansas City has no outs. The stats model doesn't price non-QB injuries"
     }
   ]
 }
