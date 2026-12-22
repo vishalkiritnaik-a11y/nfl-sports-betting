@@ -1,0 +1,32 @@
+{
+  "game_id": "2026_16_HOU_PHI",
+  "updated": "2026-12-22T22:00:00Z",
+  "items": [
+    {
+      "text": "TUE (Monday estimated report). Philadelphia: QB Joe Milton III (high ankle sprain) DNP and not expected to play; Tanner McKee likely starts (Sirianni has not named a starter) - qb_start set. DNP - RB Saquon Barkley (neck/stinger), DT Jalen Carter (neck), G Landon Dickerson (ankle), OLB Nolan Smith (elbow), CB Riq Woolen (quad), DT Byron Young (pectoral), WR Darius Cooper (knee), RB Will Shipley (abdomen). LIMITED - TE Dallas Goedert, WR DeVonta Smith, C Drew Kendall, CBs Jonathan Jones and Kelee Ringo, LBs Jihaad Campbell and Jeremiah Trotter Jr. IR - QB Jalen Hurts, edge rushers Jonathan Greenard and Jalyx Hunt.",
+      "source": "Philadelphia Eagles Week 16 estimated injury report (Dec 21)",
+      "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
+    },
+    {
+      "text": "TUE. Philadelphia QB: Milton sprained his left high ankle in the Week 15 loss to Seattle; McKee preparing to start Thursday.",
+      "source": "Fantasy Footballers, Dec 20",
+      "url": "https://www.thefantasyfootballers.com/news/654246/tanner-mckee-preparing-to-start-in-week-16/"
+    },
+    {
+      "text": "TUE (Monday estimated report). Houston: C.J. Stroud starts. DNP - G Ed Ingram (ankle), LB Henry To'oTo'o (hand/shoulder), DT Tommy Togiai (hip). LIMITED - DE Will Anderson Jr. (foot), CB Derek Stingley Jr. (knee), S Reed Blankenship (elbow/shoulder), DE Jadeveon Clowney, WR Tank Dell (abdomen), TE Marlin Klein (concussion), DT Logan Hall, WR Xavier Hutchinson. Full - DE Danielle Hunter, OTs Trent Brown and Braden Smith, CB Kamari Lassiter. IR - DT Dominique Robinson.",
+      "source": "Houston Texans Week 16 injury report (Dec 21)",
+      "url": "https://www.houstontexans.com/news/week-16-injury-report-texans-at-eagles"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "HOU",
+      "points": 0.5,
+      "reason": "Beyond the QB change, Philadelphia is without edge rushers Greenard and Hunt (IR) and estimated Barkley, Carter, Dickerson, N. Smith and Woolen as non-participants on a short week, a deeper list than Houston's (Ingram, To'oTo'o). The stats model doesn't price non-QB injuries"
+    }
+  ],
+  "qb_start": {
+    "PHI": "Tanner McKee"
+  }
+}

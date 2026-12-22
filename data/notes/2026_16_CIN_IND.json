@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_16_CIN_IND",
+  "updated": "2026-12-22T22:00:00Z",
+  "items": [
+    {
+      "text": "TUE. Cincinnati: Joe Burrow limited all week with general soreness but not at major risk of missing Saturday.",
+      "source": "RotoWire, Dec 22",
+      "url": "https://www.rotowire.com/football/headlines/joe-burrow-injury-set-for-limited-practices-in-week-16-654681"
+    },
+    {
+      "text": "TUE. Cincinnati: RB Chase Brown (ankle), LB Swayze Bozeman (neck), S Jordan Battle (neck) TBD. Indianapolis: Anthony Richardson starts. DT Grover Stewart (calf) and LB CJ Allen (hamstring) may not return this season; TE Drew Ogletree (knee), DE Arden Key (ankle) TBD; CB Justin Walley in concussion protocol.",
+      "source": "DraftKings Network Week 16 injury tracker (Dec 22)",
+      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CIN",
+      "points": 0.5,
+      "reason": "Indianapolis loses DT Grover Stewart and LB CJ Allen for the foreseeable future with CB Walley in protocol and Key/Ogletree uncertain, more than Cincinnati's question marks. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}

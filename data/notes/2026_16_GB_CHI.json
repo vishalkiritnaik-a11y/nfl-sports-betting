@@ -1,0 +1,24 @@
+{
+  "game_id": "2026_16_GB_CHI",
+  "updated": "2026-12-22T22:00:00Z",
+  "items": [
+    {
+      "text": "TUE (first practice report). Chicago: Caleb Williams starts. DNP - CB Kyler Gordon (hamstring; week to week, expected to miss Friday), S Elijah Hicks (toe; not expected to play), S Dillon Thieneman (concussion), CB Clark Phillips III (knee), LB Buddy Johnson (hamstring). LIMITED - TE Colston Loveland (MCL), CB Cam Lewis (ankle), OL Jonah Jackson (ankle/knee), DL Austin Booker (oblique), DB Coby Bryant (IR window).",
+      "source": "Athlon Sports, Bears Week 16 Tuesday injury report",
+      "url": "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers"
+    },
+    {
+      "text": "TUE. Green Bay: Jordan Love starts. Listed - G Aaron Banks (elbow), CB Brandon Cisse (ankle), statuses TBD. Official Packers report not yet reviewed.",
+      "source": "DraftKings Network Week 16 injury tracker (Dec 22)",
+      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+    }
+  ],
+  "adjust": [
+    {
+      "market": "all",
+      "side": "GB",
+      "points": 0.5,
+      "reason": "Chicago's secondary is depleted (Gordon expected out, Hicks unlikely, Thieneman in concussion protocol, Phillips DNP) while Green Bay lists only Banks and Cisse. The stats model doesn't price non-QB injuries"
+    }
+  ]
+}
