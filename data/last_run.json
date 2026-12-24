@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-24T17:28:57Z",
+ "last_run": "2026-12-24T21:59:16Z",
  "season": 2026,
  "week": 16,
  "trigger_slot": null,
@@ -8,45 +8,45 @@
   "2026_16_HOU_PHI": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 61.9,
-   "wind_mph": 13.4,
-   "wind_kickoff_mph": 6.6,
-   "gust_mph": 27.3,
+   "temp_f": 63.1,
+   "wind_mph": 12.3,
+   "wind_kickoff_mph": 9.8,
+   "gust_mph": 25.1,
    "precip_prob_pct": 96,
-   "lead_hours": 7.8,
+   "lead_hours": 3.3,
    "total_delta": 0.0
   },
   "2026_16_GB_CHI": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 26.4,
-   "wind_mph": 15.6,
-   "wind_kickoff_mph": 15.6,
-   "gust_mph": 29.8,
+   "temp_f": 26.9,
+   "wind_mph": 14.6,
+   "wind_kickoff_mph": 14.6,
+   "gust_mph": 28.4,
    "precip_prob_pct": 1,
-   "lead_hours": 24.5,
-   "total_delta": -4.57
+   "lead_hours": 20.0,
+   "total_delta": -4.0
   },
   "2026_16_BUF_DEN": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 57.4,
-   "wind_mph": 12.8,
-   "wind_kickoff_mph": 6.7,
-   "gust_mph": 21.9,
-   "precip_prob_pct": 0,
-   "lead_hours": 28.0,
+   "temp_f": 56.4,
+   "wind_mph": 11.8,
+   "wind_kickoff_mph": 2.3,
+   "gust_mph": 21.7,
+   "precip_prob_pct": 1,
+   "lead_hours": 23.5,
    "total_delta": 0.0
   },
   "2026_16_LA_SEA": {
    "status": "forecast",
    "roof_type": "outdoor",
-   "temp_f": 41.8,
-   "wind_mph": 5.6,
-   "wind_kickoff_mph": 5.2,
-   "gust_mph": 16.1,
-   "precip_prob_pct": 2,
-   "lead_hours": 31.8,
+   "temp_f": 42.5,
+   "wind_mph": 8.8,
+   "wind_kickoff_mph": 8.8,
+   "gust_mph": 23.0,
+   "precip_prob_pct": 1,
+   "lead_hours": 27.3,
    "total_delta": 0.0
   },
   "2026_16_CIN_IND": {
@@ -55,9 +55,9 @@
    "temp_f": 43.6,
    "wind_mph": 10.5,
    "wind_kickoff_mph": 10.5,
-   "gust_mph": 29.5,
-   "precip_prob_pct": 3,
-   "lead_hours": 52.0
+   "gust_mph": 28.9,
+   "precip_prob_pct": 2,
+   "lead_hours": 47.5
   },
   "2026_16_WAS_MIN": {
    "status": "indoor"
@@ -68,9 +68,9 @@
    "temp_f": 47.7,
    "wind_mph": 13.8,
    "wind_kickoff_mph": 13.8,
-   "gust_mph": 21.7,
-   "precip_prob_pct": 49,
-   "lead_hours": 72.5
+   "gust_mph": 20.1,
+   "precip_prob_pct": 45,
+   "lead_hours": 68.0
   },
   "2026_16_CLE_BAL": {
    "status": "forecast",
@@ -78,9 +78,9 @@
    "temp_f": 42.5,
    "wind_mph": 9.3,
    "wind_kickoff_mph": 9.3,
-   "gust_mph": 21.5,
-   "precip_prob_pct": 11,
-   "lead_hours": 72.5,
+   "gust_mph": 23.3,
+   "precip_prob_pct": 21,
+   "lead_hours": 68.0,
    "total_delta": 0.0
   },
   "2026_16_LAC_MIA": {
@@ -89,9 +89,9 @@
    "temp_f": 76.8,
    "wind_mph": 8.6,
    "wind_kickoff_mph": 7.4,
-   "gust_mph": 8.5,
-   "precip_prob_pct": 40,
-   "lead_hours": 72.5,
+   "gust_mph": 8.1,
+   "precip_prob_pct": 20,
+   "lead_hours": 68.0,
    "total_delta": 0.0
   },
   "2026_16_ARI_NO": {
@@ -103,9 +103,9 @@
    "temp_f": 47.0,
    "wind_mph": 8.3,
    "wind_kickoff_mph": 8.3,
-   "gust_mph": 14.8,
-   "precip_prob_pct": 9,
-   "lead_hours": 72.5,
+   "gust_mph": 18.3,
+   "precip_prob_pct": 10,
+   "lead_hours": 68.0,
    "total_delta": 0.0
   },
   "2026_16_CAR_PIT": {
@@ -114,9 +114,9 @@
    "temp_f": 36.2,
    "wind_mph": 4.7,
    "wind_kickoff_mph": 3.2,
-   "gust_mph": 17.7,
-   "precip_prob_pct": 27,
-   "lead_hours": 72.5,
+   "gust_mph": 14.3,
+   "precip_prob_pct": 29,
+   "lead_hours": 68.0,
    "total_delta": -0.47
   },
   "2026_16_TEN_LV": {
@@ -128,9 +128,9 @@
    "temp_f": 47.8,
    "wind_mph": 9.0,
    "wind_kickoff_mph": 9.0,
-   "gust_mph": 28.2,
+   "gust_mph": 22.8,
    "precip_prob_pct": 0,
-   "lead_hours": 75.9,
+   "lead_hours": 71.4,
    "total_delta": 0.0
   },
   "2026_16_JAX_DAL": {
@@ -139,9 +139,9 @@
    "temp_f": 54.4,
    "wind_mph": 9.2,
    "wind_kickoff_mph": 8.2,
-   "gust_mph": 23.9,
+   "gust_mph": 23.0,
    "precip_prob_pct": 0,
-   "lead_hours": 79.9
+   "lead_hours": 75.3
   },
   "2026_16_NYG_DET": {
    "status": "indoor"
