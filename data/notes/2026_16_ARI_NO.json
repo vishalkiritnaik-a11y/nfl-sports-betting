@@ -1,16 +1,21 @@
 {
   "game_id": "2026_16_ARI_NO",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE. Arizona: Carson Beck starts (LaFleur); Kedon Slovis (abdomen) day to day. qb_start set, but Beck has no prior listed start so the model may skip it. Season over - OT Jayden Williams, C Hjalte Froholdt, DL L.J. Collier (knee). RB Jeremiyah Love (ankle, IR) not guaranteed to be activated; G Isaac Seumalo (shoulder) TBD.",
-      "source": "NFL.com news roundup, Dec 21",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+      "text": "THU. Arizona: Carson Beck starts (2nd career start); Kedon Slovis (abdomen/chest) day to day, DNP. qb_start set, but Beck has no prior listed start so the model may skip it. RB Jeremiyah Love activated from IR Thursday, status TBD. C Hjalte Froholdt out (Jon Gaines II starts).",
+      "source": "ESPN, Dec 21",
+      "url": "https://www.espn.com/nfl/story/_/id/50852404/cardinals-qb-carson-beck-start-vs-saints"
     },
     {
-      "text": "TUE. New Orleans: Tyler Shough (shoulder) out; Spencer Rattler starts. LBs Pete Werner (hamstring) and Kaden Elliss (knee/hamstring), CB Martin Emerson Jr. (shin) TBD.",
-      "source": "DraftKings Network Week 16 injury tracker (Dec 22)",
-      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+      "text": "THU. Jeremiyah Love (ankle) activated from IR.",
+      "source": "NBC Sports / Rotoworld, Dec 24",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/cardinals-activate-jeremiyah-love-ankle-from-ir"
+    },
+    {
+      "text": "THU. New Orleans: Tyler Shough (shoulder) out; Spencer Rattler starts. DNP Wed/Thu - CB Martin Emerson Jr. (shin), WR Barion Brown (knee), EDGE Anfernee Jennings (hamstring). LB Pete Werner (hamstring) limited; LB Kaden Elliss full Thursday.",
+      "source": "NewOrleansSaints.com Thursday report, Dec 24",
+      "url": "https://neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-thursday"
     }
   ],
   "adjust": [],

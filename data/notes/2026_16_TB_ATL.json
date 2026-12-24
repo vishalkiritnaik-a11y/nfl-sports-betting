@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_TB_ATL",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE. Atlanta named Daniel Jones the starter for Week 16 over Andy Dalton (schedule already lists Jones). Michael Penix Jr. on IR.",
-      "source": "AtlantaFalcons.com",
-      "url": "https://www.atlantafalcons.com/news/atlanta-falcons-name-daniel-jones-the-starting-quarterback-for-week-16"
+      "text": "THU. Atlanta: Daniel Jones starts (schedule lists him). RB Bijan Robinson (knee, stiff/swollen, nothing structural) DNP Wed and Thu. WR Drake London (concussion) limited, needs a full practice to clear. TE Kyle Pitts (foot) limited; CB C.J. Henderson (ankle) DNP Thursday.",
+      "source": "AtlantaFalcons.com injury report, Dec 24",
+      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day"
     },
     {
-      "text": "TUE. Atlanta: RB Bijan Robinson (knee) day to day, nothing structural or torn; WR Drake London in concussion protocol. Tampa Bay: Baker Mayfield starts. RB Bucky Irving (ankle; posted about retirement) status tentative; LT Tristan Wirfs (knee, sore) and S Antoine Winfield Jr. (ankle) TBD.",
-      "source": "NFL.com news roundup, Dec 21",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+      "text": "THU. Tampa Bay: Baker Mayfield starts. LT Tristan Wirfs (knee) and DT Vita Vea placed on IR. DNP Wed/Thu - RB Bucky Irving (ankle/personal), LB Alex Anzalone (ankle). S Antoine Winfield Jr. (ankle) limited.",
+      "source": "Buccaneers.com injury report, Dec 24",
+      "url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-24-week-16"
     }
   ],
   "adjust": []

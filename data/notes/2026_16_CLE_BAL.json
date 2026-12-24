@@ -1,11 +1,16 @@
 {
   "game_id": "2026_16_CLE_BAL",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE. Cleveland: Shedeur Sanders starts. RB Quinshon Judkins (concussion) expected to practice; OT Tytus Howard (knee) day to day; LB Quincy Williams and DT Mike Hall Jr. in concussion protocol; CB Tyson Campbell week to week. Baltimore: Jacoby Brissett starts (Lamar Jackson IR). RT Roger Rosengarten and CB Nate Wiggins in concussion protocol.",
-      "source": "NFL.com news roundup, Dec 21",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21"
+      "text": "WED. Cleveland: Shedeur Sanders starts (not in protocol). RB Quinshon Judkins (concussion) full. DNP - OT Tytus Howard (knee), LB Quincy Williams (concussion), DT Mike Hall Jr. (concussion), CB Tyson Campbell (knee, likely out), C Elgton Jenkins (knee), DT Maliek Collins (neck).",
+      "source": "CBS Sports Week 16 injuries, Dec 23",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"
+    },
+    {
+      "text": "THU. Baltimore: Jacoby Brissett starts; Lamar Jackson (thumb) not expected back this season. OT Roger Rosengarten (concussion) full Thursday, must clear protocol; CB Nate Wiggins (concussion) DNP. DNP - S Kyle Hamilton (groin), OLB Mike Green (foot). CB Marlon Humphrey (concussion) limited.",
+      "source": "Ravens Wire / Yahoo, Dec 24",
+      "url": "https://sports.yahoo.com/nfl/articles/ravens-injury-report-kyle-hamilton-212009643.html"
     }
   ],
   "adjust": []

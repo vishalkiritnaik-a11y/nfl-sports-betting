@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_LA_SEA",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE. LA Rams: Matthew Stafford starts. WR Davante Adams (hamstring surgery, IR) had his practice window opened, expected to practice fully Wednesday with optimism he plays Friday, possibly limited. LB Omar Speights (MCL) and CB Josh Wallace (hamstring) TBD. WR Puka Nacua on IR.",
-      "source": "Heavy, Davante Adams update (Dec 22)",
-      "url": "https://heavy.com/sports/nfl/los-angeles-rams/davante-adams-rams-seahawks-injury-update-return/"
+      "text": "THU FINAL. LA Rams: Matthew Stafford (elbow) full practice, no designation - starts. OUT - WR Davante Adams (hamstring; not activated from IR, aiming for Week 17), LB Omar Speights (knee). QUESTIONABLE - OLB Myles Garrett (knee; DNP all week). CB Josh Wallace returns. WR Puka Nacua on IR.",
+      "source": "Rams Wire / Yahoo, Dec 24",
+      "url": "https://sports.yahoo.com/nfl/articles/rams-seahawks-injury-report-2-211201199.html"
     },
     {
-      "text": "TUE. Seattle: Sam Darnold starts. RB Zach Charbonnet in concussion protocol, no update (Emanuel Wilson next); RB George Holani stays on IR; rookie RB Jadarian Price out for season (ACL). OLB DeMarcus Lawrence (shoulder), CB Josh Jobe (MCL) TBD.",
-      "source": "Yahoo Sports, Seahawks RB injury news (Dec 22)",
-      "url": "https://sports.yahoo.com/nfl/articles/seahawks-bad-news-injured-rb-023231237.html"
+      "text": "THU FINAL. Seattle: Sam Darnold starts. OUT - RB Zach Charbonnet (concussion), CB Josh Jobe (knee), CB Julian Neal (hamstring, IR). QUESTIONABLE - WR Irvin Charles (ribs). Returning - LB DeMarcus Lawrence (shoulder), CB Nehemiah Pritchett, S Ty Okada; G Quenton Nelson no designation.",
+      "source": "Seattle Sports / MyNorthwest, Dec 24",
+      "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-los-angeles-rams-3-out"
     }
   ],
   "adjust": []

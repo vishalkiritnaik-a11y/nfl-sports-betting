@@ -1,11 +1,16 @@
 {
   "game_id": "2026_16_WAS_MIN",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE. Washington: Jayden Daniels starts. WR Treylon Burks (quad) an uphill battle; S Quan Martin (groin) unlikely. K Drew Stevens to IR (Riley Patterson claimed). Minnesota: Kirk Cousins starts. LB Kyle Van Noy (hamstring) week to week; CB James Pierre in concussion protocol.",
-      "source": "DraftKings Network Week 16 injury tracker (Dec 22)",
-      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+      "text": "THU FINAL. Washington: Jayden Daniels full all week, starts. OUT - WR Treylon Burks (quad), S Quan Martin (groin), DE Charles Omenihu (calf). QUESTIONABLE - LB Frankie Luvu (ankle/hand). WR Stefon Diggs limited, no designation.",
+      "source": "Commanders.com game status, Dec 24",
+      "url": "https://www.commanders.com/news/game-status-burks-omenihu-martin-ruled-out-vs-vikings"
+    },
+    {
+      "text": "WED/THU. Minnesota: Kirk Cousins not on report (implied starter). LB Kyle Van Noy (hamstring) ruled OUT; CB James Pierre (concussion) full Thursday, QUESTIONABLE. RB Aaron Jones (knee) limited.",
+      "source": "Vikings.com injury report, Dec 23",
+      "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
     }
   ],
   "adjust": []

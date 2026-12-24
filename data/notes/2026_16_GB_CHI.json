@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_GB_CHI",
-  "updated": "2026-12-22T22:00:00Z",
+  "updated": "2026-12-24T22:00:00Z",
   "items": [
     {
-      "text": "TUE (first practice report). Chicago: Caleb Williams starts. DNP - CB Kyler Gordon (hamstring; week to week, expected to miss Friday), S Elijah Hicks (toe; not expected to play), S Dillon Thieneman (concussion), CB Clark Phillips III (knee), LB Buddy Johnson (hamstring). LIMITED - TE Colston Loveland (MCL), CB Cam Lewis (ankle), OL Jonah Jackson (ankle/knee), DL Austin Booker (oblique), DB Coby Bryant (IR window).",
-      "source": "Athlon Sports, Bears Week 16 Tuesday injury report",
-      "url": "https://athlonsports.com/nfl/bears-week-16-tuesday-injury-report-whos-on-the-chicagos-first-injury-report-ahead-of-christmas-game-vs-packers"
+      "text": "THU FINAL. Chicago: Caleb Williams starts. OUT - CB Kyler Gordon (hamstring), S Elijah Hicks (toe), CB Clark Phillips III (knee), LB Buddy Johnson (hamstring). QUESTIONABLE - S Dillon Thieneman (concussion, must clear protocol), S Coby Bryant (knee, IR return), RB Zavier Scott (thumb, IR return). Cleared - TE Colston Loveland, CB Cam Lewis, OL Jonah Jackson, DL Austin Booker.",
+      "source": "Bleacher Nation, Bears final injury report, Dec 24",
+      "url": "https://www.bleachernation.com/bears/2026/12/24/bears-injury-report-122426/"
     },
     {
-      "text": "TUE. Green Bay: Jordan Love starts. Listed - G Aaron Banks (elbow), CB Brandon Cisse (ankle), statuses TBD. Official Packers report not yet reviewed.",
-      "source": "DraftKings Network Week 16 injury tracker (Dec 22)",
-      "url": "https://dknetwork.draftkings.com/2026/12/22/nfl-injury-report-week-16/"
+      "text": "THU FINAL. Green Bay: Jordan Love starts. OUT - CB Brandon Cisse (ankle), CB Kamal Hadden (hamstring), EDGE Collin Oliver (calf, IR return). QUESTIONABLE - DT Warren Brinson (groin, must be activated). No status - G Aaron Banks, RB Josh Jacobs, EDGE Micah Parsons, WR Christian Watson.",
+      "source": "Packers.com final injury report, Dec 24",
+      "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
     }
   ],
   "adjust": [
@@ -18,7 +18,7 @@
       "market": "all",
       "side": "GB",
       "points": 0.5,
-      "reason": "Chicago's secondary is depleted (Gordon expected out, Hicks unlikely, Thieneman in concussion protocol, Phillips DNP) while Green Bay lists only Banks and Cisse. The stats model doesn't price non-QB injuries"
+      "reason": "Chicago's secondary is gutted (Gordon, Hicks and Phillips out, Thieneman questionable) plus LB Buddy Johnson, while Green Bay loses two depth corners and a rotational edge. The stats model doesn't price non-QB injuries"
     }
   ]
 }
