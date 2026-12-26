@@ -1,17 +1,24 @@
 {
   "game_id": "2026_16_SF_KC",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
     {
-      "text": "THU. San Francisco: Brock Purdy starts. DNP Wed/Thu - WR Mike Evans (Achilles; outlook poor), WR Deebo Samuel (shoulder, reported dislocation), CB Deommodore Lenoir (knee; toss-up), G Dominick Puni, S Siran Neal. Kansas City: Patrick Mahomes full. CB L'Jarius Sneed limited; OT Jaylon Moore full; DNP - C Creed Humphrey (knee), DE Felix Anudike-Uzomah (elbow).",
-      "source": "Chiefs.com Week 16 injury report, Dec 24",
-      "url": "https://www.chiefs.com/news/week-16-injury-report-49ers-vs-chiefs-2026"
+      "text": "FINAL. San Francisco: Brock Purdy starts. OUT - WR Mike Evans (Achilles), WR Deebo Samuel (shoulder), G Dominick Puni (knee), CB Deommodore Lenoir (knee). QUESTIONABLE - RB Isaac Guerendo (pectoral), LB Dre Greenlaw (neck).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     },
     {
-      "text": "THU. Evans and Samuel among 49ers missing practice again.",
-      "source": "SB Nation via Yahoo, Dec 24",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-evans-deebo-samuel-among-212406926.html"
+      "text": "FINAL. Kansas City: Patrick Mahomes starts. OUT - DE Felix Anudike-Uzomah (elbow), DT Omarr Norman-Lott (knee/illness). QUESTIONABLE - C Creed Humphrey (knee).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "KC",
+      "points": 0.5,
+      "reason": "San Francisco is without its top two receivers (Evans, Samuel), starting CB Lenoir and G Puni, against two rotational Chiefs defensive linemen out and C Creed Humphrey questionable. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }

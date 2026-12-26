@@ -1,16 +1,21 @@
 {
   "game_id": "2026_16_TB_ATL",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
     {
-      "text": "THU. Atlanta: Daniel Jones starts (schedule lists him). RB Bijan Robinson (knee, stiff/swollen, nothing structural) DNP Wed and Thu. WR Drake London (concussion) limited, needs a full practice to clear. TE Kyle Pitts (foot) limited; CB C.J. Henderson (ankle) DNP Thursday.",
-      "source": "AtlantaFalcons.com injury report, Dec 24",
-      "url": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day"
+      "text": "FINAL. Atlanta: Daniel Jones makes his first Falcons start (named over Andy Dalton, who threw in Week 15; schedule already lists Jones). OUT - RB Bijan Robinson (knee), WR Drake London (concussion), DB Billy Bowman Jr. (hamstring). QUESTIONABLE - CB C.J. Henderson (ankle). TE Kyle Pitts (foot) limited, no designation.",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     },
     {
-      "text": "THU. Tampa Bay: Baker Mayfield starts. LT Tristan Wirfs (knee) and DT Vita Vea placed on IR. DNP Wed/Thu - RB Bucky Irving (ankle/personal), LB Alex Anzalone (ankle). S Antoine Winfield Jr. (ankle) limited.",
-      "source": "Buccaneers.com injury report, Dec 24",
-      "url": "https://www.buccaneers.com/news/buccaneers-falcons-injury-report-dec-24-week-16"
+      "text": "Falcons to start Daniel Jones vs. Bucs.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say"
+    },
+    {
+      "text": "FINAL. Tampa Bay: Baker Mayfield starts. OUT - RB Bucky Irving (ankle/personal), S Antoine Winfield Jr. (ankle); LT Tristan Wirfs and DT Vita Vea on IR. QUESTIONABLE - LB Alex Anzalone (ankle, DNP Wed/Thu), OT Justin Skule (calf).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     }
   ],
   "adjust": []

@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_JAX_DAL",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
     {
-      "text": "THU. Jacksonville: Trevor Lawrence cleared concussion protocol and will start (schedule already lists him; no qb_start). Quinn Ewers (hip) limited. OT Cole Van Lanen on IR (season); OT Daniel Faalele (ankle) limited Wednesday; Travis Hunter (thumb) DNP.",
-      "source": "CBS Sports, Dec 24",
-      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/"
+      "text": "FINAL. Jacksonville: Trevor Lawrence cleared concussion protocol and starts (Quinn Ewers threw in Week 15; schedule already lists Lawrence). OUT - RB LeQuint Allen (shoulder), DE Zach Durfee (oblique); OT Cole Van Lanen on IR. QUESTIONABLE - WR/CB Travis Hunter (thumb), OT Daniel Faalele (ankle).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     },
     {
-      "text": "WED. Dallas: Dak Prescott starts. TE Jake Ferguson knee surgery, IR (season). DNP - CB Cobie Durant (concussion), CB Shavon Revel Jr. (finger surgery; may still play).",
-      "source": "NFL.com news roundup, Dec 23",
-      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+      "text": "FINAL. Dallas: Dak Prescott starts. OUT - WR Camden Brown (collarbone); TE Jake Ferguson on IR. QUESTIONABLE - RB Tyler Goodson (knee), DE Otito Ogbonnia (ankle).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
     }
   ],
   "adjust": []

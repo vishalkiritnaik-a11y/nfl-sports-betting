@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_NYG_DET",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
+    {
+      "text": "SAT (preliminary, Monday game; first report Saturday/Sunday). Detroit: Jared Goff starts. WR Amon-Ra St. Brown (broken rib) did not practice Thursday, questionable - Campbell has pumped the brakes. OT Penei Sewell and OT Blake Miller out multiple weeks; C Cade Mays unlikely to return this season. RB Isiah Pacheco (ankle) limited; RB Sione Vaki and CB Ennis Rakestraw full.",
+      "source": "Heavy.com, Dec 24",
+      "url": "https://heavy.com/sports/nfl/detroit-lions/mixed-bag-injury-news-monday-clash/"
+    },
     {
       "text": "THU (preliminary, Monday game). NY Giants: J.J. McCarthy starts, not on report (light Week 15 volume was game script, not injury). DNP - WR Darnell Mooney (knee), CB Deonte Banks (concussion), G Jon Runyan Jr. (knee/ankle), CB Paulson Adebo (shoulder). OT Francis Mauigoa full. LIMITED - Kayvon Thibodeaux (jaw).",
       "source": "Giants.com injury report, Dec 24",
       "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions"
-    },
-    {
-      "text": "THU (preliminary). Detroit: Jared Goff starts. WR Amon-Ra St. Brown (ribs) did not practice; Campbell won't know until at least Saturday. RB Isiah Pacheco (ankle) returned to practice; RB Sione Vaki cleared concussion protocol. OT Penei Sewell (knee) reported out.",
-      "source": "Detroit News via Yahoo, Dec 24",
-      "url": "https://sports.yahoo.com/nfl/articles/lions-ot-makes-surprise-return-194849501.html"
     }
   ],
   "adjust": []

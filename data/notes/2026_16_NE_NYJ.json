@@ -1,16 +1,16 @@
 {
   "game_id": "2026_16_NE_NYJ",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
     {
-      "text": "THU. New England: Tommy DeVito starts (limited Wed, chest); Drake Maye (fibula) out. RB TreVeyon Henderson (illness) DNP Wed/Thu, highly unlikely. FB Reggie Gilliam (wrist) DNP; OT Morgan Moses, RB Rhamondre Stevenson limited.",
-      "source": "Patriots.com injury report, Dec 23",
+      "text": "FINAL. New England: Tommy DeVito QUESTIONABLE (chest) but practiced and is expected to make a 5th straight start; Drake Maye (fibula) OUT. OUT - RB TreVeyon Henderson (illness), FB Reggie Gilliam (wrist). QUESTIONABLE - RB Rhamondre Stevenson (knee). If DeVito can't go, no replacement starter has been named.",
+      "source": "Patriots.com Week 16 injury report, Dec 25",
       "url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
     },
     {
-      "text": "WED. NY Jets: Geno Smith not on report. G Dylan Parham (knee), EDGE David Bailey (hamstring), DT Harrison Phillips limited; no DNPs.",
-      "source": "NYJets.com injury report, Dec 23",
-      "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-wednesday-12-23-2026"
+      "text": "FINAL. NY Jets: Geno Smith starts. OUT - G Anez Cooper (shoulder), EDGE Tyler Baron (knee). QUESTIONABLE - EDGE David Bailey (hamstring), G Dylan Parham (knee), TE Jeremy Ruckert (elbow).",
+      "source": "Patriots.com Week 16 injury report, Dec 25",
+      "url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
     }
   ],
   "adjust": []

@@ -1,17 +1,29 @@
 {
   "game_id": "2026_16_CLE_BAL",
-  "updated": "2026-12-24T22:00:00Z",
+  "updated": "2026-12-26T22:00:00Z",
   "items": [
     {
-      "text": "WED. Cleveland: Shedeur Sanders starts (not in protocol). RB Quinshon Judkins (concussion) full. DNP - OT Tytus Howard (knee), LB Quincy Williams (concussion), DT Mike Hall Jr. (concussion), CB Tyson Campbell (knee, likely out), C Elgton Jenkins (knee), DT Maliek Collins (neck).",
-      "source": "CBS Sports Week 16 injuries, Dec 23",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"
+      "text": "FINAL. Cleveland: Shedeur Sanders starts. OUT - DT Mike Hall Jr. (concussion), CB Tyson Campbell (knee). QUESTIONABLE - OT Tytus Howard (knee). LB Quincy Williams cleared concussion protocol Saturday.",
+      "source": "Yahoo Sports (Dawg Pound Daily), Dec 26",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-roster-gets-good-injury-195509836.html"
     },
     {
-      "text": "THU. Baltimore: Jacoby Brissett starts; Lamar Jackson (thumb) not expected back this season. OT Roger Rosengarten (concussion) full Thursday, must clear protocol; CB Nate Wiggins (concussion) DNP. DNP - S Kyle Hamilton (groin), OLB Mike Green (foot). CB Marlon Humphrey (concussion) limited.",
-      "source": "Ravens Wire / Yahoo, Dec 24",
-      "url": "https://sports.yahoo.com/nfl/articles/ravens-injury-report-kyle-hamilton-212009643.html"
+      "text": "FINAL. Baltimore: Jacoby Brissett starts (Lamar Jackson out). OUT - OLB Mike Green (foot, team sack leader), CB Nate Wiggins (concussion), S Jaylinn Hawkins (back; downgraded Saturday). QUESTIONABLE - S Kyle Hamilton (groin), CB Marlon Humphrey (concussion), CB Keyon Martin (concussion), CB Bilhal Kone (IR return), S Keondre Jackson (foot).",
+      "source": "NFL.com Week 16 injury report (final game statuses)",
+      "url": "https://www.nfl.com/news/nfl-week-16-injury-report-2026-season"
+    },
+    {
+      "text": "Ravens downgrade S Jaylinn Hawkins to out.",
+      "source": "Yahoo Sports, Dec 26",
+      "url": "https://sports.yahoo.com/nfl/articles/browns-roster-gets-good-injury-195509836.html"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CLE",
+      "points": 0.5,
+      "reason": "Baltimore is without edge Mike Green, CB Nate Wiggins and S Jaylinn Hawkins with Kyle Hamilton and Marlon Humphrey questionable, a deeper defensive hole than Cleveland's two outs. The stats model doesn't price non-QB injuries"
+    }
+  ]
 }
