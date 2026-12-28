@@ -1,16 +1,26 @@
 {
   "game_id": "2026_16_NYG_DET",
-  "updated": "2026-12-26T22:00:00Z",
+  "updated": "2026-12-28T22:00:00Z",
   "items": [
     {
-      "text": "SAT (preliminary, Monday game; first report Saturday/Sunday). Detroit: Jared Goff starts. WR Amon-Ra St. Brown (broken rib) did not practice Thursday, questionable - Campbell has pumped the brakes. OT Penei Sewell and OT Blake Miller out multiple weeks; C Cade Mays unlikely to return this season. RB Isiah Pacheco (ankle) limited; RB Sione Vaki and CB Ennis Rakestraw full.",
-      "source": "Heavy.com, Dec 24",
-      "url": "https://heavy.com/sports/nfl/detroit-lions/mixed-bag-injury-news-monday-clash/"
+      "text": "FINAL (MON). Detroit: Jared Goff starts. OUT - T Blake Miller (knee), S Thomas Harper (ankle), OT Giovanni Manu (Achilles); OT Penei Sewell on IR (knee). QUESTIONABLE - WR Amon-Ra St. Brown (broken rib, limited), RB Isiah Pacheco (ankle, limited), OL Devin Cochran (knee), LB Trevor Nowaske (illness, DNP), DL Tyler Lacy (shoulder).",
+      "source": "SportsBettingDime final Giants vs Lions injury reports, Dec 28",
+      "url": "https://www.sportsbettingdime.com/news/nfl/final-giants-vs-lions-injury-reports-updates-on-amon-ra-st-brown-isiah-pacheco/"
     },
     {
-      "text": "THU (preliminary, Monday game). NY Giants: J.J. McCarthy starts, not on report (light Week 15 volume was game script, not injury). DNP - WR Darnell Mooney (knee), CB Deonte Banks (concussion), G Jon Runyan Jr. (knee/ankle), CB Paulson Adebo (shoulder). OT Francis Mauigoa full. LIMITED - Kayvon Thibodeaux (jaw).",
-      "source": "Giants.com injury report, Dec 24",
-      "url": "https://www.giants.com/news/injury-report-statuses-for-giants-vs-lions"
+      "text": "GAME-TIME DECISION. Schefter (Mon ~1:55pm ET): St. Brown is 'planning to play' but it 'could still go either way'; confirm at inactives 90 minutes before kickoff.",
+      "source": "NBC Sports / Rotoworld, Dec 28",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play"
+    },
+    {
+      "text": "Sewell was placed on injured reserve Dec 13 (knee); Pacheco activated the same day.",
+      "source": "Bettors Insider, Dec 13",
+      "url": "https://bettorsinsider.com/nfl/2026/12/13/lions-place-penei-sewell-on-injured-reserve-activate-isiah-pacheco/"
+    },
+    {
+      "text": "FINAL (MON). NY Giants: J.J. McCarthy starts. OUT - CB Paulson Adebo (shoulder), CB Deonte Banks (concussion), WR Darnell Mooney (knee), G Jon Runyan Jr. (knee). CB Greg Newsome II on IR (ankle). No designation - TE Chris Manhertz, OL Francis Mauigoa, RB Cam Skattebo (illness), OLB Kayvon Thibodeaux (jaw).",
+      "source": "Yahoo Sports Giants injury report vs. Lions, Dec 28",
+      "url": "https://sports.yahoo.com/nfl/articles/giants-injury-report-vs-lions-144725937.html"
     }
   ],
   "adjust": []
