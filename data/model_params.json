@@ -2,9 +2,9 @@
  "version": "game-v1.0",
  "trained_through": {
   "season": 2026,
-  "week": 15
+  "week": 16
  },
- "updated": "2026-12-22T17:51:21Z",
+ "updated": "2026-12-29T18:26:33Z",
  "rating": {
   "k_mult": 1.0,
   "prior_regress": 0.5
@@ -218,6 +218,23 @@
    },
    "prior_log_loss": 0.630868045660934,
    "current_log_loss": 0.6109400316190476
+  },
+  {
+   "for_week": "2026_17",
+   "generated": "2026-12-29T18:26:33Z",
+   "version": "game-v1.0",
+   "changed": false,
+   "rating": {
+    "k_mult": 1.0,
+    "prior_regress": 0.5
+   },
+   "model": {
+    "alpha": 25.0,
+    "logit_c": 0.05,
+    "half_life": null
+   },
+   "prior_log_loss": 0.630868045660934,
+   "current_log_loss": 0.6100512309818239
   }
  ]
 }
