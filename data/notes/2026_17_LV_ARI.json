@@ -1,0 +1,20 @@
+{
+  "game_id": "2026_17_LV_ARI",
+  "updated": "2026-12-29T22:00:00Z",
+  "items": [
+    {
+      "text": "PRELIM (Tue). Las Vegas: Fernando Mendoza starts. C Tyler Linderbaum (biceps surgery) to IR. In concussion protocol - RB Mike Washington Jr., TE Ian Thomas, CB Taron Johnson. TE Michael Mayer (knee) missed Week 16.",
+      "source": "NFL.com news roundup, Dec 28",
+      "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "PRELIM (Tue). Arizona: Carson Beck stays the starter per Mike LaFleur; Kedon Slovis (chest/abdomen) not practicing, Gardner Minshew (elbow) out for season. qb_start set (schedule lists Slovis), but Beck has no prior listed start so the model may skip it. C Jon Gaines II (ankle) to IR; RB James Conner (IR) and WR Michael Wilson (season) out.",
+      "source": "NBC Sports / PFT, Dec 28",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17"
+    }
+  ],
+  "adjust": [],
+  "qb_start": {
+    "ARI": "Carson Beck"
+  }
+}

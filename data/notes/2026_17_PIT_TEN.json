@@ -1,0 +1,20 @@
+{
+  "game_id": "2026_17_PIT_TEN",
+  "updated": "2026-12-29T22:00:00Z",
+  "items": [
+    {
+      "text": "PRELIM (Tue). Pittsburgh: rookie Drew Allar named Week 17 starter by Mike McCarthy, benching Will Howard (four INTs in Week 16); Mason Rudolph (Grade 3 hamstring) done for the regular season. qb_start set, but Allar has no prior listed start so the model may skip it. TE Pat Freiermuth (hamstring) missed Week 16.",
+      "source": "NFL.com, Dec 27",
+      "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans"
+    },
+    {
+      "text": "PRELIM (Tue). Tennessee: Cam Ward starts. WR Carnell Tate (ankle) doubtful/week to week; WR Wan'Dale Robinson (ankle) and WR Chimere Dike (shoulder) out for season; RB Tyjae Spears on IR.",
+      "source": "NBC Sports Week 17 injury report, Dec 29",
+      "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+    }
+  ],
+  "adjust": [],
+  "qb_start": {
+    "PIT": "Drew Allar"
+  }
+}
