@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_LA_TB",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). LA Rams: Matthew Stafford (elbow UCL sprain, playing through) starts. WR Davante Adams (hamstring, IR) 'less likely than likely' to play per McVay. CB Emmanuel Forbes dislocated elbow, being evaluated. WR Puka Nacua and TE Terrance Ferguson on IR; TE Davis Allen reportedly to IR.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Tampa Bay: Baker Mayfield starts. RB Bucky Irving (ankle/personal) not expected to play either remaining game; LB Josiah Trotter torn ACL. RB Kenny Gainwell (shoulder, IR) eligible to return.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): LA Rams DNP Wednesday - WR Davante Adams (hamstring), DE Myles Garrett, LB Omar Speights. Tampa Bay DNP - RB Bucky Irving, CB Jacob Parrish (concussion), DE Al-Quadin Muhammad.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

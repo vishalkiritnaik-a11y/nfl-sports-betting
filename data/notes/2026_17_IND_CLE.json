@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_IND_CLE",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Indianapolis: Anthony Richardson started and played all of Week 16 - expected to start. WR Alec Pierce (heel) remains on IR. No new injury news found early week.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Cleveland: Shedeur Sanders starts (Deshaun Watson out for season). DT Maliek Collins tore his Achilles in Week 16 - out for season. DT Michael Hall Jr. (concussion) expected to practice.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Indianapolis DNP Wednesday - Bortolini, OT Bernhard Raimann, Tuimoloau. Cleveland DNP - Campbell, S Grant Delpit, DT Mason Graham, S Ronnie Hickman.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

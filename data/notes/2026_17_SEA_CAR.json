@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_SEA_CAR",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Seattle: Sam Darnold starts. RB Zach Charbonnet (concussion) missed Week 16, coach hopeful for Week 17. Week 16 final had CB Josh Jobe (knee) out. RB Jadarian Price (ACL) and QB Drew Lock on IR. No new injuries reported Monday.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Carolina: Bryce Young starts. G Damien Lewis (knee) week to week per Dave Canales. TE Darren Waller (knee) has missed three straight. Week 16 final had LB Patrick Jones (ankle) out, WR Jalen Coker (quad) questionable.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Seattle DNP Wednesday - Nelson, DE DeMarcus Lawrence, WR Irvin Charles. Carolina: Bryce Young (foot) full; G Damien Lewis DNP.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

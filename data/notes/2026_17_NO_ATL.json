@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_NO_ATL",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). New Orleans: Spencer Rattler starts; QB Tyler Shough (shoulder, AC joint) ruled out for Week 17 by Kellen Moore. Week 16 final had OUT - DE Anfernee Jennings (hamstring), WR Barion Brown (knee).",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Atlanta: Daniel Jones starts (Michael Penix Jr. on IR). RB Bijan Robinson (knee) and WR Drake London (concussion, not yet cleared) both missed Week 16; Stefanski said both play Week 17 if healthy - statuses open. Week 16 final also had CB Billy Bowman (hamstring) out.",
       "source": "NBC Sports Week 17 injury report, Dec 29",
       "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Atlanta: RB Bijan Robinson (knee) full practice and trending toward playing; WR Drake London (concussion) limited Wednesday, full Thursday. TE Kyle Pitts (foot) limited. DNP - DT Gervon Dexter, C Corey Levin, DE James Pearce Jr. (disciplinary). New Orleans DNP - QB Tyler Shough (ruled out), RB Audric Estime (illness).",
+      "source": "Yahoo Sports Falcons injury report, Dec 30",
+      "url": "https://sports.yahoo.com/nfl/articles/falcons-injury-report-latest-bijan-211056547.html"
     }
   ],
   "adjust": []

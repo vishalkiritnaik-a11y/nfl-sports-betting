@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_NYG_DAL",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). NY Giants: Jameis Winston starts - J.J. McCarthy fractured his right thumb in Week 16 and is out (likely beyond); Jaxson Dart (knee) out for season. qb_start set (schedule lists McCarthy). WR Darnell Mooney (knee) was out Week 16.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Dallas: Dak Prescott starts. WR CeeDee Lamb in concussion protocol - status open. TE Jake Ferguson (knee) and TE Luke Schoonmaker (high ankle) on IR, out for the season. CB Shavon Revel Jr. fractured ankle.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Dallas WR CeeDee Lamb (concussion) missed Wednesday practice - still in protocol. Cowboys also DNP - Houston, Liufau, Mingo, CB Shavon Revel, TE Schoonmaker. Giants DNP - CB Paulson Adebo, Mauigoa, QB J.J. McCarthy (thumb).",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": [],

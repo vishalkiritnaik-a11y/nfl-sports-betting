@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_HOU_GB",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Houston: C.J. Stroud starts. WRs Jayden Higgins and Jaylin Noel and RB David Montgomery on season-ending IR. No new injury news found early week (Monday night game - first report Thursday).",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Green Bay: Jordan Love starts. WR Jayden Reed (neck) and TE Tucker Kraft (knee) out for season. No new injury news Monday.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu): Monday game - first official practice report not yet found; no new Texans or Packers injury news beyond the season-ending IR list above.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

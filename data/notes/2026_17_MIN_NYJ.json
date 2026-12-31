@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_MIN_NYJ",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Minnesota: Kirk Cousins starts. TE Gavin Bartholomew (knee, MCL) on IR. No other injury news found early week.",
@@ -11,6 +11,16 @@
       "text": "PRELIM (Tue). NY Jets: QB Geno Smith low-grade MCL sprain (Week 16) - Aaron Glenn says Smith starts if healthy, otherwise rookie Cade Klubnik (18/27, 260 yds, 2 TD in relief). Listed starter left as Smith until practice clarifies. OL Anez Cooper activated from IR, OL Jordan Meredith to IR.",
       "source": "NewYorkJets.com notebook, Dec 28",
       "url": "https://www.newyorkjets.com/news/jets-notebook-geno-smith-injury-update-cade-klubnik-12-28-2026"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): NY Jets QB Geno Smith (knee/MCL) limited Wednesday and Thursday; Aaron Glenn says he starts if healthy, otherwise Cade Klubnik. Listed starter left as Smith - game-time-type decision, check Friday designation.",
+      "source": "NBC Sports / PFT, Dec 31",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-limited-in-jets-practice-again-on-thursday"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Minnesota DNP Wednesday - DT Jalen Redmond, Van Demark, DE Kyle Van Noy, CB Zemaiah Vaughn, Banks. Jets limited - Smith, Myers, Parham.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

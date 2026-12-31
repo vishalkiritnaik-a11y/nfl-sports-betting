@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_PHI_SF",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Philadelphia: Tanner McKee starts (confirmed by Sirianni); Joe Milton III (high ankle) to IR, Jalen Hurts (blood clots) on IR. qb_start set (schedule lists Milton). RB Saquon Barkley (neck) on season-ending IR; LB Jeremiah Trotter Jr. torn ACL. RB Will Shipley (abdomen) and WR Darius Cooper (knee) missed Week 16.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). San Francisco: Brock Purdy starts. WRs Mike Evans (Achilles tendinitis) and Deebo Samuel (shoulder) were out Week 16 - questionable. DE Romello Height (MCL) out until playoffs; DE Mykel Williams in concussion protocol; S Ji'Ayir Brown (groin) day to day. WR Ricky Pearsall out for season.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Philadelphia DNP Wednesday - LT Jordan Mailata, DT Jalen Carter, CB Quinyon Mitchell, WR Darius Cooper, S Marcus Epps, DT Moro Ojomo, RB Will Shipley, D. Smith. San Francisco DNP - S Ji'Ayir Brown, Puni, WRs Mike Evans (Achilles) and Deebo Samuel (shoulder). Watch Friday designations - a Mailata/Carter/Mitchell absence would be a significant cluster.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": [],

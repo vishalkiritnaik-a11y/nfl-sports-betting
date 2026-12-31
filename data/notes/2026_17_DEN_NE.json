@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_DEN_NE",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Denver: Bo Nix starts. No fantasy-relevant injuries reported out of Week 16; check Wednesday report.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). New England: Tommy DeVito starts; Drake Maye (fibula) won't practice this week (targeting Week 18). RB TreVeyon Henderson (illness, IR) may be activated this week. LB Christian Elliss in concussion protocol. WR A.J. Brown (hamstring) on IR for the regular season.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Denver DNP Wednesday - LB Alex Singleton. New England DNP - QB Drake Maye (fibula), LB Christian Elliss (concussion), RB TreVeyon Henderson (illness), Muasau, Obiazor; Tommy DeVito starts.",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
   "adjust": []

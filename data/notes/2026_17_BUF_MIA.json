@@ -1,6 +1,6 @@
 {
   "game_id": "2026_17_BUF_MIA",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
       "text": "PRELIM (Tue). Buffalo: Josh Allen starts. WR DJ Moore (knee) and TE Dalton Kincaid (hip) banged up in Week 16; Joe Brady called the news positive/'all good news' - statuses to be confirmed at practice. WR Joshua Palmer on IR.",
@@ -11,6 +11,11 @@
       "text": "PRELIM (Tue). Miami: Kyle McCord starts the final two games - Malik Willis had season-ending core muscle surgery (Week 16 qb_start no longer applies; schedule listing is correct). RB De'Von Achane and WR Malik Washington out for season.",
       "source": "NFL.com news roundup, Dec 28",
       "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-28"
+    },
+    {
+      "text": "UPDATE (Thu, practice report): Buffalo TE Dalton Kincaid (hip) limited Wednesday, DNP Thursday - uncertain. DNP Wednesday - TE Dawson Knox, Keleki Latu, WR DJ Moore (knee). Miami DNP - Kingston, S Michael Taaffe.",
+      "source": "SicScore Week 17 injury report, Dec 31 / CBS Sports, Dec 30",
+      "url": "https://sicscore.com/news/2026-nfl-week-17-injury-report"
     }
   ],
   "adjust": []

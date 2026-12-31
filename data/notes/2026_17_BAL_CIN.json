@@ -1,17 +1,26 @@
 {
   "game_id": "2026_17_BAL_CIN",
-  "updated": "2026-12-29T22:00:00Z",
+  "updated": "2026-12-31T22:30:00Z",
   "items": [
     {
-      "text": "PRELIM (Tue). Baltimore: Jacoby Brissett starts; Lamar Jackson (thumb, IR) won't play the final two games. Monday estimated report: DNP - S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), S Jaylinn Hawkins (back), OT Ronnie Stanley (ankle), DL Calais Campbell (rest/ribs). LIMITED - CB Chidobe Awuzie (neck), S Keondre Jackson (foot). FULL - CBs Nate Wiggins and Keyon Martin (concussion), G John Simpson, G Vega Ioane, CB Bilhal Kone (activated from IR). DT John Jenkins to IR; WR Rashod Bateman on commissioner exempt list.",
-      "source": "Yahoo / Ravens Wire, Dec 29",
-      "url": "https://sports.yahoo.com/nfl/articles/kyle-hamilton-ronnie-stanley-miss-190731480.html"
+      "text": "FINAL. Baltimore: Jacoby Brissett starts (Lamar Jackson thumb, IR). OUT - S Kyle Hamilton (groin), CB Marlon Humphrey (stinger), CB Chidobe Awuzie (neck), LT Ronnie Stanley (ankle). S Jaylinn Hawkins (back) placed on IR. CB Nate Wiggins cleared from concussion protocol. DL Calais Campbell (ribs) questionable.",
+      "source": "Baltimore Ravens final injury report, Dec 30",
+      "url": "https://www.baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026"
     },
     {
-      "text": "PRELIM (Tue). Cincinnati: Joe Burrow (ribs) full - starts. Monday estimated report: DNP - CB Dax Hill (concussion/shoulder), DE Shemar Stewart (knee), G Dalton Risner (illness), LB Swayze Bozeman (neck), DE Cedric Johnson (shoulder). LIMITED - RB Samaje Perine (knee), LB Joe Giles-Harris (calf). FULL - RB Chase Brown (ankle; missed Week 16), WR Colbie Young (ribs). TE Erick All on IR.",
-      "source": "Bengals.com Week 17 injury report, Dec 28",
-      "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals"
+      "text": "FINAL. Cincinnati: Joe Burrow (ribs) and RB Chase Brown (ankle) full - both play. OUT - CB Dax Hill (concussion/shoulder), G Dalton Risner (illness), DE Shemar Stewart (knee), DE Cedric Johnson (shoulder), LB Swayze Bozeman (neck). Questionable - RB Samaje Perine (knee), LB Joe Giles-Harris (calf).",
+      "source": "CBS Sports Week 17 Wednesday injury report, Dec 30",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/"
     }
   ],
-  "adjust": []
+  "adjust": [
+    {
+      "market": "all",
+      "side": "CIN",
+      "points": 0.5,
+      "reason": "Baltimore is without three secondary starters (Hamilton, Humphrey, Awuzie) plus LT Ronnie Stanley, a bigger loss than Cincinnati's outs. The stats model doesn't price non-QB injuries",
+      "source": "Baltimore Ravens final injury report, Dec 30",
+      "url": "https://www.baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026"
+    }
+  ]
 }
